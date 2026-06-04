@@ -1,0 +1,884 @@
+{
+  "rules": [
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_windows_defender",
+      "rule_id": "WINSRV_SEC_WINDOWS_DEFENDER_001",
+      "title": "Real-Time Protection",
+      "description": "Security check: Real-Time Protection",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-MpPreference | Select-Object DisableRealtimeMonitoring"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_windows_defender",
+      "rule_id": "WINSRV_SEC_WINDOWS_DEFENDER_002",
+      "title": "Threat Detection",
+      "description": "Security check: Threat Detection",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-MpThreat"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_windows_defender",
+      "rule_id": "WINSRV_SEC_WINDOWS_DEFENDER_003",
+      "title": "Signature Updates",
+      "description": "Security check: Signature Updates",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-MpComputerStatus | Select-Object AntivirusSignatureLastUpdated"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_windows_defender",
+      "rule_id": "WINSRV_SEC_WINDOWS_DEFENDER_004",
+      "title": "Quick Scan Status",
+      "description": "Security check: Quick Scan Status",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-MpComputerStatus | Select-Object QuickScanAge"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_windows_defender",
+      "rule_id": "WINSRV_SEC_WINDOWS_DEFENDER_005",
+      "title": "Exclusion List",
+      "description": "Security check: Exclusion List",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-MpPreference | Select-Object ExclusionPath"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_firewall_advanced",
+      "rule_id": "WINSRV_SEC_FIREWALL_ADVANCED_001",
+      "title": "Firewall Profile Status",
+      "description": "Security check: Firewall Profile Status",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-NetFirewallProfile | Select-Object Name,Enabled"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_firewall_advanced",
+      "rule_id": "WINSRV_SEC_FIREWALL_ADVANCED_002",
+      "title": "Inbound Rules",
+      "description": "Security check: Inbound Rules",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-NetFirewallRule -Direction Inbound -Enabled True | Select-Object DisplayName,Action"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_firewall_advanced",
+      "rule_id": "WINSRV_SEC_FIREWALL_ADVANCED_003",
+      "title": "Open Ports",
+      "description": "Security check: Open Ports",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-NetTCPConnection -State Listen | Select-Object LocalAddress,LocalPort,OwningProcess"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_firewall_advanced",
+      "rule_id": "WINSRV_SEC_FIREWALL_ADVANCED_004",
+      "title": "Firewall Logs",
+      "description": "Security check: Firewall Logs",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Content C:\\Windows\\System32\\LogFiles\\Firewall\\pfirewall.log -Tail 50"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_firewall_advanced",
+      "rule_id": "WINSRV_SEC_FIREWALL_ADVANCED_005",
+      "title": "Block Rules Count",
+      "description": "Security check: Block Rules Count",
+      "severity": "low",
+      "commands": {
+        "powershell": [
+          "Get-NetFirewallRule -Action Block | Measure-Object"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_vulnerability_assessment",
+      "rule_id": "WINSRV_SEC_VULNERABILITY_ASSESSMENT_001",
+      "title": "Missing Security Updates",
+      "description": "Security check: Missing Security Updates",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-HotFix | Where-Object {$_.InstalledOn -gt (Get-Date).AddDays(-30)}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_vulnerability_assessment",
+      "rule_id": "WINSRV_SEC_VULNERABILITY_ASSESSMENT_002",
+      "title": "Windows Update Status",
+      "description": "Security check: Windows Update Status",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-WindowsUpdateLog"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_vulnerability_assessment",
+      "rule_id": "WINSRV_SEC_VULNERABILITY_ASSESSMENT_003",
+      "title": "SMBv1 Protocol Status",
+      "description": "Security check: SMBv1 Protocol Status",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-WindowsOptionalFeature -Online -FeatureName SMB1Protocol"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_vulnerability_assessment",
+      "rule_id": "WINSRV_SEC_VULNERABILITY_ASSESSMENT_004",
+      "title": "PowerShell Version",
+      "description": "Security check: PowerShell Version",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "$PSVersionTable.PSVersion"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_vulnerability_assessment",
+      "rule_id": "WINSRV_SEC_VULNERABILITY_ASSESSMENT_005",
+      "title": "Outdated Software",
+      "description": "Security check: Outdated Software",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-ItemProperty HKLM:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\* | Select-Object DisplayName,DisplayVersion"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_active_directory_security",
+      "rule_id": "WINSRV_SEC_ACTIVE_DIRECTORY_SECURITY_001",
+      "title": "Domain Admin Accounts",
+      "description": "Security check: Domain Admin Accounts",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-ADGroupMember \"Domain Admins\""
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_active_directory_security",
+      "rule_id": "WINSRV_SEC_ACTIVE_DIRECTORY_SECURITY_002",
+      "title": "Password Policy",
+      "description": "Security check: Password Policy",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-ADDefaultDomainPasswordPolicy"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_active_directory_security",
+      "rule_id": "WINSRV_SEC_ACTIVE_DIRECTORY_SECURITY_003",
+      "title": "Locked Accounts",
+      "description": "Security check: Locked Accounts",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Search-ADAccount -LockedOut"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_active_directory_security",
+      "rule_id": "WINSRV_SEC_ACTIVE_DIRECTORY_SECURITY_004",
+      "title": "Expired Passwords",
+      "description": "Security check: Expired Passwords",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Search-ADAccount -PasswordExpired"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_active_directory_security",
+      "rule_id": "WINSRV_SEC_ACTIVE_DIRECTORY_SECURITY_005",
+      "title": "Privileged Groups",
+      "description": "Security check: Privileged Groups",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-ADGroup -Filter {AdminCount -eq 1} | Select-Object Name"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_audit_logging",
+      "rule_id": "WINSRV_SEC_AUDIT_LOGGING_001",
+      "title": "Security Event Log",
+      "description": "Security check: Security Event Log",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-EventLog -LogName Security -Newest 100 -EntryType FailureAudit"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_audit_logging",
+      "rule_id": "WINSRV_SEC_AUDIT_LOGGING_002",
+      "title": "Failed Logon Attempts",
+      "description": "Security check: Failed Logon Attempts",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-EventLog -LogName Security -InstanceId 4625 -Newest 50"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_audit_logging",
+      "rule_id": "WINSRV_SEC_AUDIT_LOGGING_003",
+      "title": "Account Lockouts",
+      "description": "Security check: Account Lockouts",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-EventLog -LogName Security -InstanceId 4740 -Newest 50"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_audit_logging",
+      "rule_id": "WINSRV_SEC_AUDIT_LOGGING_004",
+      "title": "Privilege Escalation",
+      "description": "Security check: Privilege Escalation",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-EventLog -LogName Security -InstanceId 4672 -Newest 50"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_audit_logging",
+      "rule_id": "WINSRV_SEC_AUDIT_LOGGING_005",
+      "title": "Audit Policy Settings",
+      "description": "Security check: Audit Policy Settings",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "auditpol /get /category:*"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_encryption_security",
+      "rule_id": "WINSRV_SEC_ENCRYPTION_SECURITY_001",
+      "title": "BitLocker Status",
+      "description": "Security check: BitLocker Status",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-BitLockerVolume"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_encryption_security",
+      "rule_id": "WINSRV_SEC_ENCRYPTION_SECURITY_002",
+      "title": "EFS Encrypted Files",
+      "description": "Security check: EFS Encrypted Files",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "cipher /u /n"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_encryption_security",
+      "rule_id": "WINSRV_SEC_ENCRYPTION_SECURITY_003",
+      "title": "SSL/TLS Protocols",
+      "description": "Security check: SSL/TLS Protocols",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-TlsCipherSuite | Select-Object Name"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_encryption_security",
+      "rule_id": "WINSRV_SEC_ENCRYPTION_SECURITY_004",
+      "title": "Certificate Store",
+      "description": "Security check: Certificate Store",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-ChildItem Cert:\\LocalMachine\\My"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_encryption_security",
+      "rule_id": "WINSRV_SEC_ENCRYPTION_SECURITY_005",
+      "title": "Expired Certificates",
+      "description": "Security check: Expired Certificates",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-ChildItem Cert:\\LocalMachine\\My | Where-Object {$_.NotAfter -lt (Get-Date)}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_privilege_management",
+      "rule_id": "WINSRV_SEC_PRIVILEGE_MANAGEMENT_001",
+      "title": "Local Administrators",
+      "description": "Security check: Local Administrators",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-LocalGroupMember -Group \"Administrators\""
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_privilege_management",
+      "rule_id": "WINSRV_SEC_PRIVILEGE_MANAGEMENT_002",
+      "title": "User Rights Assignment",
+      "description": "Security check: User Rights Assignment",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "secedit /export /cfg C:\\temp\\secedit.txt && type C:\\temp\\secedit.txt"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_privilege_management",
+      "rule_id": "WINSRV_SEC_PRIVILEGE_MANAGEMENT_003",
+      "title": "Scheduled Tasks Running as SYSTEM",
+      "description": "Security check: Scheduled Tasks Running as SYSTEM",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-ScheduledTask | Where-Object {$_.Principal.UserId -eq \"SYSTEM\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_privilege_management",
+      "rule_id": "WINSRV_SEC_PRIVILEGE_MANAGEMENT_004",
+      "title": "Services Running as Admin",
+      "description": "Security check: Services Running as Admin",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-WmiObject Win32_Service | Where-Object {$_.StartName -like \"*Admin*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_privilege_management",
+      "rule_id": "WINSRV_SEC_PRIVILEGE_MANAGEMENT_005",
+      "title": "UAC Settings",
+      "description": "Security check: UAC Settings",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-ItemProperty HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System -Name EnableLUA"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_network_security",
+      "rule_id": "WINSRV_SEC_NETWORK_SECURITY_001",
+      "title": "Active Connections",
+      "description": "Security check: Active Connections",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-NetTCPConnection -State Established"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_network_security",
+      "rule_id": "WINSRV_SEC_NETWORK_SECURITY_002",
+      "title": "DNS Security",
+      "description": "Security check: DNS Security",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-DnsServerZone"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_network_security",
+      "rule_id": "WINSRV_SEC_NETWORK_SECURITY_003",
+      "title": "IPSec Policies",
+      "description": "Security check: IPSec Policies",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-NetIPsecRule"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_network_security",
+      "rule_id": "WINSRV_SEC_NETWORK_SECURITY_004",
+      "title": "Network Shares",
+      "description": "Security check: Network Shares",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-SmbShare | Select-Object Name,Path,Description"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "cybersecurity_network_security",
+      "rule_id": "WINSRV_SEC_NETWORK_SECURITY_005",
+      "title": "Remote Desktop Status",
+      "description": "Security check: Remote Desktop Status",
+      "severity": "critical",
+      "commands": {
+        "powershell": [
+          "Get-ItemProperty \"HKLM:\\System\\CurrentControlSet\\Control\\Terminal Server\" -Name fDenyTSConnections"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": ".",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

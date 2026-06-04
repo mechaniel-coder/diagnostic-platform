@@ -1,0 +1,138 @@
+[
+  {
+    "rule_id": "data_recovery_needed_impossible_boot",
+    "category": "recovery_scenarios",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "Data Recovery Needed Impossible Boot",
+    "description": "Detected recovery_scenarios issue: data recovery needed impossible boot",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  },
+  {
+    "rule_id": "raid_array_degraded_recovery_image",
+    "category": "recovery_scenarios",
+    "severity": "HIGH",
+    "priority": 25,
+    "name": "Raid Array Degraded Recovery Image",
+    "description": "Detected recovery_scenarios issue: raid array degraded recovery image",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "ADVANCED"
+  },
+  {
+    "rule_id": "multiboot_drive_corrupted_list",
+    "category": "recovery_scenarios",
+    "severity": "HIGH",
+    "priority": 25,
+    "name": "Multiboot Drive Corrupted List",
+    "description": "Detected recovery_scenarios issue: multiboot drive corrupted list",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "ADVANCED"
+  },
+  {
+    "rule_id": "bare_metal_recovery_needed",
+    "category": "recovery_scenarios",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "Bare Metal Recovery Needed",
+    "description": "Detected recovery_scenarios issue: bare metal recovery needed",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  }
+]

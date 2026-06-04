@@ -1,0 +1,132 @@
+[
+  {
+    "rule_id": "vrm_overheating",
+    "category": "thermal",
+    "severity": "critical",
+    "conditions": {
+      "all": [
+        { "signal": "cpu_temp_max", "op": ">", "value": 85 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.95,
+    "explanation": {
+      "summary": "Voltage Regulator Module (VRM) temperature critical",
+      "technical": "VRM temperatures exceed safe operating limits. This indicates insufficient cooling on the power delivery subsystem, which can lead to current limiting, throttling, or component failure.",
+      "user_friendly": "The power delivery components on your motherboard are running too hot. This can cause system instability, crashes, and permanent hardware damage to your motherboard."
+    },
+    "recommendations": [
+      "Improve case airflow with additional fans",
+      "Add a dedicated VRM heatsink or fan",
+      "Reduce CPU power limits in BIOS",
+      "Apply thermal pads to VRM MOSFETs",
+      "Consider upgrading motherboard for better power delivery"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "thermal_throttling_frequent",
+    "category": "thermal",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "cpu_temp_max", "op": ">", "value": 95 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.85,
+    "explanation": {
+      "summary": "CPU frequently throttling due to temperature",
+      "technical": "CPU temperature reaches thermal throttle threshold (>95°C) repeatedly under sustained load. Current frequency is being reduced below base clock to manage thermals.",
+      "user_friendly": "Your CPU is constantly slowing itself down to prevent overheating. This significantly reduces performance and indicates a cooling problem that needs immediate attention."
+    },
+    "recommendations": [
+      "Clean dust from CPU cooler and case fans",
+      "Reapply thermal paste between CPU and cooler",
+      "Verify CPU cooler is properly mounted with adequate pressure",
+      "Upgrade to a more capable CPU cooler",
+      "Check that cooler fan is spinning at correct RPM"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "cooling_curve_inadequate",
+    "category": "thermal",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "cpu_temp_max", "op": ">", "value": 80 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.75,
+    "explanation": {
+      "summary": "System cooling cannot keep up with heat generation",
+      "user_friendly": "Your cooling system is working, but it's not powerful enough to handle the heat your components are generating. Temperatures keep climbing even when fans are at maximum speed.",
+      "technical": "Temperature continues to rise despite fan speeds at or near 100%. This indicates insufficient cooling capacity for the thermal load. Delta-T between ambient and component exceeds 50°C."
+    },
+    "recommendations": [
+      "Upgrade to a higher capacity CPU cooler",
+      "Add more case fans to improve airflow",
+      "Verify case ventilation is not blocked",
+      "Consider liquid cooling solution",
+      "Reduce CPU/GPU overclock if applicable"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "thermal_paste_degraded",
+    "category": "thermal",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "cpu_temp_max", "op": ">", "value": 75 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.70,
+    "explanation": {
+      "summary": "Thermal paste between CPU and cooler may be dried out",
+      "technical": "CPU temperature at idle is elevated (>45°C) and shows rapid temperature spikes under light load. This pattern is characteristic of poor thermal interface material contact.",
+      "user_friendly": "The thermal paste that transfers heat from your CPU to the cooler has likely dried out over time. This creates air gaps that prevent efficient heat transfer, causing higher temperatures."
+    },
+    "recommendations": [
+      "Remove CPU cooler and clean old thermal paste",
+      "Apply fresh high-quality thermal paste",
+      "Ensure even pressure when remounting cooler",
+      "Verify cooler mounting mechanism is not damaged",
+      "Consider using thermal paste with better longevity"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "case_airflow_restricted",
+    "category": "thermal",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "cpu_temp_max", "op": ">", "value": 70 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.65,
+    "explanation": {
+      "summary": "Poor airflow causing heat buildup in case",
+      "technical": "Multiple component temperatures are elevated simultaneously, suggesting ambient temperature inside case is high. Likely caused by inadequate intake/exhaust balance or physical obstructions.",
+      "user_friendly": "Hot air is getting trapped inside your computer case instead of being exhausted properly. This causes all components to run hotter than they should."
+    },
+    "recommendations": [
+      "Ensure case has adequate intake and exhaust fans",
+      "Remove any obstructions blocking vents",
+      "Improve cable management to reduce airflow blockage",
+      "Consider adding additional case fans",
+      "Verify positive or neutral air pressure in case"
+    ],
+    "exclusions": []
+  }
+]

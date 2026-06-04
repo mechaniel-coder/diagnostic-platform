@@ -1,0 +1,634 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_001",
+      "title": "Icloud Diagnostic 1",
+      "description": "iOS icloud check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_002",
+      "title": "Icloud Diagnostic 2",
+      "description": "iOS icloud check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_003",
+      "title": "Icloud Diagnostic 3",
+      "description": "iOS icloud check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_004",
+      "title": "Icloud Diagnostic 4",
+      "description": "iOS icloud check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_005",
+      "title": "Icloud Diagnostic 5",
+      "description": "iOS icloud check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_006",
+      "title": "Icloud Diagnostic 6",
+      "description": "iOS icloud check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_007",
+      "title": "Icloud Diagnostic 7",
+      "description": "iOS icloud check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_008",
+      "title": "Icloud Diagnostic 8",
+      "description": "iOS icloud check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_009",
+      "title": "Icloud Diagnostic 9",
+      "description": "iOS icloud check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_010",
+      "title": "Icloud Diagnostic 10",
+      "description": "iOS icloud check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_011",
+      "title": "Icloud Diagnostic 11",
+      "description": "iOS icloud check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_012",
+      "title": "Icloud Diagnostic 12",
+      "description": "iOS icloud check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_013",
+      "title": "Icloud Diagnostic 13",
+      "description": "iOS icloud check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_014",
+      "title": "Icloud Diagnostic 14",
+      "description": "iOS icloud check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_015",
+      "title": "Icloud Diagnostic 15",
+      "description": "iOS icloud check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_016",
+      "title": "Icloud Diagnostic 16",
+      "description": "iOS icloud check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_017",
+      "title": "Icloud Diagnostic 17",
+      "description": "iOS icloud check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_018",
+      "title": "Icloud Diagnostic 18",
+      "description": "iOS icloud check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_019",
+      "title": "Icloud Diagnostic 19",
+      "description": "iOS icloud check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_020",
+      "title": "Icloud Diagnostic 20",
+      "description": "iOS icloud check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_021",
+      "title": "Icloud Diagnostic 21",
+      "description": "iOS icloud check 21",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_022",
+      "title": "Icloud Diagnostic 22",
+      "description": "iOS icloud check 22",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_023",
+      "title": "Icloud Diagnostic 23",
+      "description": "iOS icloud check 23",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_024",
+      "title": "Icloud Diagnostic 24",
+      "description": "iOS icloud check 24",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_025",
+      "title": "Icloud Diagnostic 25",
+      "description": "iOS icloud check 25",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_026",
+      "title": "Icloud Diagnostic 26",
+      "description": "iOS icloud check 26",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_027",
+      "title": "Icloud Diagnostic 27",
+      "description": "iOS icloud check 27",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_028",
+      "title": "Icloud Diagnostic 28",
+      "description": "iOS icloud check 28",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_029",
+      "title": "Icloud Diagnostic 29",
+      "description": "iOS icloud check 29",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "icloud",
+      "rule_id": "IOS_ICLOUD_030",
+      "title": "Icloud Diagnostic 30",
+      "description": "iOS icloud check 30",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /icloud/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

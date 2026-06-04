@@ -1,0 +1,270 @@
+[
+  {
+    "rule_id": "disk_bottleneck_high_queue",
+    "category": "performance",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "perf_disk_queue_length", "op": ">", "value": 2.0 },
+        { "signal": "perf_disk_bottleneck", "op": "==", "value": true }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.9,
+    "explanation": {
+      "summary": "Disk I/O is severely limiting system performance",
+      "technical": "Disk queue length consistently exceeds 2.0, indicating I/O requests are backing up faster than the storage subsystem can handle them. Average disk response time likely exceeds 25ms.",
+      "user_friendly": "Your hard drive or SSD cannot keep up with the data your system is trying to read and write. This causes everything to slow down, including program loading, file operations, and even Windows itself."
+    },
+    "recommendations": [
+      "Upgrade to an NVMe SSD if using SATA or HDD",
+      "Check for disk errors with chkdsk",
+      "Verify TRIM is enabled for SSDs",
+      "Close programs with heavy disk usage",
+      "Consider adding more RAM to reduce paging"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "memory_bottleneck_excessive_paging",
+    "category": "performance",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "perf_memory_bottleneck", "op": "==", "value": true },
+        { "signal": "fs_pagefile_usage", "op": ">", "value": 70 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.85,
+    "explanation": {
+      "summary": "System is running out of RAM and using slow disk instead",
+      "technical": "Available physical memory below 1GB while page file usage is high. System is thrashing - constantly moving data between RAM and disk, causing severe performance penalty.",
+      "user_friendly": "Your computer doesn't have enough RAM for all the programs you're running. Windows is using your hard drive as 'virtual memory', which is much slower and causes severe performance degradation."
+    },
+    "recommendations": [
+      "Close unnecessary programs and browser tabs",
+      "Add more physical RAM (minimum 16GB recommended)",
+      "Disable startup programs to free memory",
+      "Check for memory leaks in running applications",
+      "Increase page file size as temporary measure"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "cpu_single_thread_bottleneck",
+    "category": "performance",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "perf_cpu_bottleneck", "op": "==", "value": true },
+        { "signal": "cpu_load_percent", "op": "<", "value": 60 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.75,
+    "explanation": {
+      "summary": "Application limited by single-core CPU performance",
+      "technical": "Single-core workload causing CPU bottleneck despite low overall CPU utilization. Application is thread-bound and cannot benefit from additional cores.",
+      "user_friendly": "Your CPU's individual cores are not fast enough for the application you're running. This affects programs that can't use multiple cores effectively, like many games and older applications."
+    },
+    "recommendations": [
+      "Upgrade to CPU with higher single-thread performance",
+      "Overclock CPU if thermal headroom allows",
+      "Check for application updates with better threading",
+      "Close background applications to free CPU resources",
+      "Enable high-performance power plan in Windows"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "ram_speed_mismatch",
+    "category": "performance",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "ram_speed_mhz", "op": "<", "value": 2667 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.7,
+    "explanation": {
+      "summary": "Memory is operating slower than its rated specifications",
+      "technical": "RAM is running at JEDEC standard speed (typically 2133-2666MHz) instead of XMP/EXPO rated speed. Enable XMP in BIOS to achieve rated performance.",
+      "user_friendly": "Your RAM is capable of running faster, but your motherboard has it configured at a slower speed. This can reduce system performance, especially in CPU-intensive tasks and gaming."
+    },
+    "recommendations": [
+      "Enable XMP/EXPO profile in BIOS",
+      "Update BIOS to latest version for better memory support",
+      "Manually configure RAM timings if XMP unstable",
+      "Verify all RAM sticks are same speed and timing",
+      "Check CPU memory controller specifications"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "excessive_context_switching",
+    "category": "performance",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "perf_context_switches", "op": ">", "value": 15000 },
+        { "signal": "perf_process_count", "op": ">", "value": 150 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.65,
+    "explanation": {
+      "summary": "Too many programs competing for CPU time",
+      "technical": "Context switches per second exceeds 15,000, indicating CPU scheduler is thrashing between too many active threads. This introduces latency and reduces throughput.",
+      "user_friendly": "Your CPU is spending too much time switching between different programs instead of doing actual work. This overhead reduces overall system performance."
+    },
+    "recommendations": [
+      "Close unnecessary background applications",
+      "Disable unnecessary startup programs",
+      "Check for malware or cryptominers",
+      "Identify and limit high-priority background tasks",
+      "Consider process affinity for critical applications"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "network_latency_high",
+    "category": "performance",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "net_latency_ms", "op": ">", "value": 100 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.6,
+    "explanation": {
+      "summary": "High network latency impacting online applications",
+      "technical": "Average network latency exceeds 100ms to common endpoints. This can severely impact real-time applications and create perception of system sluggishness.",
+      "user_friendly": "Your internet connection has high latency (lag), causing delays in online activities like gaming, video calls, and cloud applications."
+    },
+    "recommendations": [
+      "Use wired Ethernet instead of WiFi",
+      "Contact ISP about latency issues",
+      "Check for bandwidth-heavy applications",
+      "Update network adapter drivers",
+      "Disable QoS packet scheduling if enabled"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "pagefile_excessive_usage",
+    "category": "performance",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "fs_pagefile_usage", "op": ">", "value": 50 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.88,
+    "explanation": {
+      "summary": "System heavily using page file due to RAM pressure",
+      "technical": "Page file usage exceeds 50%, indicating significant memory pressure. System is constantly swapping data between RAM and disk, causing severe I/O bottleneck and application slowdowns.",
+      "user_friendly": "Your computer is running out of real RAM and using your hard drive as 'fake memory'. This is extremely slow and causes severe performance issues. You need more RAM."
+    },
+    "recommendations": [
+      "Add more physical RAM immediately",
+      "Close memory-intensive applications",
+      "Identify memory leaks in Task Manager",
+      "Increase pagefile size as temporary measure",
+      "Consider 16GB minimum, 32GB ideal for modern workloads",
+      "Move pagefile to SSD if on HDD for slightly better performance"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "ram_speed_slow",
+    "category": "performance",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "ram_speed", "op": "<", "value": 3200 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.68,
+    "explanation": {
+      "summary": "System RAM operating at lower than modern standards",
+      "technical": "RAM speed below 3200MHz. Modern DDR4 should run at 3200-3600MHz, DDR5 at 4800MHz+. Slow RAM creates bottleneck for CPU, reducing performance in memory-intensive tasks.",
+      "user_friendly": "Your RAM is running slowly. Modern systems should have RAM running at 3200MHz or faster. Slow RAM limits CPU performance, especially in gaming and content creation."
+    },
+    "recommendations": [
+      "Enable XMP/EXPO profile in BIOS for rated speed",
+      "Update BIOS to latest version for better memory support",
+      "Check if RAM is installed in correct slots (typically A2/B2)",
+      "Verify RAM compatibility with motherboard",
+      "Consider upgrading to faster RAM kit",
+      "Test system stability after speed increase"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "wifi_performance_vs_ethernet",
+    "category": "performance",
+    "severity": "low",
+    "conditions": {
+      "all": [
+        { "signal": "net_adapter_Wi-Fi_status", "op": "==", "value": "Up" }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.55,
+    "explanation": {
+      "summary": "WiFi in use for performance-sensitive workload",
+      "technical": "Active WiFi connection detected while no Ethernet connection active. WiFi adds 5-20ms latency, has variable bandwidth, and is prone to interference. Ethernet provides consistent low latency and full bandwidth.",
+      "user_friendly": "You're using WiFi which adds latency and can be unreliable. For gaming, streaming, or large file transfers, a wired Ethernet connection is much better."
+    },
+    "recommendations": [
+      "Use wired Ethernet cable for desktop PCs",
+      "Especially important for: gaming, video calls, streaming, file transfers",
+      "Ethernet provides: lower latency, higher bandwidth, more stable connection",
+      "Consider powerline adapter if router is far away",
+      "Use Cat6 or Cat6a cable for best performance",
+      "Position PC near ethernet jack or run cable"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "high_context_switching_cpu_thrashing",
+    "category": "performance",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "perf_context_switches", "op": ">", "value": 25000 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.72,
+    "explanation": {
+      "summary": "Excessive CPU context switching reducing performance",
+      "technical": "Context switches exceed 25,000/sec, indicating CPU scheduler thrashing. Excessive thread switching introduces overhead, cache misses, and reduced instruction throughput.",
+      "user_friendly": "Your CPU is spending too much time switching between programs instead of doing actual work. This happens when too many programs are running at once."
+    },
+    "recommendations": [
+      "Reduce number of running applications",
+      "Disable unnecessary startup programs",
+      "Check for background processes consuming CPU",
+      "Identify and close resource-heavy applications",
+      "Use Process Explorer to see thread count per process",
+      "Consider upgrading to CPU with more cores if workload requires it"
+    ],
+    "exclusions": []
+  }
+]

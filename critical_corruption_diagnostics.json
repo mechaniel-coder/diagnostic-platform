@@ -1,0 +1,172 @@
+[
+  {
+    "rule_id": "windows_kernel_corrupted",
+    "category": "critical_corruption",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "Windows Kernel Corrupted",
+    "description": "Detected critical_corruption issue: windows kernel corrupted",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  },
+  {
+    "rule_id": "system32_critical_files_missing",
+    "category": "critical_corruption",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "System32 Critical Files Missing",
+    "description": "Detected critical_corruption issue: system32 critical files missing",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  },
+  {
+    "rule_id": "dll_hell_cascade_failure",
+    "category": "critical_corruption",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "Dll Hell Cascade Failure",
+    "description": "Detected critical_corruption issue: dll hell cascade failure",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  },
+  {
+    "rule_id": "registry_hives_corrupted",
+    "category": "critical_corruption",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "Registry Hives Corrupted",
+    "description": "Detected critical_corruption issue: registry hives corrupted",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  },
+  {
+    "rule_id": "windows_update_broken_system",
+    "category": "critical_corruption",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "Windows Update Broken System",
+    "description": "Detected critical_corruption issue: windows update broken system",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  }
+]

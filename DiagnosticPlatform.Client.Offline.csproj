@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>DiagnosticOffline</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.IO.Compression" Version="4.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\DiagnosticPlatform.Core\DiagnosticPlatform.Core.csproj" />
+    <ProjectReference Include="..\..\Core\DiagnosticPlatform.Collectors\DiagnosticPlatform.Collectors.csproj" />
+    <ProjectReference Include="..\..\Collectors\DiagnosticPlatform.Collectors.Hardware\DiagnosticPlatform.Collectors.Hardware.csproj" />
+    <ProjectReference Include="..\..\Collectors\DiagnosticPlatform.Collectors.Bios\DiagnosticPlatform.Collectors.Bios.csproj" />
+    <ProjectReference Include="..\..\Collectors\DiagnosticPlatform.Collectors.OS\DiagnosticPlatform.Collectors.OS.csproj" />
+    <ProjectReference Include="..\..\Collectors\DiagnosticPlatform.Collectors.GPU\DiagnosticPlatform.Collectors.GPU.csproj" />
+    <ProjectReference Include="..\..\Collectors\DiagnosticPlatform.Collectors.Filesystem\DiagnosticPlatform.Collectors.Filesystem.csproj" />
+    <ProjectReference Include="..\..\Collectors\DiagnosticPlatform.Collectors.Performance\DiagnosticPlatform.Collectors.Performance.csproj" />
+    <ProjectReference Include="..\..\Collectors\DiagnosticPlatform.Collectors.Network\DiagnosticPlatform.Collectors.Network.csproj" />
+    <ProjectReference Include="..\..\Collectors\DiagnosticPlatform.Collectors.EventLog\DiagnosticPlatform.Collectors.EventLog.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="rules\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,774 @@
+{
+  "rules": [
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_001",
+      "title": "Iis Check 1",
+      "description": "Windows Server iis diagnostic 1",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_002",
+      "title": "Iis Check 2",
+      "description": "Windows Server iis diagnostic 2",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_003",
+      "title": "Iis Check 3",
+      "description": "Windows Server iis diagnostic 3",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_004",
+      "title": "Iis Check 4",
+      "description": "Windows Server iis diagnostic 4",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_005",
+      "title": "Iis Check 5",
+      "description": "Windows Server iis diagnostic 5",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_006",
+      "title": "Iis Check 6",
+      "description": "Windows Server iis diagnostic 6",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_007",
+      "title": "Iis Check 7",
+      "description": "Windows Server iis diagnostic 7",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_008",
+      "title": "Iis Check 8",
+      "description": "Windows Server iis diagnostic 8",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_009",
+      "title": "Iis Check 9",
+      "description": "Windows Server iis diagnostic 9",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_010",
+      "title": "Iis Check 10",
+      "description": "Windows Server iis diagnostic 10",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_011",
+      "title": "Iis Check 11",
+      "description": "Windows Server iis diagnostic 11",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_012",
+      "title": "Iis Check 12",
+      "description": "Windows Server iis diagnostic 12",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_013",
+      "title": "Iis Check 13",
+      "description": "Windows Server iis diagnostic 13",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_014",
+      "title": "Iis Check 14",
+      "description": "Windows Server iis diagnostic 14",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_015",
+      "title": "Iis Check 15",
+      "description": "Windows Server iis diagnostic 15",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_016",
+      "title": "Iis Check 16",
+      "description": "Windows Server iis diagnostic 16",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_017",
+      "title": "Iis Check 17",
+      "description": "Windows Server iis diagnostic 17",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_018",
+      "title": "Iis Check 18",
+      "description": "Windows Server iis diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_019",
+      "title": "Iis Check 19",
+      "description": "Windows Server iis diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_020",
+      "title": "Iis Check 20",
+      "description": "Windows Server iis diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_021",
+      "title": "Iis Check 21",
+      "description": "Windows Server iis diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_022",
+      "title": "Iis Check 22",
+      "description": "Windows Server iis diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_023",
+      "title": "Iis Check 23",
+      "description": "Windows Server iis diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_024",
+      "title": "Iis Check 24",
+      "description": "Windows Server iis diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_025",
+      "title": "Iis Check 25",
+      "description": "Windows Server iis diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_026",
+      "title": "Iis Check 26",
+      "description": "Windows Server iis diagnostic 26",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_027",
+      "title": "Iis Check 27",
+      "description": "Windows Server iis diagnostic 27",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_028",
+      "title": "Iis Check 28",
+      "description": "Windows Server iis diagnostic 28",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_029",
+      "title": "Iis Check 29",
+      "description": "Windows Server iis diagnostic 29",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_030",
+      "title": "Iis Check 30",
+      "description": "Windows Server iis diagnostic 30",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_031",
+      "title": "Iis Check 31",
+      "description": "Windows Server iis diagnostic 31",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_032",
+      "title": "Iis Check 32",
+      "description": "Windows Server iis diagnostic 32",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_033",
+      "title": "Iis Check 33",
+      "description": "Windows Server iis diagnostic 33",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_034",
+      "title": "Iis Check 34",
+      "description": "Windows Server iis diagnostic 34",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "iis",
+      "rule_id": "WINSRV_IIS_035",
+      "title": "Iis Check 35",
+      "description": "Windows Server iis diagnostic 35",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*iis*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

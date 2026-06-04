@@ -1,0 +1,41 @@
+{
+  "license_key": "DP26-0JXR-T0QJ-48EG-1DKE-3402",
+  "license_data": {
+    "license_id": "0JXRT0QJ48EG1DKE",
+    "product_code": "DP26",
+    "customer_email": "final-test@example.com",
+    "plan": "premium_technician",
+    "created_at": "2026-02-10T00:52:33.966397+00:00",
+    "expires_at": "2027-02-10T00:52:33.966397+00:00",
+    "hardware_id": null,
+    "max_activations": 1,
+    "is_trial": false,
+    "features": {
+      "segment": "professional",
+      "role": "technician",
+      "diagnostic_depth": "full",
+      "remote_access": true,
+      "usb_transfer": true,
+      "remote_commands": true,
+      "local_fixes": true,
+      "max_devices": 150,
+      "max_diagnostics_per_day": -1,
+      "max_sessions_concurrent": 10,
+      "can_manage_sessions": true,
+      "can_manage_users": true,
+      "admin_console": false,
+      "audit_logs": true,
+      "api_access": "basic",
+      "custom_branding": true,
+      "white_label": false,
+      "priority_support": true,
+      "phone_support": true,
+      "command_types_allowed": "*",
+      "max_report_exports": 500,
+      "session_recording": true,
+      "max_team_members": 3
+    }
+  },
+  "signature": "dezBdb8VX9Y9Mz9ZP3IkfUVagI1sbQq04xQOaDcV3ZunCPOvBRn7NjlMPjFRTE685GElmFyqohTiQhgN0Wu5QWF3l4BaOp7yb0rH0EsDExGzU57xejHD+bMjBQ0aqpg2nVHBlzw/GMTgIYGXn4KKybpVODv70BV4VYmeuaUVlVrfBCHfk7g+fGWv63ONW30N6TXvsA7BPjVrVS507N/Lt8r0fFJfMcs0r1ZE2zzBe1Z6s74zf7nFRj0bcHkGogeaH0nY21+FNg5QqEuzN7CQeF029S37Q2Yx2r9K17wla62XGWOGaj6azInvIwlwAXtP0JOALwNO/+RfmhTQ/jsczLjom13eCc2vG/9ANyaZ6V8UWbIw7cZ2fOSPDgJlKhEjq6eE9+IZCYVqxdCkVmwpGiCzTKLG4wKJg1RdqL5N6w6672onjUnBXrP7bDVbSo0TGSIbiZMLPO8nqtNzYp6SWxv7y6fDM9CUrAdhVJD/fLbPo5R4CZ+dxLQpXcTmbEtLiFYtFNASgnSADZBWnNQGpis8mmYY42vDjSJfjI/vUFfFbGY9CvuVBE7NViTgVkjaIrEagKdEZlSkxcSz5Uly8e+/P0VTNpg7mWx3CgsMGl20aD2lm63ZMPBj2wh8275ekqvI8yT2nQluczapVYRk5msR/f5lWuieEc+47bFGtSg=",
+  "version": "1.0"
+}

@@ -1,0 +1,24 @@
+{
+  "os": "ios",
+  "os_version_min": "14",
+  "category": "battery",
+  "rule_id": "IOS_BATT_001",
+  "title": "iOS Battery and Power Status",
+  "description": "Check battery level, charging, thermal, and power reports",
+  "severity": "high",
+  "commands": {
+    "http_api": [
+      "GET /powerinfo/battery_level",
+      "GET /powerinfo/is_charging",
+      "GET /powerinfo/thermal_state",
+      "GET /powerinfo/low_power_mode"
+    ]
+  },
+  "checks": [
+    {
+      "type": "json_key_exists",
+      "response_key": "battery_level",
+      "expected": true
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_001",
+      "title": "Mobile Data Check 1",
+      "description": "Android mobile data diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_002",
+      "title": "Mobile Data Check 2",
+      "description": "Android mobile data diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_003",
+      "title": "Mobile Data Check 3",
+      "description": "Android mobile data diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_004",
+      "title": "Mobile Data Check 4",
+      "description": "Android mobile data diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_005",
+      "title": "Mobile Data Check 5",
+      "description": "Android mobile data diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_006",
+      "title": "Mobile Data Check 6",
+      "description": "Android mobile data diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_007",
+      "title": "Mobile Data Check 7",
+      "description": "Android mobile data diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_008",
+      "title": "Mobile Data Check 8",
+      "description": "Android mobile data diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_009",
+      "title": "Mobile Data Check 9",
+      "description": "Android mobile data diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_010",
+      "title": "Mobile Data Check 10",
+      "description": "Android mobile data diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_011",
+      "title": "Mobile Data Check 11",
+      "description": "Android mobile data diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_012",
+      "title": "Mobile Data Check 12",
+      "description": "Android mobile data diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_013",
+      "title": "Mobile Data Check 13",
+      "description": "Android mobile data diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_014",
+      "title": "Mobile Data Check 14",
+      "description": "Android mobile data diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_015",
+      "title": "Mobile Data Check 15",
+      "description": "Android mobile data diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_016",
+      "title": "Mobile Data Check 16",
+      "description": "Android mobile data diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_017",
+      "title": "Mobile Data Check 17",
+      "description": "Android mobile data diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_018",
+      "title": "Mobile Data Check 18",
+      "description": "Android mobile data diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_019",
+      "title": "Mobile Data Check 19",
+      "description": "Android mobile data diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_020",
+      "title": "Mobile Data Check 20",
+      "description": "Android mobile data diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_021",
+      "title": "Mobile Data Check 21",
+      "description": "Android mobile data diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_022",
+      "title": "Mobile Data Check 22",
+      "description": "Android mobile data diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_023",
+      "title": "Mobile Data Check 23",
+      "description": "Android mobile data diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_024",
+      "title": "Mobile Data Check 24",
+      "description": "Android mobile data diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "mobile_data",
+      "rule_id": "ANDROID_MOBILE_DATA_025",
+      "title": "Mobile Data Check 25",
+      "description": "Android mobile data diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys mobile_data"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "mobile",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

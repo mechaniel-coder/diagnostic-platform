@@ -1,0 +1,435 @@
+[
+  {
+    "rule_id": "critical_eventlog_errors_high",
+    "category": "stability",
+    "severity": "critical",
+    "conditions": {
+      "all": [
+        { "signal": "eventlog_errors_7d", "op": ">", "value": 500 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.95,
+    "explanation": {
+      "summary": "Excessive system errors detected in Event Log",
+      "technical": "System has logged over 500 errors in the past 7 days, indicating significant stability issues, driver problems, or hardware failures requiring immediate attention.",
+      "user_friendly": "Your computer is experiencing serious errors. This means something is repeatedly going wrong - could be failing hardware, bad drivers, or corrupted Windows files."
+    },
+    "recommendations": [
+      "Review Event Viewer for specific error patterns and codes",
+      "Update all device drivers, especially for top error source",
+      "Run Windows Memory Diagnostic to check for RAM issues",
+      "Run DISM and SFC to repair Windows system files",
+      "Check for firmware updates (BIOS, chipset)",
+      "Consider performing clean Windows installation if errors persist"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "critical_events_present",
+    "category": "stability",
+    "severity": "critical",
+    "conditions": {
+      "all": [
+        { "signal": "eventlog_critical_7d", "op": ">", "value": 0 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.98,
+    "explanation": {
+      "summary": "Critical system events detected - potential crashes or BSOD",
+      "technical": "Critical-level events in Event Log indicate system crashes, kernel panics, or severe hardware failures. These are Windows' highest severity errors.",
+      "user_friendly": "Your system has experienced critical failures - likely Blue Screen of Death (BSOD) crashes. This is the most serious type of Windows error."
+    },
+    "recommendations": [
+      "Check Event Viewer for bugcheck codes (BSOD error codes)",
+      "Use BlueScreenView to analyze crash dumps in C:\\Windows\\Minidump",
+      "Update all drivers, especially graphics and chipset",
+      "Run memory test overnight (8+ passes)",
+      "Check storage drive health with CrystalDiskInfo",
+      "If recent, rollback recent driver or software changes"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "system_errors_elevated",
+    "category": "stability",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "eventlog_system_errors_7d", "op": ">", "value": 50 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.90,
+    "explanation": {
+      "summary": "High number of System log errors",
+      "technical": "System Event Log shows over 50 errors in 7 days, suggesting driver issues, service failures, or hardware problems at the kernel/system level.",
+      "user_friendly": "Windows core system components are generating many errors. This usually means driver problems or hardware not working properly with Windows."
+    },
+    "recommendations": [
+      "Identify error source from Event Viewer System log",
+      "Update drivers for devices showing errors",
+      "Check for Windows Update pending installs",
+      "Disable problematic hardware temporarily to isolate issue",
+      "Review manufacturer support forums for known issues"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "application_errors_elevated",
+    "category": "stability",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "eventlog_application_errors_7d", "op": ">", "value": 200 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.85,
+    "explanation": {
+      "summary": "High application crash/error rate",
+      "technical": "Application Event Log contains over 200 errors, indicating frequent software crashes, unhandled exceptions, or compatibility issues.",
+      "user_friendly": "Many programs are crashing or experiencing errors. This could be due to corrupted software installations, compatibility issues, or system instability."
+    },
+    "recommendations": [
+      "Identify which applications are crashing from Event Viewer",
+      "Reinstall problematic applications",
+      "Check for application updates",
+      "Run System File Checker (sfc /scannow)",
+      "Verify .NET Framework and Visual C++ redistributables are installed",
+      "Check if antivirus is causing conflicts"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "frequent_error_source_detected",
+    "category": "stability",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "eventlog_top_source_count", "op": ">", "value": 100 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.92,
+    "explanation": {
+      "summary": "Single component generating excessive errors",
+      "technical": "One error source is responsible for 100+ errors, indicating a specific driver, service, or component is malfunctioning repeatedly.",
+      "user_friendly": "One specific thing on your computer keeps failing over and over. This needs immediate attention to prevent further issues."
+    },
+    "recommendations": [
+      "Check Event Viewer to identify the problematic source",
+      "Update or reinstall driver/software for the error source",
+      "If hardware-related, test component isolation",
+      "Search Microsoft/manufacturer knowledge bases for error codes",
+      "Consider disabling component if not critical",
+      "Check for firmware updates for the affected device"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "cpu_thermal_throttling",
+    "category": "thermal",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "cpu_temp_max", "op": ">", "value": 90 },
+        { "signal": "cpu_frequency_current", "op": "<", "value": 0 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.85,
+    "explanation": {
+      "summary": "CPU is experiencing thermal throttling",
+      "technical": "CPU temperature exceeds 90°C, indicating thermal stress that may cause performance throttling and reduced clock speeds.",
+      "user_friendly": "Your CPU is running too hot and slowing itself down to prevent damage. This will hurt performance."
+    },
+    "recommendations": [
+      "Check CPU cooler is properly mounted and thermal paste is applied",
+      "Verify all case fans are working",
+      "Clean dust from heatsinks and fans",
+      "Consider upgrading CPU cooler",
+      "Check case airflow and ambient temperature"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "ram_low_free_memory",
+    "category": "performance",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "ram_usage", "op": ">", "value": 95 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.95,
+    "explanation": {
+      "summary": "System is critically low on available RAM",
+      "technical": "RAM usage exceeds 95%, which can cause severe performance degradation due to excessive page file usage, memory pressure, and potential application crashes.",
+      "user_friendly": "Your computer is almost out of memory. This will make everything run extremely slow as Windows desperately uses your hard drive instead of RAM."
+    },
+    "recommendations": [
+      "Immediately close unnecessary applications",
+      "Check Task Manager for memory-hungry processes",
+      "Add more physical RAM (minimum 16GB recommended, 32GB ideal)",
+      "Disable startup programs that aren't needed",
+      "Check for memory leaks in running applications",
+      "Consider closing browser tabs (browsers can consume 4-8GB)"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "ram_memory_warning",
+    "category": "performance",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "ram_usage", "op": ">", "value": 80 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.90,
+    "explanation": {
+      "summary": "System is running low on available RAM",
+      "technical": "RAM usage between 85-95%, approaching memory pressure threshold. System may start using page file more aggressively, impacting performance.",
+      "user_friendly": "Your computer is running low on memory. You might notice slowdowns soon if you don't close some programs."
+    },
+    "recommendations": [
+      "Close unnecessary applications and browser tabs",
+      "Check Task Manager for memory usage by process",
+      "Consider upgrading RAM capacity if this is frequent",
+      "Disable resource-heavy startup programs",
+      "Monitor for memory leaks in specific applications"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "storage_critical_low",
+    "category": "storage",
+    "severity": "critical",
+    "conditions": {
+      "all": [
+        { "signal": "storage_volume_C_usage", "op": ">", "value": 95 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.98,
+    "explanation": {
+      "summary": "System drive critically full - immediate action required",
+      "technical": "C: drive usage exceeds 95%, critically low on space. This WILL prevent Windows updates, cause application crashes, prevent file saves, and may cause system instability or boot failures.",
+      "user_friendly": "CRITICAL: Your main hard drive is nearly full. Your computer may crash, freeze, or fail to boot. Free up space immediately!"
+    },
+    "recommendations": [
+      "URGENT: Run Disk Cleanup (cleanmgr) immediately",
+      "Delete large unnecessary files and folders",
+      "Uninstall unused applications via Settings",
+      "Empty Recycle Bin",
+      "Move personal files (Documents, Downloads, Videos) to external drive",
+      "Clear browser cache and temporary files",
+      "Consider upgrading to larger drive if 256GB or smaller"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "storage_high_usage",
+    "category": "storage",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "storage_volume_C_usage", "op": ">", "value": 80 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.95,
+    "explanation": {
+      "summary": "System drive running out of space",
+      "technical": "C: drive usage between 85-95%, approaching critical threshold. May prevent Windows updates, impact system performance, and cause application failures.",
+      "user_friendly": "Your main hard drive is getting very full. This can slow down your computer and prevent important updates from installing."
+    },
+    "recommendations": [
+      "Run Disk Cleanup to remove temporary files",
+      "Uninstall unused applications",
+      "Move large files to another drive or external storage",
+      "Empty Recycle Bin",
+      "Clear Windows.old folder if present",
+      "Consider upgrading to a larger drive"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "cpu_high_load_sustained",
+    "category": "performance",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "cpu_load", "op": ">", "value": 85 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.75,
+    "explanation": {
+      "summary": "CPU is under sustained high load",
+      "technical": "CPU load exceeds 85%, indicating either heavy legitimate workload or potentially inefficient processes consuming excessive CPU resources.",
+      "user_friendly": "Your CPU is working very hard. This might be normal if you're running demanding programs, or it could indicate a problem like malware."
+    },
+    "recommendations": [
+      "Check Task Manager to identify CPU-intensive processes",
+      "Close unnecessary background applications",
+      "Scan for malware that may be consuming CPU resources",
+      "Update drivers and software",
+      "Check for Windows indexing or antivirus scans running",
+      "Consider upgrading CPU if workload consistently demands it"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "excessive_processes",
+    "category": "performance",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "os_process_count", "op": ">", "value": 300 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.80,
+    "explanation": {
+      "summary": "Excessive number of running processes",
+      "technical": "System is running over 350 processes, which can cause high CPU overhead from context switching, increased memory pressure, and reduced system responsiveness.",
+      "user_friendly": "Your computer is running too many programs at once. This causes slowdowns as Windows struggles to manage everything."
+    },
+    "recommendations": [
+      "Review Task Manager and close unnecessary applications",
+      "Disable startup programs using Task Manager -> Startup tab",
+      "Check for malware that may be spawning processes",
+      "Uninstall bloatware and unnecessary software",
+      "Use MSConfig or Task Manager to identify startup items",
+      "Consider clean Windows installation if issue persists"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "security_boot_not_uefi",
+    "category": "security",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "boot_mode_uefi", "op": "==", "value": false }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.85,
+    "explanation": {
+      "summary": "System booting in Legacy BIOS mode instead of UEFI",
+      "technical": "System is using Legacy BIOS boot instead of UEFI. This limits security features like Secure Boot, may impact performance, and prevents use of modern security technologies.",
+      "user_friendly": "Your computer is using old boot technology. Modern systems should use UEFI for better security and features."
+    },
+    "recommendations": [
+      "Check if motherboard supports UEFI mode",
+      "May require Windows reinstallation to convert from MBR to GPT",
+      "Backup data before attempting conversion",
+      "Use MBR2GPT tool if on Windows 10/11",
+      "Enable UEFI in BIOS/UEFI settings",
+      "Enable Secure Boot after converting to UEFI"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "secure_boot_disabled",
+    "category": "security",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "secure_boot_enabled", "op": "==", "value": false },
+        { "signal": "boot_mode_uefi", "op": "==", "value": true }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.80,
+    "explanation": {
+      "summary": "Secure Boot is disabled",
+      "technical": "UEFI Secure Boot is disabled, which reduces protection against rootkits and boot-level malware. Modern systems should have Secure Boot enabled for additional security.",
+      "user_friendly": "A security feature that protects against boot-level viruses is turned off. This makes your system more vulnerable to advanced malware."
+    },
+    "recommendations": [
+      "Enable Secure Boot in UEFI/BIOS settings",
+      "Ensure all drivers are UEFI-compatible before enabling",
+      "May need to disable for dual-boot Linux systems",
+      "Update BIOS/UEFI firmware to latest version first",
+      "Verify Windows is installed in UEFI mode",
+      "Check manufacturer instructions for Secure Boot setup"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "network_firewall_disabled",
+    "category": "security",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "net_firewall_enabled", "op": "==", "value": false }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.95,
+    "explanation": {
+      "summary": "Windows Firewall is disabled",
+      "technical": "Windows Defender Firewall is disabled, leaving system exposed to network-based attacks, unauthorized access attempts, and malware propagation.",
+      "user_friendly": "Your firewall is turned off! This leaves your computer completely exposed to hackers and viruses from the internet."
+    },
+    "recommendations": [
+      "Enable Windows Defender Firewall immediately",
+      "Check if third-party firewall is installed (Norton, McAfee, etc.)",
+      "If using third-party firewall, verify it's active",
+      "Never disable both Windows Firewall and third-party firewall",
+      "Review firewall rules for proper configuration",
+      "Scan for malware that may have disabled firewall"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "ram_insufficient_for_workload",
+    "category": "performance",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "ram_total", "op": "<", "value": 17179869184 },
+        { "signal": "ram_usage", "op": ">", "value": 80 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.85,
+    "explanation": {
+      "summary": "System has insufficient RAM for current workload",
+      "technical": "System has less than 16GB RAM and is consistently using over 80% capacity, indicating insufficient memory for typical modern workloads.",
+      "user_friendly": "You don't have enough RAM for the programs you're running. Your computer will be slow because it's constantly running out of memory."
+    },
+    "recommendations": [
+      "Upgrade to at least 16GB RAM (32GB recommended for power users)",
+      "Close background applications to free memory",
+      "Limit browser tabs (each tab consumes 100-500MB)",
+      "Check RAM compatibility with motherboard before purchasing",
+      "Install RAM in matching pairs for dual-channel performance",
+      "Verify current RAM is running at rated speed (check Task Manager)"
+    ],
+    "exclusions": []
+  }
+]

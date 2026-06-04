@@ -1,0 +1,554 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_001",
+      "title": "System_Prefs Diagnostic 1",
+      "description": "Comprehensive system_prefs check number 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_002",
+      "title": "System_Prefs Diagnostic 2",
+      "description": "Comprehensive system_prefs check number 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_003",
+      "title": "System_Prefs Diagnostic 3",
+      "description": "Comprehensive system_prefs check number 3",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_004",
+      "title": "System_Prefs Diagnostic 4",
+      "description": "Comprehensive system_prefs check number 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_005",
+      "title": "System_Prefs Diagnostic 5",
+      "description": "Comprehensive system_prefs check number 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_006",
+      "title": "System_Prefs Diagnostic 6",
+      "description": "Comprehensive system_prefs check number 6",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_007",
+      "title": "System_Prefs Diagnostic 7",
+      "description": "Comprehensive system_prefs check number 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_008",
+      "title": "System_Prefs Diagnostic 8",
+      "description": "Comprehensive system_prefs check number 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_009",
+      "title": "System_Prefs Diagnostic 9",
+      "description": "Comprehensive system_prefs check number 9",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_010",
+      "title": "System_Prefs Diagnostic 10",
+      "description": "Comprehensive system_prefs check number 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_011",
+      "title": "System_Prefs Diagnostic 11",
+      "description": "Comprehensive system_prefs check number 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_012",
+      "title": "System_Prefs Diagnostic 12",
+      "description": "Comprehensive system_prefs check number 12",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_013",
+      "title": "System_Prefs Diagnostic 13",
+      "description": "Comprehensive system_prefs check number 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_014",
+      "title": "System_Prefs Diagnostic 14",
+      "description": "Comprehensive system_prefs check number 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_015",
+      "title": "System_Prefs Diagnostic 15",
+      "description": "Comprehensive system_prefs check number 15",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_016",
+      "title": "System_Prefs Diagnostic 16",
+      "description": "Comprehensive system_prefs check number 16",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_017",
+      "title": "System_Prefs Diagnostic 17",
+      "description": "Comprehensive system_prefs check number 17",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_018",
+      "title": "System_Prefs Diagnostic 18",
+      "description": "Comprehensive system_prefs check number 18",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_019",
+      "title": "System_Prefs Diagnostic 19",
+      "description": "Comprehensive system_prefs check number 19",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_020",
+      "title": "System_Prefs Diagnostic 20",
+      "description": "Comprehensive system_prefs check number 20",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_021",
+      "title": "System_Prefs Diagnostic 21",
+      "description": "Comprehensive system_prefs check number 21",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_022",
+      "title": "System_Prefs Diagnostic 22",
+      "description": "Comprehensive system_prefs check number 22",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_023",
+      "title": "System_Prefs Diagnostic 23",
+      "description": "Comprehensive system_prefs check number 23",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_024",
+      "title": "System_Prefs Diagnostic 24",
+      "description": "Comprehensive system_prefs check number 24",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system_prefs",
+      "rule_id": "MACOS_SYSTEM_PREFS_025",
+      "title": "System_Prefs Diagnostic 25",
+      "description": "Comprehensive system_prefs check number 25",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep system_prefs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system_prefs",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

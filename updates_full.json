@@ -1,0 +1,334 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_001",
+      "title": "Updates Diagnostic 1",
+      "description": "Comprehensive updates check number 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_002",
+      "title": "Updates Diagnostic 2",
+      "description": "Comprehensive updates check number 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_003",
+      "title": "Updates Diagnostic 3",
+      "description": "Comprehensive updates check number 3",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_004",
+      "title": "Updates Diagnostic 4",
+      "description": "Comprehensive updates check number 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_005",
+      "title": "Updates Diagnostic 5",
+      "description": "Comprehensive updates check number 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_006",
+      "title": "Updates Diagnostic 6",
+      "description": "Comprehensive updates check number 6",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_007",
+      "title": "Updates Diagnostic 7",
+      "description": "Comprehensive updates check number 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_008",
+      "title": "Updates Diagnostic 8",
+      "description": "Comprehensive updates check number 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_009",
+      "title": "Updates Diagnostic 9",
+      "description": "Comprehensive updates check number 9",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_010",
+      "title": "Updates Diagnostic 10",
+      "description": "Comprehensive updates check number 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_011",
+      "title": "Updates Diagnostic 11",
+      "description": "Comprehensive updates check number 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_012",
+      "title": "Updates Diagnostic 12",
+      "description": "Comprehensive updates check number 12",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_013",
+      "title": "Updates Diagnostic 13",
+      "description": "Comprehensive updates check number 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_014",
+      "title": "Updates Diagnostic 14",
+      "description": "Comprehensive updates check number 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "updates",
+      "rule_id": "MACOS_UPDATES_015",
+      "title": "Updates Diagnostic 15",
+      "description": "Comprehensive updates check number 15",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep updates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "updates",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

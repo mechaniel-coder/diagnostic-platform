@@ -1,0 +1,15 @@
+{
+  "license_key": "OFFLINE-DEV-7BAF0BC4",
+  "hardware_id": "718afa074043e7c0ccb8645f904e16f4e436cde0d43cf81395b855afef1a2cab",
+  "tier": 2,
+  "rule_packs": [
+    "core_instability",
+    "thermal_advanced",
+    "performance_bottleneck",
+    "hardware_health"
+  ],
+  "expiry": "2036-02-05T06:26:26.8867808Z",
+  "signature": "DEV_SIGNATURE_cd77ebb0-8d16-48aa-b3c5-73dc00ced7a3",
+  "issued_at": "2026-02-05T06:26:26.8875148Z",
+  "last_validated": "2026-02-05T06:38:25.3828293Z"
+}

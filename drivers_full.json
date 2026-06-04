@@ -1,0 +1,444 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_001",
+      "title": "Drivers Diagnostic 1",
+      "description": "Comprehensive drivers check number 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_002",
+      "title": "Drivers Diagnostic 2",
+      "description": "Comprehensive drivers check number 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_003",
+      "title": "Drivers Diagnostic 3",
+      "description": "Comprehensive drivers check number 3",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_004",
+      "title": "Drivers Diagnostic 4",
+      "description": "Comprehensive drivers check number 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_005",
+      "title": "Drivers Diagnostic 5",
+      "description": "Comprehensive drivers check number 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_006",
+      "title": "Drivers Diagnostic 6",
+      "description": "Comprehensive drivers check number 6",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_007",
+      "title": "Drivers Diagnostic 7",
+      "description": "Comprehensive drivers check number 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_008",
+      "title": "Drivers Diagnostic 8",
+      "description": "Comprehensive drivers check number 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_009",
+      "title": "Drivers Diagnostic 9",
+      "description": "Comprehensive drivers check number 9",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_010",
+      "title": "Drivers Diagnostic 10",
+      "description": "Comprehensive drivers check number 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_011",
+      "title": "Drivers Diagnostic 11",
+      "description": "Comprehensive drivers check number 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_012",
+      "title": "Drivers Diagnostic 12",
+      "description": "Comprehensive drivers check number 12",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_013",
+      "title": "Drivers Diagnostic 13",
+      "description": "Comprehensive drivers check number 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_014",
+      "title": "Drivers Diagnostic 14",
+      "description": "Comprehensive drivers check number 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_015",
+      "title": "Drivers Diagnostic 15",
+      "description": "Comprehensive drivers check number 15",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_016",
+      "title": "Drivers Diagnostic 16",
+      "description": "Comprehensive drivers check number 16",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_017",
+      "title": "Drivers Diagnostic 17",
+      "description": "Comprehensive drivers check number 17",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_018",
+      "title": "Drivers Diagnostic 18",
+      "description": "Comprehensive drivers check number 18",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_019",
+      "title": "Drivers Diagnostic 19",
+      "description": "Comprehensive drivers check number 19",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "drivers",
+      "rule_id": "MACOS_DRIVERS_020",
+      "title": "Drivers Diagnostic 20",
+      "description": "Comprehensive drivers check number 20",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep drivers"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "drivers",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

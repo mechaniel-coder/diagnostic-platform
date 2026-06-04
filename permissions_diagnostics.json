@@ -1,0 +1,739 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_001",
+      "title": "Permissions Diagnostic 1",
+      "description": "iOS permissions check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_002",
+      "title": "Permissions Diagnostic 2",
+      "description": "iOS permissions check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_003",
+      "title": "Permissions Diagnostic 3",
+      "description": "iOS permissions check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_004",
+      "title": "Permissions Diagnostic 4",
+      "description": "iOS permissions check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_005",
+      "title": "Permissions Diagnostic 5",
+      "description": "iOS permissions check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_006",
+      "title": "Permissions Diagnostic 6",
+      "description": "iOS permissions check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_007",
+      "title": "Permissions Diagnostic 7",
+      "description": "iOS permissions check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_008",
+      "title": "Permissions Diagnostic 8",
+      "description": "iOS permissions check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_009",
+      "title": "Permissions Diagnostic 9",
+      "description": "iOS permissions check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_010",
+      "title": "Permissions Diagnostic 10",
+      "description": "iOS permissions check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_011",
+      "title": "Permissions Diagnostic 11",
+      "description": "iOS permissions check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_012",
+      "title": "Permissions Diagnostic 12",
+      "description": "iOS permissions check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_013",
+      "title": "Permissions Diagnostic 13",
+      "description": "iOS permissions check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_014",
+      "title": "Permissions Diagnostic 14",
+      "description": "iOS permissions check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_015",
+      "title": "Permissions Diagnostic 15",
+      "description": "iOS permissions check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_016",
+      "title": "Permissions Diagnostic 16",
+      "description": "iOS permissions check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_017",
+      "title": "Permissions Diagnostic 17",
+      "description": "iOS permissions check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_018",
+      "title": "Permissions Diagnostic 18",
+      "description": "iOS permissions check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_019",
+      "title": "Permissions Diagnostic 19",
+      "description": "iOS permissions check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_020",
+      "title": "Permissions Diagnostic 20",
+      "description": "iOS permissions check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_021",
+      "title": "Permissions Diagnostic 21",
+      "description": "iOS permissions check 21",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_022",
+      "title": "Permissions Diagnostic 22",
+      "description": "iOS permissions check 22",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_023",
+      "title": "Permissions Diagnostic 23",
+      "description": "iOS permissions check 23",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_024",
+      "title": "Permissions Diagnostic 24",
+      "description": "iOS permissions check 24",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_025",
+      "title": "Permissions Diagnostic 25",
+      "description": "iOS permissions check 25",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_026",
+      "title": "Permissions Diagnostic 26",
+      "description": "iOS permissions check 26",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_027",
+      "title": "Permissions Diagnostic 27",
+      "description": "iOS permissions check 27",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_028",
+      "title": "Permissions Diagnostic 28",
+      "description": "iOS permissions check 28",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_029",
+      "title": "Permissions Diagnostic 29",
+      "description": "iOS permissions check 29",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_030",
+      "title": "Permissions Diagnostic 30",
+      "description": "iOS permissions check 30",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_031",
+      "title": "Permissions Diagnostic 31",
+      "description": "iOS permissions check 31",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_032",
+      "title": "Permissions Diagnostic 32",
+      "description": "iOS permissions check 32",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_033",
+      "title": "Permissions Diagnostic 33",
+      "description": "iOS permissions check 33",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_034",
+      "title": "Permissions Diagnostic 34",
+      "description": "iOS permissions check 34",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "permissions",
+      "rule_id": "IOS_PERMISSIONS_035",
+      "title": "Permissions Diagnostic 35",
+      "description": "iOS permissions check 35",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /permissions/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

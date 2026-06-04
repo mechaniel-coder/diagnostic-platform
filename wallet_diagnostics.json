@@ -1,0 +1,424 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_001",
+      "title": "Wallet Diagnostic 1",
+      "description": "iOS wallet check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_002",
+      "title": "Wallet Diagnostic 2",
+      "description": "iOS wallet check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_003",
+      "title": "Wallet Diagnostic 3",
+      "description": "iOS wallet check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_004",
+      "title": "Wallet Diagnostic 4",
+      "description": "iOS wallet check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_005",
+      "title": "Wallet Diagnostic 5",
+      "description": "iOS wallet check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_006",
+      "title": "Wallet Diagnostic 6",
+      "description": "iOS wallet check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_007",
+      "title": "Wallet Diagnostic 7",
+      "description": "iOS wallet check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_008",
+      "title": "Wallet Diagnostic 8",
+      "description": "iOS wallet check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_009",
+      "title": "Wallet Diagnostic 9",
+      "description": "iOS wallet check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_010",
+      "title": "Wallet Diagnostic 10",
+      "description": "iOS wallet check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_011",
+      "title": "Wallet Diagnostic 11",
+      "description": "iOS wallet check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_012",
+      "title": "Wallet Diagnostic 12",
+      "description": "iOS wallet check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_013",
+      "title": "Wallet Diagnostic 13",
+      "description": "iOS wallet check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_014",
+      "title": "Wallet Diagnostic 14",
+      "description": "iOS wallet check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_015",
+      "title": "Wallet Diagnostic 15",
+      "description": "iOS wallet check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_016",
+      "title": "Wallet Diagnostic 16",
+      "description": "iOS wallet check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_017",
+      "title": "Wallet Diagnostic 17",
+      "description": "iOS wallet check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_018",
+      "title": "Wallet Diagnostic 18",
+      "description": "iOS wallet check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_019",
+      "title": "Wallet Diagnostic 19",
+      "description": "iOS wallet check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "wallet",
+      "rule_id": "IOS_WALLET_020",
+      "title": "Wallet Diagnostic 20",
+      "description": "iOS wallet check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /wallet/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

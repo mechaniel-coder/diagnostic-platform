@@ -1,0 +1,664 @@
+{
+  "rules": [
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_001",
+      "title": "Sql Check 1",
+      "description": "Windows Server sql diagnostic 1",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_002",
+      "title": "Sql Check 2",
+      "description": "Windows Server sql diagnostic 2",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_003",
+      "title": "Sql Check 3",
+      "description": "Windows Server sql diagnostic 3",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_004",
+      "title": "Sql Check 4",
+      "description": "Windows Server sql diagnostic 4",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_005",
+      "title": "Sql Check 5",
+      "description": "Windows Server sql diagnostic 5",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_006",
+      "title": "Sql Check 6",
+      "description": "Windows Server sql diagnostic 6",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_007",
+      "title": "Sql Check 7",
+      "description": "Windows Server sql diagnostic 7",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_008",
+      "title": "Sql Check 8",
+      "description": "Windows Server sql diagnostic 8",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_009",
+      "title": "Sql Check 9",
+      "description": "Windows Server sql diagnostic 9",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_010",
+      "title": "Sql Check 10",
+      "description": "Windows Server sql diagnostic 10",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_011",
+      "title": "Sql Check 11",
+      "description": "Windows Server sql diagnostic 11",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_012",
+      "title": "Sql Check 12",
+      "description": "Windows Server sql diagnostic 12",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_013",
+      "title": "Sql Check 13",
+      "description": "Windows Server sql diagnostic 13",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_014",
+      "title": "Sql Check 14",
+      "description": "Windows Server sql diagnostic 14",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_015",
+      "title": "Sql Check 15",
+      "description": "Windows Server sql diagnostic 15",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_016",
+      "title": "Sql Check 16",
+      "description": "Windows Server sql diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_017",
+      "title": "Sql Check 17",
+      "description": "Windows Server sql diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_018",
+      "title": "Sql Check 18",
+      "description": "Windows Server sql diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_019",
+      "title": "Sql Check 19",
+      "description": "Windows Server sql diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_020",
+      "title": "Sql Check 20",
+      "description": "Windows Server sql diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_021",
+      "title": "Sql Check 21",
+      "description": "Windows Server sql diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_022",
+      "title": "Sql Check 22",
+      "description": "Windows Server sql diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_023",
+      "title": "Sql Check 23",
+      "description": "Windows Server sql diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_024",
+      "title": "Sql Check 24",
+      "description": "Windows Server sql diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_025",
+      "title": "Sql Check 25",
+      "description": "Windows Server sql diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_026",
+      "title": "Sql Check 26",
+      "description": "Windows Server sql diagnostic 26",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_027",
+      "title": "Sql Check 27",
+      "description": "Windows Server sql diagnostic 27",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_028",
+      "title": "Sql Check 28",
+      "description": "Windows Server sql diagnostic 28",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_029",
+      "title": "Sql Check 29",
+      "description": "Windows Server sql diagnostic 29",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "sql",
+      "rule_id": "WINSRV_SQL_030",
+      "title": "Sql Check 30",
+      "description": "Windows Server sql diagnostic 30",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*sql*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

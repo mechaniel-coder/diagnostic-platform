@@ -1,0 +1,529 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_001",
+      "title": "App Store Diagnostic 1",
+      "description": "iOS app store check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_002",
+      "title": "App Store Diagnostic 2",
+      "description": "iOS app store check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_003",
+      "title": "App Store Diagnostic 3",
+      "description": "iOS app store check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_004",
+      "title": "App Store Diagnostic 4",
+      "description": "iOS app store check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_005",
+      "title": "App Store Diagnostic 5",
+      "description": "iOS app store check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_006",
+      "title": "App Store Diagnostic 6",
+      "description": "iOS app store check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_007",
+      "title": "App Store Diagnostic 7",
+      "description": "iOS app store check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_008",
+      "title": "App Store Diagnostic 8",
+      "description": "iOS app store check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_009",
+      "title": "App Store Diagnostic 9",
+      "description": "iOS app store check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_010",
+      "title": "App Store Diagnostic 10",
+      "description": "iOS app store check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_011",
+      "title": "App Store Diagnostic 11",
+      "description": "iOS app store check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_012",
+      "title": "App Store Diagnostic 12",
+      "description": "iOS app store check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_013",
+      "title": "App Store Diagnostic 13",
+      "description": "iOS app store check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_014",
+      "title": "App Store Diagnostic 14",
+      "description": "iOS app store check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_015",
+      "title": "App Store Diagnostic 15",
+      "description": "iOS app store check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_016",
+      "title": "App Store Diagnostic 16",
+      "description": "iOS app store check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_017",
+      "title": "App Store Diagnostic 17",
+      "description": "iOS app store check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_018",
+      "title": "App Store Diagnostic 18",
+      "description": "iOS app store check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_019",
+      "title": "App Store Diagnostic 19",
+      "description": "iOS app store check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_020",
+      "title": "App Store Diagnostic 20",
+      "description": "iOS app store check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_021",
+      "title": "App Store Diagnostic 21",
+      "description": "iOS app store check 21",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_022",
+      "title": "App Store Diagnostic 22",
+      "description": "iOS app store check 22",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_023",
+      "title": "App Store Diagnostic 23",
+      "description": "iOS app store check 23",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_024",
+      "title": "App Store Diagnostic 24",
+      "description": "iOS app store check 24",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "app_store",
+      "rule_id": "IOS_APP_STORE_025",
+      "title": "App Store Diagnostic 25",
+      "description": "iOS app store check 25",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /app_store/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

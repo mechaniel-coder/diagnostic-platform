@@ -1,0 +1,42 @@
+{
+  "license_key": "DP26-TBR1-43P7-MIH4-OI9P-2ED9",
+  "license_data": {
+    "license_id": "TBR143P7MIH4OI9P",
+    "product_code": "DP26",
+    "customer_email": "fixtest@example.com",
+    "plan": "trial_3d",
+    "created_at": "2026-02-10T00:50:30.554363",
+    "expires_at": "2026-02-13T00:50:30.554363",
+    "hardware_id": null,
+    "max_activations": 1,
+    "is_trial": true,
+    "features": {
+      "segment": "consumer",
+      "role": "user",
+      "diagnostic_depth": "standard",
+      "remote_access": "view_only",
+      "usb_transfer": true,
+      "remote_commands": false,
+      "local_fixes": true,
+      "max_devices": 2,
+      "max_diagnostics_per_day": 10,
+      "max_sessions_concurrent": 1,
+      "can_manage_sessions": false,
+      "can_manage_users": false,
+      "admin_console": false,
+      "audit_logs": false,
+      "api_access": false,
+      "custom_branding": false,
+      "white_label": false,
+      "priority_support": false,
+      "phone_support": false,
+      "command_types_allowed": [
+        "clear_cache",
+        "restart_service"
+      ],
+      "max_report_exports": 5
+    }
+  },
+  "signature": "CYY3FkciSvhk45/uyiPjBMNGrTvQkCph5CpYiGzrzDPWkeFrFxX57z63jQnRLG16qtJAyalcPQhGS/FIP6fPAWTADJxNrugJ47sQi4+TMiHSToLtE8riAYuId+Vrs6GerWkL+MUmVspsaWr/UcjGVjwUkxUMJWuQ8IyLyhGFwL18z4NYvv4uDsx0/NZYTtQ6a3K30bJRNF5hCWmts269ZnlL4mYcYcFCuLE0Ic8/1tX7rCBft441fhcnbEl4X9APWd5V2Dx1VL9XqTniqzvOj6AQsWGAMyeS5r0I1qvxl8GuN3JzDDN8gKD3O0FuJX3/CCDNRawRCwdHkO7WSScjkfPiILyZJxNzOYGZLQMftK8TyXPviYyb3xGCUOosSjiijxm97jF0qzmEMUnat9bGit5RZ6OeaQLpc5oTweGPdYYbS/Tegz5r3BVAXD8cpDIVr1f2azvcenmn+aZIB4DEDkRWPKYu1ilfMTjyKAtDAf10IvG1xIc5s6fGqTdN+OOp3omOIPXeTVynjfBGSvn+AF5ePEjhRP7Sq0xmem3oZIfr2HUpK2NJQr/FnNIyK5X+5dG9k5P//UCSeZLRtMyQARcFk7FazUyUJyFrUUd/yL03epJb05+3dzt/ZGowwKdX/l83/xpJnyf/o2wg4A1U+2SxCb4JImW+IHiOzs2+M8g=",
+  "version": "1.0"
+}

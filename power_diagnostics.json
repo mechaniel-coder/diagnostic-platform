@@ -1,0 +1,138 @@
+[
+  {
+    "rule_id": "power_state_issues",
+    "category": "power",
+    "severity": "HIGH",
+    "priority": 25,
+    "name": "Power State Issues",
+    "description": "Detected power issue: power state issues",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "ADVANCED"
+  },
+  {
+    "rule_id": "power_fluctuations",
+    "category": "power",
+    "severity": "HIGH",
+    "priority": 25,
+    "name": "Power Fluctuations",
+    "description": "Detected power issue: power fluctuations",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "ADVANCED"
+  },
+  {
+    "rule_id": "battery_health_poor",
+    "category": "power",
+    "severity": "MEDIUM",
+    "priority": 50,
+    "name": "Battery Health Poor",
+    "description": "Detected power issue: battery health poor",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "INTERMEDIATE"
+  },
+  {
+    "rule_id": "uninterruptible_power_supply_needed",
+    "category": "power",
+    "severity": "MEDIUM",
+    "priority": 50,
+    "name": "Uninterruptible Power Supply Needed",
+    "description": "Detected power issue: uninterruptible power supply needed",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "INTERMEDIATE"
+  }
+]

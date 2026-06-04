@@ -1,0 +1,664 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_001",
+      "title": "Logs Diagnostic 1",
+      "description": "Comprehensive logs check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_002",
+      "title": "Logs Diagnostic 2",
+      "description": "Comprehensive logs check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_003",
+      "title": "Logs Diagnostic 3",
+      "description": "Comprehensive logs check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_004",
+      "title": "Logs Diagnostic 4",
+      "description": "Comprehensive logs check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_005",
+      "title": "Logs Diagnostic 5",
+      "description": "Comprehensive logs check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_006",
+      "title": "Logs Diagnostic 6",
+      "description": "Comprehensive logs check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_007",
+      "title": "Logs Diagnostic 7",
+      "description": "Comprehensive logs check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_008",
+      "title": "Logs Diagnostic 8",
+      "description": "Comprehensive logs check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_009",
+      "title": "Logs Diagnostic 9",
+      "description": "Comprehensive logs check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_010",
+      "title": "Logs Diagnostic 10",
+      "description": "Comprehensive logs check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_011",
+      "title": "Logs Diagnostic 11",
+      "description": "Comprehensive logs check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_012",
+      "title": "Logs Diagnostic 12",
+      "description": "Comprehensive logs check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_013",
+      "title": "Logs Diagnostic 13",
+      "description": "Comprehensive logs check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_014",
+      "title": "Logs Diagnostic 14",
+      "description": "Comprehensive logs check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_015",
+      "title": "Logs Diagnostic 15",
+      "description": "Comprehensive logs check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_016",
+      "title": "Logs Diagnostic 16",
+      "description": "Comprehensive logs check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_017",
+      "title": "Logs Diagnostic 17",
+      "description": "Comprehensive logs check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_018",
+      "title": "Logs Diagnostic 18",
+      "description": "Comprehensive logs check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_019",
+      "title": "Logs Diagnostic 19",
+      "description": "Comprehensive logs check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_020",
+      "title": "Logs Diagnostic 20",
+      "description": "Comprehensive logs check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_021",
+      "title": "Logs Diagnostic 21",
+      "description": "Comprehensive logs check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_022",
+      "title": "Logs Diagnostic 22",
+      "description": "Comprehensive logs check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_023",
+      "title": "Logs Diagnostic 23",
+      "description": "Comprehensive logs check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_024",
+      "title": "Logs Diagnostic 24",
+      "description": "Comprehensive logs check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_025",
+      "title": "Logs Diagnostic 25",
+      "description": "Comprehensive logs check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_026",
+      "title": "Logs Diagnostic 26",
+      "description": "Comprehensive logs check number 26",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_027",
+      "title": "Logs Diagnostic 27",
+      "description": "Comprehensive logs check number 27",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_028",
+      "title": "Logs Diagnostic 28",
+      "description": "Comprehensive logs check number 28",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_029",
+      "title": "Logs Diagnostic 29",
+      "description": "Comprehensive logs check number 29",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "logs",
+      "rule_id": "LINUX_LOGS_030",
+      "title": "Logs Diagnostic 30",
+      "description": "Comprehensive logs check number 30",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status logs"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "logs",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

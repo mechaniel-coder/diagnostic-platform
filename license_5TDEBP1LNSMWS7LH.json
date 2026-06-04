@@ -1,0 +1,25 @@
+{
+  "license_key": "DP26-5TDE-BP1L-NSMW-S7LH-9FFE",
+  "license_data": {
+    "license_id": "5TDEBP1LNSMWS7LH",
+    "product_code": "DP26",
+    "customer_email": "test@example.com",
+    "plan": "trial",
+    "created_at": "2026-02-10T00:55:01.778522",
+    "expires_at": "2026-02-24T00:55:01.778522",
+    "hardware_id": null,
+    "max_activations": 1,
+    "is_trial": true,
+    "features": {
+      "max_technicians": 1,
+      "max_diagnostics_per_month": -1,
+      "priority_support": false,
+      "phone_support": false,
+      "custom_branding": false,
+      "api_access": false,
+      "white_label": false
+    }
+  },
+  "signature": "agw6Tg1nW2Me64CGHWguO7m17z3Rh6xQjrawhoH6WY3aTJIvHUo2VzFMvlnrlw0MM6DO3voazJC81e3wZsoaKCZhmF6egsJNXln8CIoA+GK+tfZU64jAUJdk7js6JROJT5eC3j9bqbRbDxmgz5jzikzD+pyvbBNYlLY0NtbTyvB61MJNwqXfRqf5l7qAsaHM8Ig5sdjxjTU2BloPQvN8T6EVnRO30iWHucgSZcLYcb3VDj96ZMuIsgAkrgrLYN07x/kV2PKnnbUdZwrKkV3b+4rY1mmY0ghia6TmwKPSyfWw3RMumC2SzU4P833tCnhkkMMjTH0z8c/g54UAd0c4d1DvtMqmN5pI2qG82x0FceCAsXlPXiAqaQNaWbBXWvs9RLxQipVK3lOiNpxaHYOFQxpsP8+8i/mzEl9i4ZQiPjTndeIfUmpG67MRbjptZmSLosGayeVByPus64iMsYxV+/hkxSUplFH2gCR56ZS7rlJPui9Xx+9nntGOh3ZZQwYTmqBE881Bs00+RQj/G+Vh9C6+u4XLghh88wj6+nPJ7oUyczfcbnhgDzPixFyPdN6DFmD4HNymdUUmAYe0iXlpY0heZrkhVxjdD8GAValzwO6m8E8GjbXekd6AwuCQPxWL0kz0VwQwyfRqWeMwGCpafxT9uaUXguGuW7WxCJTJEkI=",
+  "version": "1.0"
+}

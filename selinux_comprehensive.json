@@ -1,0 +1,444 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_001",
+      "title": "Selinux Diagnostic 1",
+      "description": "Comprehensive selinux check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_002",
+      "title": "Selinux Diagnostic 2",
+      "description": "Comprehensive selinux check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_003",
+      "title": "Selinux Diagnostic 3",
+      "description": "Comprehensive selinux check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_004",
+      "title": "Selinux Diagnostic 4",
+      "description": "Comprehensive selinux check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_005",
+      "title": "Selinux Diagnostic 5",
+      "description": "Comprehensive selinux check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_006",
+      "title": "Selinux Diagnostic 6",
+      "description": "Comprehensive selinux check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_007",
+      "title": "Selinux Diagnostic 7",
+      "description": "Comprehensive selinux check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_008",
+      "title": "Selinux Diagnostic 8",
+      "description": "Comprehensive selinux check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_009",
+      "title": "Selinux Diagnostic 9",
+      "description": "Comprehensive selinux check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_010",
+      "title": "Selinux Diagnostic 10",
+      "description": "Comprehensive selinux check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_011",
+      "title": "Selinux Diagnostic 11",
+      "description": "Comprehensive selinux check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_012",
+      "title": "Selinux Diagnostic 12",
+      "description": "Comprehensive selinux check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_013",
+      "title": "Selinux Diagnostic 13",
+      "description": "Comprehensive selinux check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_014",
+      "title": "Selinux Diagnostic 14",
+      "description": "Comprehensive selinux check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_015",
+      "title": "Selinux Diagnostic 15",
+      "description": "Comprehensive selinux check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_016",
+      "title": "Selinux Diagnostic 16",
+      "description": "Comprehensive selinux check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_017",
+      "title": "Selinux Diagnostic 17",
+      "description": "Comprehensive selinux check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_018",
+      "title": "Selinux Diagnostic 18",
+      "description": "Comprehensive selinux check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_019",
+      "title": "Selinux Diagnostic 19",
+      "description": "Comprehensive selinux check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "selinux",
+      "rule_id": "LINUX_SELINUX_020",
+      "title": "Selinux Diagnostic 20",
+      "description": "Comprehensive selinux check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status selinux"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "selinux",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

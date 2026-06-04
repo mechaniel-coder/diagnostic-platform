@@ -1,0 +1,172 @@
+[
+  {
+    "rule_id": "graphics_driver_blue_screen",
+    "category": "critical_drivers",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "Graphics Driver Blue Screen",
+    "description": "Detected critical_drivers issue: graphics driver blue screen",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  },
+  {
+    "rule_id": "storage_driver_not_loading",
+    "category": "critical_drivers",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "Storage Driver Not Loading",
+    "description": "Detected critical_drivers issue: storage driver not loading",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  },
+  {
+    "rule_id": "audio_driver_causing_crashes",
+    "category": "critical_drivers",
+    "severity": "HIGH",
+    "priority": 25,
+    "name": "Audio Driver Causing Crashes",
+    "description": "Detected critical_drivers issue: audio driver causing crashes",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "ADVANCED"
+  },
+  {
+    "rule_id": "chipset_driver_missing",
+    "category": "critical_drivers",
+    "severity": "HIGH",
+    "priority": 25,
+    "name": "Chipset Driver Missing",
+    "description": "Detected critical_drivers issue: chipset driver missing",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "ADVANCED"
+  },
+  {
+    "rule_id": "network_driver_not_loading",
+    "category": "critical_drivers",
+    "severity": "HIGH",
+    "priority": 25,
+    "name": "Network Driver Not Loading",
+    "description": "Detected critical_drivers issue: network driver not loading",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "ADVANCED"
+  }
+]

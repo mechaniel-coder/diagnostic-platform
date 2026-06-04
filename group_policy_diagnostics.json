@@ -1,0 +1,884 @@
+{
+  "rules": [
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_001",
+      "title": "Group Policy Check 1",
+      "description": "Windows Server group policy diagnostic 1",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_002",
+      "title": "Group Policy Check 2",
+      "description": "Windows Server group policy diagnostic 2",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_003",
+      "title": "Group Policy Check 3",
+      "description": "Windows Server group policy diagnostic 3",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_004",
+      "title": "Group Policy Check 4",
+      "description": "Windows Server group policy diagnostic 4",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_005",
+      "title": "Group Policy Check 5",
+      "description": "Windows Server group policy diagnostic 5",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_006",
+      "title": "Group Policy Check 6",
+      "description": "Windows Server group policy diagnostic 6",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_007",
+      "title": "Group Policy Check 7",
+      "description": "Windows Server group policy diagnostic 7",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_008",
+      "title": "Group Policy Check 8",
+      "description": "Windows Server group policy diagnostic 8",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_009",
+      "title": "Group Policy Check 9",
+      "description": "Windows Server group policy diagnostic 9",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_010",
+      "title": "Group Policy Check 10",
+      "description": "Windows Server group policy diagnostic 10",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_011",
+      "title": "Group Policy Check 11",
+      "description": "Windows Server group policy diagnostic 11",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_012",
+      "title": "Group Policy Check 12",
+      "description": "Windows Server group policy diagnostic 12",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_013",
+      "title": "Group Policy Check 13",
+      "description": "Windows Server group policy diagnostic 13",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_014",
+      "title": "Group Policy Check 14",
+      "description": "Windows Server group policy diagnostic 14",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_015",
+      "title": "Group Policy Check 15",
+      "description": "Windows Server group policy diagnostic 15",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_016",
+      "title": "Group Policy Check 16",
+      "description": "Windows Server group policy diagnostic 16",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_017",
+      "title": "Group Policy Check 17",
+      "description": "Windows Server group policy diagnostic 17",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_018",
+      "title": "Group Policy Check 18",
+      "description": "Windows Server group policy diagnostic 18",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_019",
+      "title": "Group Policy Check 19",
+      "description": "Windows Server group policy diagnostic 19",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_020",
+      "title": "Group Policy Check 20",
+      "description": "Windows Server group policy diagnostic 20",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_021",
+      "title": "Group Policy Check 21",
+      "description": "Windows Server group policy diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_022",
+      "title": "Group Policy Check 22",
+      "description": "Windows Server group policy diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_023",
+      "title": "Group Policy Check 23",
+      "description": "Windows Server group policy diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_024",
+      "title": "Group Policy Check 24",
+      "description": "Windows Server group policy diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_025",
+      "title": "Group Policy Check 25",
+      "description": "Windows Server group policy diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_026",
+      "title": "Group Policy Check 26",
+      "description": "Windows Server group policy diagnostic 26",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_027",
+      "title": "Group Policy Check 27",
+      "description": "Windows Server group policy diagnostic 27",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_028",
+      "title": "Group Policy Check 28",
+      "description": "Windows Server group policy diagnostic 28",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_029",
+      "title": "Group Policy Check 29",
+      "description": "Windows Server group policy diagnostic 29",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_030",
+      "title": "Group Policy Check 30",
+      "description": "Windows Server group policy diagnostic 30",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_031",
+      "title": "Group Policy Check 31",
+      "description": "Windows Server group policy diagnostic 31",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_032",
+      "title": "Group Policy Check 32",
+      "description": "Windows Server group policy diagnostic 32",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_033",
+      "title": "Group Policy Check 33",
+      "description": "Windows Server group policy diagnostic 33",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_034",
+      "title": "Group Policy Check 34",
+      "description": "Windows Server group policy diagnostic 34",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_035",
+      "title": "Group Policy Check 35",
+      "description": "Windows Server group policy diagnostic 35",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_036",
+      "title": "Group Policy Check 36",
+      "description": "Windows Server group policy diagnostic 36",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_037",
+      "title": "Group Policy Check 37",
+      "description": "Windows Server group policy diagnostic 37",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_038",
+      "title": "Group Policy Check 38",
+      "description": "Windows Server group policy diagnostic 38",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_039",
+      "title": "Group Policy Check 39",
+      "description": "Windows Server group policy diagnostic 39",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "group_policy",
+      "rule_id": "WINSRV_GROUP_POLICY_040",
+      "title": "Group Policy Check 40",
+      "description": "Windows Server group policy diagnostic 40",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*group_policy*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

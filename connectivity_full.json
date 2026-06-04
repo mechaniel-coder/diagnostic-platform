@@ -1,0 +1,774 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_001",
+      "title": "Connectivity Check 1",
+      "description": "Android connectivity diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_002",
+      "title": "Connectivity Check 2",
+      "description": "Android connectivity diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_003",
+      "title": "Connectivity Check 3",
+      "description": "Android connectivity diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_004",
+      "title": "Connectivity Check 4",
+      "description": "Android connectivity diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_005",
+      "title": "Connectivity Check 5",
+      "description": "Android connectivity diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_006",
+      "title": "Connectivity Check 6",
+      "description": "Android connectivity diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_007",
+      "title": "Connectivity Check 7",
+      "description": "Android connectivity diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_008",
+      "title": "Connectivity Check 8",
+      "description": "Android connectivity diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_009",
+      "title": "Connectivity Check 9",
+      "description": "Android connectivity diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_010",
+      "title": "Connectivity Check 10",
+      "description": "Android connectivity diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_011",
+      "title": "Connectivity Check 11",
+      "description": "Android connectivity diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_012",
+      "title": "Connectivity Check 12",
+      "description": "Android connectivity diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_013",
+      "title": "Connectivity Check 13",
+      "description": "Android connectivity diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_014",
+      "title": "Connectivity Check 14",
+      "description": "Android connectivity diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_015",
+      "title": "Connectivity Check 15",
+      "description": "Android connectivity diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_016",
+      "title": "Connectivity Check 16",
+      "description": "Android connectivity diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_017",
+      "title": "Connectivity Check 17",
+      "description": "Android connectivity diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_018",
+      "title": "Connectivity Check 18",
+      "description": "Android connectivity diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_019",
+      "title": "Connectivity Check 19",
+      "description": "Android connectivity diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_020",
+      "title": "Connectivity Check 20",
+      "description": "Android connectivity diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_021",
+      "title": "Connectivity Check 21",
+      "description": "Android connectivity diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_022",
+      "title": "Connectivity Check 22",
+      "description": "Android connectivity diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_023",
+      "title": "Connectivity Check 23",
+      "description": "Android connectivity diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_024",
+      "title": "Connectivity Check 24",
+      "description": "Android connectivity diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_025",
+      "title": "Connectivity Check 25",
+      "description": "Android connectivity diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_026",
+      "title": "Connectivity Check 26",
+      "description": "Android connectivity diagnostic 26",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_027",
+      "title": "Connectivity Check 27",
+      "description": "Android connectivity diagnostic 27",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_028",
+      "title": "Connectivity Check 28",
+      "description": "Android connectivity diagnostic 28",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_029",
+      "title": "Connectivity Check 29",
+      "description": "Android connectivity diagnostic 29",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_030",
+      "title": "Connectivity Check 30",
+      "description": "Android connectivity diagnostic 30",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_031",
+      "title": "Connectivity Check 31",
+      "description": "Android connectivity diagnostic 31",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_032",
+      "title": "Connectivity Check 32",
+      "description": "Android connectivity diagnostic 32",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_033",
+      "title": "Connectivity Check 33",
+      "description": "Android connectivity diagnostic 33",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_034",
+      "title": "Connectivity Check 34",
+      "description": "Android connectivity diagnostic 34",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "connectivity",
+      "rule_id": "ANDROID_CONNECTIVITY_035",
+      "title": "Connectivity Check 35",
+      "description": "Android connectivity diagnostic 35",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys connectivity"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "connectivity",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "rules": [
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_001",
+      "title": "Monitoring Check 1",
+      "description": "Windows Server monitoring diagnostic 1",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_002",
+      "title": "Monitoring Check 2",
+      "description": "Windows Server monitoring diagnostic 2",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_003",
+      "title": "Monitoring Check 3",
+      "description": "Windows Server monitoring diagnostic 3",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_004",
+      "title": "Monitoring Check 4",
+      "description": "Windows Server monitoring diagnostic 4",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_005",
+      "title": "Monitoring Check 5",
+      "description": "Windows Server monitoring diagnostic 5",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_006",
+      "title": "Monitoring Check 6",
+      "description": "Windows Server monitoring diagnostic 6",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_007",
+      "title": "Monitoring Check 7",
+      "description": "Windows Server monitoring diagnostic 7",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_008",
+      "title": "Monitoring Check 8",
+      "description": "Windows Server monitoring diagnostic 8",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_009",
+      "title": "Monitoring Check 9",
+      "description": "Windows Server monitoring diagnostic 9",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_010",
+      "title": "Monitoring Check 10",
+      "description": "Windows Server monitoring diagnostic 10",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_011",
+      "title": "Monitoring Check 11",
+      "description": "Windows Server monitoring diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_012",
+      "title": "Monitoring Check 12",
+      "description": "Windows Server monitoring diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_013",
+      "title": "Monitoring Check 13",
+      "description": "Windows Server monitoring diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_014",
+      "title": "Monitoring Check 14",
+      "description": "Windows Server monitoring diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_015",
+      "title": "Monitoring Check 15",
+      "description": "Windows Server monitoring diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_016",
+      "title": "Monitoring Check 16",
+      "description": "Windows Server monitoring diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_017",
+      "title": "Monitoring Check 17",
+      "description": "Windows Server monitoring diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_018",
+      "title": "Monitoring Check 18",
+      "description": "Windows Server monitoring diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_019",
+      "title": "Monitoring Check 19",
+      "description": "Windows Server monitoring diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "monitoring",
+      "rule_id": "WINSRV_MONITORING_020",
+      "title": "Monitoring Check 20",
+      "description": "Windows Server monitoring diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*monitoring*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

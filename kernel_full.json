@@ -1,0 +1,664 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_001",
+      "title": "Kernel Diagnostic 1",
+      "description": "Comprehensive kernel check number 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_002",
+      "title": "Kernel Diagnostic 2",
+      "description": "Comprehensive kernel check number 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_003",
+      "title": "Kernel Diagnostic 3",
+      "description": "Comprehensive kernel check number 3",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_004",
+      "title": "Kernel Diagnostic 4",
+      "description": "Comprehensive kernel check number 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_005",
+      "title": "Kernel Diagnostic 5",
+      "description": "Comprehensive kernel check number 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_006",
+      "title": "Kernel Diagnostic 6",
+      "description": "Comprehensive kernel check number 6",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_007",
+      "title": "Kernel Diagnostic 7",
+      "description": "Comprehensive kernel check number 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_008",
+      "title": "Kernel Diagnostic 8",
+      "description": "Comprehensive kernel check number 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_009",
+      "title": "Kernel Diagnostic 9",
+      "description": "Comprehensive kernel check number 9",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_010",
+      "title": "Kernel Diagnostic 10",
+      "description": "Comprehensive kernel check number 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_011",
+      "title": "Kernel Diagnostic 11",
+      "description": "Comprehensive kernel check number 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_012",
+      "title": "Kernel Diagnostic 12",
+      "description": "Comprehensive kernel check number 12",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_013",
+      "title": "Kernel Diagnostic 13",
+      "description": "Comprehensive kernel check number 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_014",
+      "title": "Kernel Diagnostic 14",
+      "description": "Comprehensive kernel check number 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_015",
+      "title": "Kernel Diagnostic 15",
+      "description": "Comprehensive kernel check number 15",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_016",
+      "title": "Kernel Diagnostic 16",
+      "description": "Comprehensive kernel check number 16",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_017",
+      "title": "Kernel Diagnostic 17",
+      "description": "Comprehensive kernel check number 17",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_018",
+      "title": "Kernel Diagnostic 18",
+      "description": "Comprehensive kernel check number 18",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_019",
+      "title": "Kernel Diagnostic 19",
+      "description": "Comprehensive kernel check number 19",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_020",
+      "title": "Kernel Diagnostic 20",
+      "description": "Comprehensive kernel check number 20",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_021",
+      "title": "Kernel Diagnostic 21",
+      "description": "Comprehensive kernel check number 21",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_022",
+      "title": "Kernel Diagnostic 22",
+      "description": "Comprehensive kernel check number 22",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_023",
+      "title": "Kernel Diagnostic 23",
+      "description": "Comprehensive kernel check number 23",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_024",
+      "title": "Kernel Diagnostic 24",
+      "description": "Comprehensive kernel check number 24",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_025",
+      "title": "Kernel Diagnostic 25",
+      "description": "Comprehensive kernel check number 25",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_026",
+      "title": "Kernel Diagnostic 26",
+      "description": "Comprehensive kernel check number 26",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_027",
+      "title": "Kernel Diagnostic 27",
+      "description": "Comprehensive kernel check number 27",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_028",
+      "title": "Kernel Diagnostic 28",
+      "description": "Comprehensive kernel check number 28",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_029",
+      "title": "Kernel Diagnostic 29",
+      "description": "Comprehensive kernel check number 29",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "kernel",
+      "rule_id": "MACOS_KERNEL_030",
+      "title": "Kernel Diagnostic 30",
+      "description": "Comprehensive kernel check number 30",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep kernel"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "kernel",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

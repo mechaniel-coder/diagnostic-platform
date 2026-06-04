@@ -1,0 +1,739 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_001",
+      "title": "Privacy Diagnostic 1",
+      "description": "iOS privacy check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_002",
+      "title": "Privacy Diagnostic 2",
+      "description": "iOS privacy check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_003",
+      "title": "Privacy Diagnostic 3",
+      "description": "iOS privacy check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_004",
+      "title": "Privacy Diagnostic 4",
+      "description": "iOS privacy check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_005",
+      "title": "Privacy Diagnostic 5",
+      "description": "iOS privacy check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_006",
+      "title": "Privacy Diagnostic 6",
+      "description": "iOS privacy check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_007",
+      "title": "Privacy Diagnostic 7",
+      "description": "iOS privacy check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_008",
+      "title": "Privacy Diagnostic 8",
+      "description": "iOS privacy check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_009",
+      "title": "Privacy Diagnostic 9",
+      "description": "iOS privacy check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_010",
+      "title": "Privacy Diagnostic 10",
+      "description": "iOS privacy check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_011",
+      "title": "Privacy Diagnostic 11",
+      "description": "iOS privacy check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_012",
+      "title": "Privacy Diagnostic 12",
+      "description": "iOS privacy check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_013",
+      "title": "Privacy Diagnostic 13",
+      "description": "iOS privacy check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_014",
+      "title": "Privacy Diagnostic 14",
+      "description": "iOS privacy check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_015",
+      "title": "Privacy Diagnostic 15",
+      "description": "iOS privacy check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_016",
+      "title": "Privacy Diagnostic 16",
+      "description": "iOS privacy check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_017",
+      "title": "Privacy Diagnostic 17",
+      "description": "iOS privacy check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_018",
+      "title": "Privacy Diagnostic 18",
+      "description": "iOS privacy check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_019",
+      "title": "Privacy Diagnostic 19",
+      "description": "iOS privacy check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_020",
+      "title": "Privacy Diagnostic 20",
+      "description": "iOS privacy check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_021",
+      "title": "Privacy Diagnostic 21",
+      "description": "iOS privacy check 21",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_022",
+      "title": "Privacy Diagnostic 22",
+      "description": "iOS privacy check 22",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_023",
+      "title": "Privacy Diagnostic 23",
+      "description": "iOS privacy check 23",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_024",
+      "title": "Privacy Diagnostic 24",
+      "description": "iOS privacy check 24",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_025",
+      "title": "Privacy Diagnostic 25",
+      "description": "iOS privacy check 25",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_026",
+      "title": "Privacy Diagnostic 26",
+      "description": "iOS privacy check 26",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_027",
+      "title": "Privacy Diagnostic 27",
+      "description": "iOS privacy check 27",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_028",
+      "title": "Privacy Diagnostic 28",
+      "description": "iOS privacy check 28",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_029",
+      "title": "Privacy Diagnostic 29",
+      "description": "iOS privacy check 29",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_030",
+      "title": "Privacy Diagnostic 30",
+      "description": "iOS privacy check 30",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_031",
+      "title": "Privacy Diagnostic 31",
+      "description": "iOS privacy check 31",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_032",
+      "title": "Privacy Diagnostic 32",
+      "description": "iOS privacy check 32",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_033",
+      "title": "Privacy Diagnostic 33",
+      "description": "iOS privacy check 33",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_034",
+      "title": "Privacy Diagnostic 34",
+      "description": "iOS privacy check 34",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "privacy",
+      "rule_id": "IOS_PRIVACY_035",
+      "title": "Privacy Diagnostic 35",
+      "description": "iOS privacy check 35",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /privacy/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

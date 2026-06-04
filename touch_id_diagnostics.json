@@ -1,0 +1,319 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_001",
+      "title": "Touch Id Diagnostic 1",
+      "description": "iOS touch id check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_002",
+      "title": "Touch Id Diagnostic 2",
+      "description": "iOS touch id check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_003",
+      "title": "Touch Id Diagnostic 3",
+      "description": "iOS touch id check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_004",
+      "title": "Touch Id Diagnostic 4",
+      "description": "iOS touch id check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_005",
+      "title": "Touch Id Diagnostic 5",
+      "description": "iOS touch id check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_006",
+      "title": "Touch Id Diagnostic 6",
+      "description": "iOS touch id check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_007",
+      "title": "Touch Id Diagnostic 7",
+      "description": "iOS touch id check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_008",
+      "title": "Touch Id Diagnostic 8",
+      "description": "iOS touch id check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_009",
+      "title": "Touch Id Diagnostic 9",
+      "description": "iOS touch id check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_010",
+      "title": "Touch Id Diagnostic 10",
+      "description": "iOS touch id check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_011",
+      "title": "Touch Id Diagnostic 11",
+      "description": "iOS touch id check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_012",
+      "title": "Touch Id Diagnostic 12",
+      "description": "iOS touch id check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_013",
+      "title": "Touch Id Diagnostic 13",
+      "description": "iOS touch id check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_014",
+      "title": "Touch Id Diagnostic 14",
+      "description": "iOS touch id check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "touch_id",
+      "rule_id": "IOS_TOUCH_ID_015",
+      "title": "Touch Id Diagnostic 15",
+      "description": "iOS touch id check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /touch_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

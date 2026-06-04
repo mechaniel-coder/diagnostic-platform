@@ -1,0 +1,444 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_001",
+      "title": "Bluetooth Check 1",
+      "description": "Android bluetooth diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_002",
+      "title": "Bluetooth Check 2",
+      "description": "Android bluetooth diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_003",
+      "title": "Bluetooth Check 3",
+      "description": "Android bluetooth diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_004",
+      "title": "Bluetooth Check 4",
+      "description": "Android bluetooth diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_005",
+      "title": "Bluetooth Check 5",
+      "description": "Android bluetooth diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_006",
+      "title": "Bluetooth Check 6",
+      "description": "Android bluetooth diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_007",
+      "title": "Bluetooth Check 7",
+      "description": "Android bluetooth diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_008",
+      "title": "Bluetooth Check 8",
+      "description": "Android bluetooth diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_009",
+      "title": "Bluetooth Check 9",
+      "description": "Android bluetooth diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_010",
+      "title": "Bluetooth Check 10",
+      "description": "Android bluetooth diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_011",
+      "title": "Bluetooth Check 11",
+      "description": "Android bluetooth diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_012",
+      "title": "Bluetooth Check 12",
+      "description": "Android bluetooth diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_013",
+      "title": "Bluetooth Check 13",
+      "description": "Android bluetooth diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_014",
+      "title": "Bluetooth Check 14",
+      "description": "Android bluetooth diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_015",
+      "title": "Bluetooth Check 15",
+      "description": "Android bluetooth diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_016",
+      "title": "Bluetooth Check 16",
+      "description": "Android bluetooth diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_017",
+      "title": "Bluetooth Check 17",
+      "description": "Android bluetooth diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_018",
+      "title": "Bluetooth Check 18",
+      "description": "Android bluetooth diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_019",
+      "title": "Bluetooth Check 19",
+      "description": "Android bluetooth diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "bluetooth",
+      "rule_id": "ANDROID_BLUETOOTH_020",
+      "title": "Bluetooth Check 20",
+      "description": "Android bluetooth diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys bluetooth"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "bluetooth",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

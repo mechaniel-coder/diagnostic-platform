@@ -1,0 +1,319 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_001",
+      "title": "Airdrop Diagnostic 1",
+      "description": "iOS airdrop check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_002",
+      "title": "Airdrop Diagnostic 2",
+      "description": "iOS airdrop check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_003",
+      "title": "Airdrop Diagnostic 3",
+      "description": "iOS airdrop check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_004",
+      "title": "Airdrop Diagnostic 4",
+      "description": "iOS airdrop check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_005",
+      "title": "Airdrop Diagnostic 5",
+      "description": "iOS airdrop check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_006",
+      "title": "Airdrop Diagnostic 6",
+      "description": "iOS airdrop check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_007",
+      "title": "Airdrop Diagnostic 7",
+      "description": "iOS airdrop check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_008",
+      "title": "Airdrop Diagnostic 8",
+      "description": "iOS airdrop check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_009",
+      "title": "Airdrop Diagnostic 9",
+      "description": "iOS airdrop check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_010",
+      "title": "Airdrop Diagnostic 10",
+      "description": "iOS airdrop check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_011",
+      "title": "Airdrop Diagnostic 11",
+      "description": "iOS airdrop check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_012",
+      "title": "Airdrop Diagnostic 12",
+      "description": "iOS airdrop check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_013",
+      "title": "Airdrop Diagnostic 13",
+      "description": "iOS airdrop check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_014",
+      "title": "Airdrop Diagnostic 14",
+      "description": "iOS airdrop check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "airdrop",
+      "rule_id": "IOS_AIRDROP_015",
+      "title": "Airdrop Diagnostic 15",
+      "description": "iOS airdrop check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /airdrop/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

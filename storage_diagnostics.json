@@ -1,0 +1,172 @@
+[
+  {
+    "rule_id": "storage_health_degraded",
+    "category": "storage",
+    "severity": "HIGH",
+    "priority": 25,
+    "name": "Storage Health Degraded",
+    "description": "Detected storage issue: storage health degraded",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "ADVANCED"
+  },
+  {
+    "rule_id": "disk_space_critical",
+    "category": "storage",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "Disk Space Critical",
+    "description": "Detected storage issue: disk space critical",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  },
+  {
+    "rule_id": "disk_fragmentation_high",
+    "category": "storage",
+    "severity": "MEDIUM",
+    "priority": 50,
+    "name": "Disk Fragmentation High",
+    "description": "Detected storage issue: disk fragmentation high",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "INTERMEDIATE"
+  },
+  {
+    "rule_id": "unused_disk_space",
+    "category": "storage",
+    "severity": "LOW",
+    "priority": 75,
+    "name": "Unused Disk Space",
+    "description": "Detected storage issue: unused disk space",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "INTERMEDIATE"
+  },
+  {
+    "rule_id": "raid_degraded",
+    "category": "storage",
+    "severity": "CRITICAL",
+    "priority": 1,
+    "name": "Raid Degraded",
+    "description": "Detected storage issue: raid degraded",
+    "probable_causes": [
+      "Configuration issue",
+      "Software conflict",
+      "Hardware degradation"
+    ],
+    "diagnostic_steps": [
+      "Check system logs",
+      "Run diagnostic tool",
+      "Review recent changes",
+      "Check hardware status"
+    ],
+    "recommended_solutions": [
+      "Apply latest updates",
+      "Restart affected service",
+      "Review configuration",
+      "Contact support if issue persists"
+    ],
+    "recovery_steps": [
+      "Document the issue",
+      "Create backup if needed",
+      "Execute solution",
+      "Verify resolution",
+      "Monitor for recurrence"
+    ],
+    "data_loss_risk": false,
+    "user_level": "EXPERT"
+  }
+]

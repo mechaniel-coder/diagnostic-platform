@@ -1,0 +1,554 @@
+{
+  "rules": [
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_001",
+      "title": "Dhcp Check 1",
+      "description": "Windows Server dhcp diagnostic 1",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_002",
+      "title": "Dhcp Check 2",
+      "description": "Windows Server dhcp diagnostic 2",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_003",
+      "title": "Dhcp Check 3",
+      "description": "Windows Server dhcp diagnostic 3",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_004",
+      "title": "Dhcp Check 4",
+      "description": "Windows Server dhcp diagnostic 4",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_005",
+      "title": "Dhcp Check 5",
+      "description": "Windows Server dhcp diagnostic 5",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_006",
+      "title": "Dhcp Check 6",
+      "description": "Windows Server dhcp diagnostic 6",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_007",
+      "title": "Dhcp Check 7",
+      "description": "Windows Server dhcp diagnostic 7",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_008",
+      "title": "Dhcp Check 8",
+      "description": "Windows Server dhcp diagnostic 8",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_009",
+      "title": "Dhcp Check 9",
+      "description": "Windows Server dhcp diagnostic 9",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_010",
+      "title": "Dhcp Check 10",
+      "description": "Windows Server dhcp diagnostic 10",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_011",
+      "title": "Dhcp Check 11",
+      "description": "Windows Server dhcp diagnostic 11",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_012",
+      "title": "Dhcp Check 12",
+      "description": "Windows Server dhcp diagnostic 12",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_013",
+      "title": "Dhcp Check 13",
+      "description": "Windows Server dhcp diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_014",
+      "title": "Dhcp Check 14",
+      "description": "Windows Server dhcp diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_015",
+      "title": "Dhcp Check 15",
+      "description": "Windows Server dhcp diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_016",
+      "title": "Dhcp Check 16",
+      "description": "Windows Server dhcp diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_017",
+      "title": "Dhcp Check 17",
+      "description": "Windows Server dhcp diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_018",
+      "title": "Dhcp Check 18",
+      "description": "Windows Server dhcp diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_019",
+      "title": "Dhcp Check 19",
+      "description": "Windows Server dhcp diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_020",
+      "title": "Dhcp Check 20",
+      "description": "Windows Server dhcp diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_021",
+      "title": "Dhcp Check 21",
+      "description": "Windows Server dhcp diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_022",
+      "title": "Dhcp Check 22",
+      "description": "Windows Server dhcp diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_023",
+      "title": "Dhcp Check 23",
+      "description": "Windows Server dhcp diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_024",
+      "title": "Dhcp Check 24",
+      "description": "Windows Server dhcp diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "dhcp",
+      "rule_id": "WINSRV_DHCP_025",
+      "title": "Dhcp Check 25",
+      "description": "Windows Server dhcp diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*dhcp*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

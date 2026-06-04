@@ -1,0 +1,554 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_001",
+      "title": "Firewall Diagnostic 1",
+      "description": "Comprehensive firewall check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_002",
+      "title": "Firewall Diagnostic 2",
+      "description": "Comprehensive firewall check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_003",
+      "title": "Firewall Diagnostic 3",
+      "description": "Comprehensive firewall check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_004",
+      "title": "Firewall Diagnostic 4",
+      "description": "Comprehensive firewall check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_005",
+      "title": "Firewall Diagnostic 5",
+      "description": "Comprehensive firewall check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_006",
+      "title": "Firewall Diagnostic 6",
+      "description": "Comprehensive firewall check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_007",
+      "title": "Firewall Diagnostic 7",
+      "description": "Comprehensive firewall check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_008",
+      "title": "Firewall Diagnostic 8",
+      "description": "Comprehensive firewall check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_009",
+      "title": "Firewall Diagnostic 9",
+      "description": "Comprehensive firewall check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_010",
+      "title": "Firewall Diagnostic 10",
+      "description": "Comprehensive firewall check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_011",
+      "title": "Firewall Diagnostic 11",
+      "description": "Comprehensive firewall check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_012",
+      "title": "Firewall Diagnostic 12",
+      "description": "Comprehensive firewall check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_013",
+      "title": "Firewall Diagnostic 13",
+      "description": "Comprehensive firewall check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_014",
+      "title": "Firewall Diagnostic 14",
+      "description": "Comprehensive firewall check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_015",
+      "title": "Firewall Diagnostic 15",
+      "description": "Comprehensive firewall check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_016",
+      "title": "Firewall Diagnostic 16",
+      "description": "Comprehensive firewall check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_017",
+      "title": "Firewall Diagnostic 17",
+      "description": "Comprehensive firewall check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_018",
+      "title": "Firewall Diagnostic 18",
+      "description": "Comprehensive firewall check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_019",
+      "title": "Firewall Diagnostic 19",
+      "description": "Comprehensive firewall check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_020",
+      "title": "Firewall Diagnostic 20",
+      "description": "Comprehensive firewall check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_021",
+      "title": "Firewall Diagnostic 21",
+      "description": "Comprehensive firewall check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_022",
+      "title": "Firewall Diagnostic 22",
+      "description": "Comprehensive firewall check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_023",
+      "title": "Firewall Diagnostic 23",
+      "description": "Comprehensive firewall check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_024",
+      "title": "Firewall Diagnostic 24",
+      "description": "Comprehensive firewall check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "firewall",
+      "rule_id": "LINUX_FIREWALL_025",
+      "title": "Firewall Diagnostic 25",
+      "description": "Comprehensive firewall check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status firewall"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "firewall",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

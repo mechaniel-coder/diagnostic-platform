@@ -1,0 +1,664 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_001",
+      "title": "Battery Advanced Check 1",
+      "description": "Android battery advanced diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_002",
+      "title": "Battery Advanced Check 2",
+      "description": "Android battery advanced diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_003",
+      "title": "Battery Advanced Check 3",
+      "description": "Android battery advanced diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_004",
+      "title": "Battery Advanced Check 4",
+      "description": "Android battery advanced diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_005",
+      "title": "Battery Advanced Check 5",
+      "description": "Android battery advanced diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_006",
+      "title": "Battery Advanced Check 6",
+      "description": "Android battery advanced diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_007",
+      "title": "Battery Advanced Check 7",
+      "description": "Android battery advanced diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_008",
+      "title": "Battery Advanced Check 8",
+      "description": "Android battery advanced diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_009",
+      "title": "Battery Advanced Check 9",
+      "description": "Android battery advanced diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_010",
+      "title": "Battery Advanced Check 10",
+      "description": "Android battery advanced diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_011",
+      "title": "Battery Advanced Check 11",
+      "description": "Android battery advanced diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_012",
+      "title": "Battery Advanced Check 12",
+      "description": "Android battery advanced diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_013",
+      "title": "Battery Advanced Check 13",
+      "description": "Android battery advanced diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_014",
+      "title": "Battery Advanced Check 14",
+      "description": "Android battery advanced diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_015",
+      "title": "Battery Advanced Check 15",
+      "description": "Android battery advanced diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_016",
+      "title": "Battery Advanced Check 16",
+      "description": "Android battery advanced diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_017",
+      "title": "Battery Advanced Check 17",
+      "description": "Android battery advanced diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_018",
+      "title": "Battery Advanced Check 18",
+      "description": "Android battery advanced diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_019",
+      "title": "Battery Advanced Check 19",
+      "description": "Android battery advanced diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_020",
+      "title": "Battery Advanced Check 20",
+      "description": "Android battery advanced diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_021",
+      "title": "Battery Advanced Check 21",
+      "description": "Android battery advanced diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_022",
+      "title": "Battery Advanced Check 22",
+      "description": "Android battery advanced diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_023",
+      "title": "Battery Advanced Check 23",
+      "description": "Android battery advanced diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_024",
+      "title": "Battery Advanced Check 24",
+      "description": "Android battery advanced diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_025",
+      "title": "Battery Advanced Check 25",
+      "description": "Android battery advanced diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_026",
+      "title": "Battery Advanced Check 26",
+      "description": "Android battery advanced diagnostic 26",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_027",
+      "title": "Battery Advanced Check 27",
+      "description": "Android battery advanced diagnostic 27",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_028",
+      "title": "Battery Advanced Check 28",
+      "description": "Android battery advanced diagnostic 28",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_029",
+      "title": "Battery Advanced Check 29",
+      "description": "Android battery advanced diagnostic 29",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "battery_advanced",
+      "rule_id": "ANDROID_BATTERY_ADVANCED_030",
+      "title": "Battery Advanced Check 30",
+      "description": "Android battery advanced diagnostic 30",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys battery_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "battery",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

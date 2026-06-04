@@ -1,0 +1,774 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_001",
+      "title": "Applications Diagnostic 1",
+      "description": "Comprehensive applications check number 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_002",
+      "title": "Applications Diagnostic 2",
+      "description": "Comprehensive applications check number 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_003",
+      "title": "Applications Diagnostic 3",
+      "description": "Comprehensive applications check number 3",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_004",
+      "title": "Applications Diagnostic 4",
+      "description": "Comprehensive applications check number 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_005",
+      "title": "Applications Diagnostic 5",
+      "description": "Comprehensive applications check number 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_006",
+      "title": "Applications Diagnostic 6",
+      "description": "Comprehensive applications check number 6",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_007",
+      "title": "Applications Diagnostic 7",
+      "description": "Comprehensive applications check number 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_008",
+      "title": "Applications Diagnostic 8",
+      "description": "Comprehensive applications check number 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_009",
+      "title": "Applications Diagnostic 9",
+      "description": "Comprehensive applications check number 9",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_010",
+      "title": "Applications Diagnostic 10",
+      "description": "Comprehensive applications check number 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_011",
+      "title": "Applications Diagnostic 11",
+      "description": "Comprehensive applications check number 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_012",
+      "title": "Applications Diagnostic 12",
+      "description": "Comprehensive applications check number 12",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_013",
+      "title": "Applications Diagnostic 13",
+      "description": "Comprehensive applications check number 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_014",
+      "title": "Applications Diagnostic 14",
+      "description": "Comprehensive applications check number 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_015",
+      "title": "Applications Diagnostic 15",
+      "description": "Comprehensive applications check number 15",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_016",
+      "title": "Applications Diagnostic 16",
+      "description": "Comprehensive applications check number 16",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_017",
+      "title": "Applications Diagnostic 17",
+      "description": "Comprehensive applications check number 17",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_018",
+      "title": "Applications Diagnostic 18",
+      "description": "Comprehensive applications check number 18",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_019",
+      "title": "Applications Diagnostic 19",
+      "description": "Comprehensive applications check number 19",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_020",
+      "title": "Applications Diagnostic 20",
+      "description": "Comprehensive applications check number 20",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_021",
+      "title": "Applications Diagnostic 21",
+      "description": "Comprehensive applications check number 21",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_022",
+      "title": "Applications Diagnostic 22",
+      "description": "Comprehensive applications check number 22",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_023",
+      "title": "Applications Diagnostic 23",
+      "description": "Comprehensive applications check number 23",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_024",
+      "title": "Applications Diagnostic 24",
+      "description": "Comprehensive applications check number 24",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_025",
+      "title": "Applications Diagnostic 25",
+      "description": "Comprehensive applications check number 25",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_026",
+      "title": "Applications Diagnostic 26",
+      "description": "Comprehensive applications check number 26",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_027",
+      "title": "Applications Diagnostic 27",
+      "description": "Comprehensive applications check number 27",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_028",
+      "title": "Applications Diagnostic 28",
+      "description": "Comprehensive applications check number 28",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_029",
+      "title": "Applications Diagnostic 29",
+      "description": "Comprehensive applications check number 29",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_030",
+      "title": "Applications Diagnostic 30",
+      "description": "Comprehensive applications check number 30",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_031",
+      "title": "Applications Diagnostic 31",
+      "description": "Comprehensive applications check number 31",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_032",
+      "title": "Applications Diagnostic 32",
+      "description": "Comprehensive applications check number 32",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_033",
+      "title": "Applications Diagnostic 33",
+      "description": "Comprehensive applications check number 33",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_034",
+      "title": "Applications Diagnostic 34",
+      "description": "Comprehensive applications check number 34",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "applications",
+      "rule_id": "MACOS_APPLICATIONS_035",
+      "title": "Applications Diagnostic 35",
+      "description": "Comprehensive applications check number 35",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep applications"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "applications",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

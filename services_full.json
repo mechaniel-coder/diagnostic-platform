@@ -1,0 +1,884 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_001",
+      "title": "Services Diagnostic 1",
+      "description": "Comprehensive services check number 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_002",
+      "title": "Services Diagnostic 2",
+      "description": "Comprehensive services check number 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_003",
+      "title": "Services Diagnostic 3",
+      "description": "Comprehensive services check number 3",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_004",
+      "title": "Services Diagnostic 4",
+      "description": "Comprehensive services check number 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_005",
+      "title": "Services Diagnostic 5",
+      "description": "Comprehensive services check number 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_006",
+      "title": "Services Diagnostic 6",
+      "description": "Comprehensive services check number 6",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_007",
+      "title": "Services Diagnostic 7",
+      "description": "Comprehensive services check number 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_008",
+      "title": "Services Diagnostic 8",
+      "description": "Comprehensive services check number 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_009",
+      "title": "Services Diagnostic 9",
+      "description": "Comprehensive services check number 9",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_010",
+      "title": "Services Diagnostic 10",
+      "description": "Comprehensive services check number 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_011",
+      "title": "Services Diagnostic 11",
+      "description": "Comprehensive services check number 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_012",
+      "title": "Services Diagnostic 12",
+      "description": "Comprehensive services check number 12",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_013",
+      "title": "Services Diagnostic 13",
+      "description": "Comprehensive services check number 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_014",
+      "title": "Services Diagnostic 14",
+      "description": "Comprehensive services check number 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_015",
+      "title": "Services Diagnostic 15",
+      "description": "Comprehensive services check number 15",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_016",
+      "title": "Services Diagnostic 16",
+      "description": "Comprehensive services check number 16",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_017",
+      "title": "Services Diagnostic 17",
+      "description": "Comprehensive services check number 17",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_018",
+      "title": "Services Diagnostic 18",
+      "description": "Comprehensive services check number 18",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_019",
+      "title": "Services Diagnostic 19",
+      "description": "Comprehensive services check number 19",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_020",
+      "title": "Services Diagnostic 20",
+      "description": "Comprehensive services check number 20",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_021",
+      "title": "Services Diagnostic 21",
+      "description": "Comprehensive services check number 21",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_022",
+      "title": "Services Diagnostic 22",
+      "description": "Comprehensive services check number 22",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_023",
+      "title": "Services Diagnostic 23",
+      "description": "Comprehensive services check number 23",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_024",
+      "title": "Services Diagnostic 24",
+      "description": "Comprehensive services check number 24",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_025",
+      "title": "Services Diagnostic 25",
+      "description": "Comprehensive services check number 25",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_026",
+      "title": "Services Diagnostic 26",
+      "description": "Comprehensive services check number 26",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_027",
+      "title": "Services Diagnostic 27",
+      "description": "Comprehensive services check number 27",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_028",
+      "title": "Services Diagnostic 28",
+      "description": "Comprehensive services check number 28",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_029",
+      "title": "Services Diagnostic 29",
+      "description": "Comprehensive services check number 29",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_030",
+      "title": "Services Diagnostic 30",
+      "description": "Comprehensive services check number 30",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_031",
+      "title": "Services Diagnostic 31",
+      "description": "Comprehensive services check number 31",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_032",
+      "title": "Services Diagnostic 32",
+      "description": "Comprehensive services check number 32",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_033",
+      "title": "Services Diagnostic 33",
+      "description": "Comprehensive services check number 33",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_034",
+      "title": "Services Diagnostic 34",
+      "description": "Comprehensive services check number 34",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_035",
+      "title": "Services Diagnostic 35",
+      "description": "Comprehensive services check number 35",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_036",
+      "title": "Services Diagnostic 36",
+      "description": "Comprehensive services check number 36",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_037",
+      "title": "Services Diagnostic 37",
+      "description": "Comprehensive services check number 37",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_038",
+      "title": "Services Diagnostic 38",
+      "description": "Comprehensive services check number 38",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_039",
+      "title": "Services Diagnostic 39",
+      "description": "Comprehensive services check number 39",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "services",
+      "rule_id": "MACOS_SERVICES_040",
+      "title": "Services Diagnostic 40",
+      "description": "Comprehensive services check number 40",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep services"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "services",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

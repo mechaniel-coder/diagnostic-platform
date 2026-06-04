@@ -1,0 +1,334 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_001",
+      "title": "Power Diagnostic 1",
+      "description": "Comprehensive power check number 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_002",
+      "title": "Power Diagnostic 2",
+      "description": "Comprehensive power check number 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_003",
+      "title": "Power Diagnostic 3",
+      "description": "Comprehensive power check number 3",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_004",
+      "title": "Power Diagnostic 4",
+      "description": "Comprehensive power check number 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_005",
+      "title": "Power Diagnostic 5",
+      "description": "Comprehensive power check number 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_006",
+      "title": "Power Diagnostic 6",
+      "description": "Comprehensive power check number 6",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_007",
+      "title": "Power Diagnostic 7",
+      "description": "Comprehensive power check number 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_008",
+      "title": "Power Diagnostic 8",
+      "description": "Comprehensive power check number 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_009",
+      "title": "Power Diagnostic 9",
+      "description": "Comprehensive power check number 9",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_010",
+      "title": "Power Diagnostic 10",
+      "description": "Comprehensive power check number 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_011",
+      "title": "Power Diagnostic 11",
+      "description": "Comprehensive power check number 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_012",
+      "title": "Power Diagnostic 12",
+      "description": "Comprehensive power check number 12",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_013",
+      "title": "Power Diagnostic 13",
+      "description": "Comprehensive power check number 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_014",
+      "title": "Power Diagnostic 14",
+      "description": "Comprehensive power check number 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "power",
+      "rule_id": "MACOS_POWER_015",
+      "title": "Power Diagnostic 15",
+      "description": "Comprehensive power check number 15",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep power"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "power",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

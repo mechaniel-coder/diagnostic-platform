@@ -1,0 +1,334 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_001",
+      "title": "Nfc Check 1",
+      "description": "Android nfc diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_002",
+      "title": "Nfc Check 2",
+      "description": "Android nfc diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_003",
+      "title": "Nfc Check 3",
+      "description": "Android nfc diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_004",
+      "title": "Nfc Check 4",
+      "description": "Android nfc diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_005",
+      "title": "Nfc Check 5",
+      "description": "Android nfc diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_006",
+      "title": "Nfc Check 6",
+      "description": "Android nfc diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_007",
+      "title": "Nfc Check 7",
+      "description": "Android nfc diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_008",
+      "title": "Nfc Check 8",
+      "description": "Android nfc diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_009",
+      "title": "Nfc Check 9",
+      "description": "Android nfc diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_010",
+      "title": "Nfc Check 10",
+      "description": "Android nfc diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_011",
+      "title": "Nfc Check 11",
+      "description": "Android nfc diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_012",
+      "title": "Nfc Check 12",
+      "description": "Android nfc diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_013",
+      "title": "Nfc Check 13",
+      "description": "Android nfc diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_014",
+      "title": "Nfc Check 14",
+      "description": "Android nfc diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "nfc",
+      "rule_id": "ANDROID_NFC_015",
+      "title": "Nfc Check 15",
+      "description": "Android nfc diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys nfc"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "nfc",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

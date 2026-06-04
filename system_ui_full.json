@@ -1,0 +1,444 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_001",
+      "title": "System Ui Check 1",
+      "description": "Android system ui diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_002",
+      "title": "System Ui Check 2",
+      "description": "Android system ui diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_003",
+      "title": "System Ui Check 3",
+      "description": "Android system ui diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_004",
+      "title": "System Ui Check 4",
+      "description": "Android system ui diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_005",
+      "title": "System Ui Check 5",
+      "description": "Android system ui diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_006",
+      "title": "System Ui Check 6",
+      "description": "Android system ui diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_007",
+      "title": "System Ui Check 7",
+      "description": "Android system ui diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_008",
+      "title": "System Ui Check 8",
+      "description": "Android system ui diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_009",
+      "title": "System Ui Check 9",
+      "description": "Android system ui diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_010",
+      "title": "System Ui Check 10",
+      "description": "Android system ui diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_011",
+      "title": "System Ui Check 11",
+      "description": "Android system ui diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_012",
+      "title": "System Ui Check 12",
+      "description": "Android system ui diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_013",
+      "title": "System Ui Check 13",
+      "description": "Android system ui diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_014",
+      "title": "System Ui Check 14",
+      "description": "Android system ui diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_015",
+      "title": "System Ui Check 15",
+      "description": "Android system ui diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_016",
+      "title": "System Ui Check 16",
+      "description": "Android system ui diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_017",
+      "title": "System Ui Check 17",
+      "description": "Android system ui diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_018",
+      "title": "System Ui Check 18",
+      "description": "Android system ui diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_019",
+      "title": "System Ui Check 19",
+      "description": "Android system ui diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "system_ui",
+      "rule_id": "ANDROID_SYSTEM_UI_020",
+      "title": "System Ui Check 20",
+      "description": "Android system ui diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys system_ui"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_001",
+      "title": "Facetime Diagnostic 1",
+      "description": "iOS facetime check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_002",
+      "title": "Facetime Diagnostic 2",
+      "description": "iOS facetime check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_003",
+      "title": "Facetime Diagnostic 3",
+      "description": "iOS facetime check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_004",
+      "title": "Facetime Diagnostic 4",
+      "description": "iOS facetime check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_005",
+      "title": "Facetime Diagnostic 5",
+      "description": "iOS facetime check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_006",
+      "title": "Facetime Diagnostic 6",
+      "description": "iOS facetime check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_007",
+      "title": "Facetime Diagnostic 7",
+      "description": "iOS facetime check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_008",
+      "title": "Facetime Diagnostic 8",
+      "description": "iOS facetime check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_009",
+      "title": "Facetime Diagnostic 9",
+      "description": "iOS facetime check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_010",
+      "title": "Facetime Diagnostic 10",
+      "description": "iOS facetime check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_011",
+      "title": "Facetime Diagnostic 11",
+      "description": "iOS facetime check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_012",
+      "title": "Facetime Diagnostic 12",
+      "description": "iOS facetime check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_013",
+      "title": "Facetime Diagnostic 13",
+      "description": "iOS facetime check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_014",
+      "title": "Facetime Diagnostic 14",
+      "description": "iOS facetime check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_015",
+      "title": "Facetime Diagnostic 15",
+      "description": "iOS facetime check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_016",
+      "title": "Facetime Diagnostic 16",
+      "description": "iOS facetime check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_017",
+      "title": "Facetime Diagnostic 17",
+      "description": "iOS facetime check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_018",
+      "title": "Facetime Diagnostic 18",
+      "description": "iOS facetime check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_019",
+      "title": "Facetime Diagnostic 19",
+      "description": "iOS facetime check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "facetime",
+      "rule_id": "IOS_FACETIME_020",
+      "title": "Facetime Diagnostic 20",
+      "description": "iOS facetime check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /facetime/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

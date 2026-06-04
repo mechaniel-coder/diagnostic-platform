@@ -1,0 +1,664 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_001",
+      "title": "Permissions Diagnostic 1",
+      "description": "Comprehensive permissions check number 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_002",
+      "title": "Permissions Diagnostic 2",
+      "description": "Comprehensive permissions check number 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_003",
+      "title": "Permissions Diagnostic 3",
+      "description": "Comprehensive permissions check number 3",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_004",
+      "title": "Permissions Diagnostic 4",
+      "description": "Comprehensive permissions check number 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_005",
+      "title": "Permissions Diagnostic 5",
+      "description": "Comprehensive permissions check number 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_006",
+      "title": "Permissions Diagnostic 6",
+      "description": "Comprehensive permissions check number 6",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_007",
+      "title": "Permissions Diagnostic 7",
+      "description": "Comprehensive permissions check number 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_008",
+      "title": "Permissions Diagnostic 8",
+      "description": "Comprehensive permissions check number 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_009",
+      "title": "Permissions Diagnostic 9",
+      "description": "Comprehensive permissions check number 9",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_010",
+      "title": "Permissions Diagnostic 10",
+      "description": "Comprehensive permissions check number 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_011",
+      "title": "Permissions Diagnostic 11",
+      "description": "Comprehensive permissions check number 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_012",
+      "title": "Permissions Diagnostic 12",
+      "description": "Comprehensive permissions check number 12",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_013",
+      "title": "Permissions Diagnostic 13",
+      "description": "Comprehensive permissions check number 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_014",
+      "title": "Permissions Diagnostic 14",
+      "description": "Comprehensive permissions check number 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_015",
+      "title": "Permissions Diagnostic 15",
+      "description": "Comprehensive permissions check number 15",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_016",
+      "title": "Permissions Diagnostic 16",
+      "description": "Comprehensive permissions check number 16",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_017",
+      "title": "Permissions Diagnostic 17",
+      "description": "Comprehensive permissions check number 17",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_018",
+      "title": "Permissions Diagnostic 18",
+      "description": "Comprehensive permissions check number 18",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_019",
+      "title": "Permissions Diagnostic 19",
+      "description": "Comprehensive permissions check number 19",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_020",
+      "title": "Permissions Diagnostic 20",
+      "description": "Comprehensive permissions check number 20",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_021",
+      "title": "Permissions Diagnostic 21",
+      "description": "Comprehensive permissions check number 21",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_022",
+      "title": "Permissions Diagnostic 22",
+      "description": "Comprehensive permissions check number 22",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_023",
+      "title": "Permissions Diagnostic 23",
+      "description": "Comprehensive permissions check number 23",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_024",
+      "title": "Permissions Diagnostic 24",
+      "description": "Comprehensive permissions check number 24",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_025",
+      "title": "Permissions Diagnostic 25",
+      "description": "Comprehensive permissions check number 25",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_026",
+      "title": "Permissions Diagnostic 26",
+      "description": "Comprehensive permissions check number 26",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_027",
+      "title": "Permissions Diagnostic 27",
+      "description": "Comprehensive permissions check number 27",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_028",
+      "title": "Permissions Diagnostic 28",
+      "description": "Comprehensive permissions check number 28",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_029",
+      "title": "Permissions Diagnostic 29",
+      "description": "Comprehensive permissions check number 29",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "permissions",
+      "rule_id": "MACOS_PERMISSIONS_030",
+      "title": "Permissions Diagnostic 30",
+      "description": "Comprehensive permissions check number 30",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "permissions",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

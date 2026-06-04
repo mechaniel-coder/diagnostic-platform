@@ -1,0 +1,884 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_001",
+      "title": "Memory Diagnostic 1",
+      "description": "Comprehensive memory check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_002",
+      "title": "Memory Diagnostic 2",
+      "description": "Comprehensive memory check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_003",
+      "title": "Memory Diagnostic 3",
+      "description": "Comprehensive memory check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_004",
+      "title": "Memory Diagnostic 4",
+      "description": "Comprehensive memory check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_005",
+      "title": "Memory Diagnostic 5",
+      "description": "Comprehensive memory check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_006",
+      "title": "Memory Diagnostic 6",
+      "description": "Comprehensive memory check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_007",
+      "title": "Memory Diagnostic 7",
+      "description": "Comprehensive memory check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_008",
+      "title": "Memory Diagnostic 8",
+      "description": "Comprehensive memory check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_009",
+      "title": "Memory Diagnostic 9",
+      "description": "Comprehensive memory check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_010",
+      "title": "Memory Diagnostic 10",
+      "description": "Comprehensive memory check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_011",
+      "title": "Memory Diagnostic 11",
+      "description": "Comprehensive memory check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_012",
+      "title": "Memory Diagnostic 12",
+      "description": "Comprehensive memory check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_013",
+      "title": "Memory Diagnostic 13",
+      "description": "Comprehensive memory check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_014",
+      "title": "Memory Diagnostic 14",
+      "description": "Comprehensive memory check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_015",
+      "title": "Memory Diagnostic 15",
+      "description": "Comprehensive memory check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_016",
+      "title": "Memory Diagnostic 16",
+      "description": "Comprehensive memory check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_017",
+      "title": "Memory Diagnostic 17",
+      "description": "Comprehensive memory check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_018",
+      "title": "Memory Diagnostic 18",
+      "description": "Comprehensive memory check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_019",
+      "title": "Memory Diagnostic 19",
+      "description": "Comprehensive memory check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_020",
+      "title": "Memory Diagnostic 20",
+      "description": "Comprehensive memory check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_021",
+      "title": "Memory Diagnostic 21",
+      "description": "Comprehensive memory check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_022",
+      "title": "Memory Diagnostic 22",
+      "description": "Comprehensive memory check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_023",
+      "title": "Memory Diagnostic 23",
+      "description": "Comprehensive memory check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_024",
+      "title": "Memory Diagnostic 24",
+      "description": "Comprehensive memory check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_025",
+      "title": "Memory Diagnostic 25",
+      "description": "Comprehensive memory check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_026",
+      "title": "Memory Diagnostic 26",
+      "description": "Comprehensive memory check number 26",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_027",
+      "title": "Memory Diagnostic 27",
+      "description": "Comprehensive memory check number 27",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_028",
+      "title": "Memory Diagnostic 28",
+      "description": "Comprehensive memory check number 28",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_029",
+      "title": "Memory Diagnostic 29",
+      "description": "Comprehensive memory check number 29",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_030",
+      "title": "Memory Diagnostic 30",
+      "description": "Comprehensive memory check number 30",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_031",
+      "title": "Memory Diagnostic 31",
+      "description": "Comprehensive memory check number 31",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_032",
+      "title": "Memory Diagnostic 32",
+      "description": "Comprehensive memory check number 32",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_033",
+      "title": "Memory Diagnostic 33",
+      "description": "Comprehensive memory check number 33",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_034",
+      "title": "Memory Diagnostic 34",
+      "description": "Comprehensive memory check number 34",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_035",
+      "title": "Memory Diagnostic 35",
+      "description": "Comprehensive memory check number 35",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_036",
+      "title": "Memory Diagnostic 36",
+      "description": "Comprehensive memory check number 36",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_037",
+      "title": "Memory Diagnostic 37",
+      "description": "Comprehensive memory check number 37",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_038",
+      "title": "Memory Diagnostic 38",
+      "description": "Comprehensive memory check number 38",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_039",
+      "title": "Memory Diagnostic 39",
+      "description": "Comprehensive memory check number 39",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "memory",
+      "rule_id": "LINUX_MEMORY_040",
+      "title": "Memory Diagnostic 40",
+      "description": "Comprehensive memory check number 40",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status memory"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "memory",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

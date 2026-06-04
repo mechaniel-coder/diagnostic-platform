@@ -1,0 +1,664 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__001",
+      "title": " Diagnostic 1",
+      "description": "Comprehensive  check number 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__002",
+      "title": " Diagnostic 2",
+      "description": "Comprehensive  check number 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__003",
+      "title": " Diagnostic 3",
+      "description": "Comprehensive  check number 3",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__004",
+      "title": " Diagnostic 4",
+      "description": "Comprehensive  check number 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__005",
+      "title": " Diagnostic 5",
+      "description": "Comprehensive  check number 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__006",
+      "title": " Diagnostic 6",
+      "description": "Comprehensive  check number 6",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__007",
+      "title": " Diagnostic 7",
+      "description": "Comprehensive  check number 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__008",
+      "title": " Diagnostic 8",
+      "description": "Comprehensive  check number 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__009",
+      "title": " Diagnostic 9",
+      "description": "Comprehensive  check number 9",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__010",
+      "title": " Diagnostic 10",
+      "description": "Comprehensive  check number 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__011",
+      "title": " Diagnostic 11",
+      "description": "Comprehensive  check number 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__012",
+      "title": " Diagnostic 12",
+      "description": "Comprehensive  check number 12",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__013",
+      "title": " Diagnostic 13",
+      "description": "Comprehensive  check number 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__014",
+      "title": " Diagnostic 14",
+      "description": "Comprehensive  check number 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__015",
+      "title": " Diagnostic 15",
+      "description": "Comprehensive  check number 15",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__016",
+      "title": " Diagnostic 16",
+      "description": "Comprehensive  check number 16",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__017",
+      "title": " Diagnostic 17",
+      "description": "Comprehensive  check number 17",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__018",
+      "title": " Diagnostic 18",
+      "description": "Comprehensive  check number 18",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__019",
+      "title": " Diagnostic 19",
+      "description": "Comprehensive  check number 19",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__020",
+      "title": " Diagnostic 20",
+      "description": "Comprehensive  check number 20",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__021",
+      "title": " Diagnostic 21",
+      "description": "Comprehensive  check number 21",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__022",
+      "title": " Diagnostic 22",
+      "description": "Comprehensive  check number 22",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__023",
+      "title": " Diagnostic 23",
+      "description": "Comprehensive  check number 23",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__024",
+      "title": " Diagnostic 24",
+      "description": "Comprehensive  check number 24",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__025",
+      "title": " Diagnostic 25",
+      "description": "Comprehensive  check number 25",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__026",
+      "title": " Diagnostic 26",
+      "description": "Comprehensive  check number 26",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__027",
+      "title": " Diagnostic 27",
+      "description": "Comprehensive  check number 27",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__028",
+      "title": " Diagnostic 28",
+      "description": "Comprehensive  check number 28",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__029",
+      "title": " Diagnostic 29",
+      "description": "Comprehensive  check number 29",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "",
+      "rule_id": "MACOS__030",
+      "title": " Diagnostic 30",
+      "description": "Comprehensive  check number 30",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep "
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "system",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

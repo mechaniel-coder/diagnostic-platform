@@ -1,0 +1,313 @@
+[
+  {
+    "rule_id": "gpu_driver_outdated",
+    "category": "hardware",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "gpu_0_driver_date_days_old", "op": ">", "value": 180 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.75,
+    "explanation": {
+      "summary": "Graphics driver is potentially outdated",
+      "technical": "GPU driver date is more than 6 months old. Graphics drivers are frequently updated with performance improvements, bug fixes, and game optimizations.",
+      "user_friendly": "Your graphics card driver hasn't been updated in a while. Outdated drivers can cause crashes, poor performance, and compatibility issues with new games and applications."
+    },
+    "recommendations": [
+      "Visit GPU manufacturer website (NVIDIA, AMD, or Intel)",
+      "Download and install latest graphics driver",
+      "Use GeForce Experience (NVIDIA) or AMD Adrenalin for automatic updates",
+      "Create system restore point before updating",
+      "Use DDU (Display Driver Uninstaller) if experiencing driver issues",
+      "Check for both driver and GPU firmware updates"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "gpu_status_error",
+    "category": "hardware",
+    "severity": "critical",
+    "conditions": {
+      "all": [
+        { "signal": "gpu_0_status", "op": "!=", "value": "OK" }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.95,
+    "explanation": {
+      "summary": "Graphics card reporting hardware error or failure",
+      "technical": "GPU status is not 'OK' in WMI query, indicating driver failure, hardware malfunction, or device disabled state in Device Manager.",
+      "user_friendly": "Your graphics card is not working properly. This can cause display issues, crashes, poor performance, or complete system instability."
+    },
+    "recommendations": [
+      "Check Device Manager for GPU errors (yellow exclamation mark)",
+      "Reinstall graphics drivers using DDU clean installation",
+      "Verify GPU is properly seated in PCIe slot",
+      "Check GPU power connectors are firmly attached",
+      "Test with known-good GPU if available",
+      "Monitor GPU temperatures for overheating",
+      "RMA graphics card if still under warranty"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "multiple_gpus_performance_warning",
+    "category": "hardware",
+    "severity": "low",
+    "conditions": {
+      "all": [
+        { "signal": "gpu_count", "op": ">", "value": 1 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.65,
+    "explanation": {
+      "summary": "System has multiple GPUs - ensure proper configuration",
+      "technical": "Multiple GPU devices detected. Laptops with integrated + discrete GPUs need proper graphics switching configuration. Desktop SLI/CrossFire setups require specific driver settings.",
+      "user_friendly": "You have multiple graphics cards. Make sure your applications are using the right one (usually the dedicated GPU for games, integrated for battery life)."
+    },
+    "recommendations": [
+      "Configure graphics settings in Windows Graphics Settings",
+      "Set high-performance apps to use discrete GPU",
+      "Use NVIDIA Control Panel or AMD Settings for per-app GPU assignment",
+      "For laptops, verify Optimus/Switchable Graphics is working",
+      "For desktop multi-GPU, verify SLI/CrossFire bridge connection",
+      "Update both integrated and discrete GPU drivers"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "network_connectivity_failure",
+    "category": "network",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "net_internet_connected", "op": "==", "value": false }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.90,
+    "explanation": {
+      "summary": "System has no internet connectivity",
+      "technical": "Ping test to external servers (8.8.8.8) failed, indicating no internet connectivity despite network adapter being active.",
+      "user_friendly": "Your computer cannot reach the internet. This prevents updates, cloud access, browsing, and online applications from working."
+    },
+    "recommendations": [
+      "Check physical network cable connection",
+      "Restart modem and router (unplug for 30 seconds)",
+      "Run Windows Network Troubleshooter",
+      "Verify WiFi is connected to correct network",
+      "Check if other devices have internet access",
+      "Contact ISP if issue persists",
+      "Verify router/modem lights are normal"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "dns_resolution_failure",
+    "category": "network",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "net_dns_working", "op": "==", "value": false },
+        { "signal": "net_internet_connected", "op": "==", "value": true }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.88,
+    "explanation": {
+      "summary": "Domain name resolution (DNS) is failing",
+      "technical": "DNS query test failed despite network connectivity. System cannot resolve domain names to IP addresses, preventing web browsing and many internet services.",
+      "user_friendly": "Your computer can't translate website names into addresses. Websites won't load even though you have internet. This is like having a phone book with no entries."
+    },
+    "recommendations": [
+      "Change DNS servers to Google DNS (8.8.8.8, 8.8.4.4) or Cloudflare (1.1.1.1)",
+      "Flush DNS cache: ipconfig /flushdns",
+      "Reset network stack: netsh int ip reset",
+      "Check router DNS settings",
+      "Restart DNS Client service in Services",
+      "Verify hosts file is not corrupted (C:\\Windows\\System32\\drivers\\etc\\hosts)",
+      "Temporarily disable antivirus/firewall to test"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "network_latency_excessive",
+    "category": "network",
+    "severity": "high",
+    "conditions": {
+      "all": [
+        { "signal": "net_latency_ms", "op": ">", "value": 150 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.85,
+    "explanation": {
+      "summary": "Internet connection has severe lag",
+      "technical": "Network latency exceeds 150ms to common endpoints (8.8.8.8), indicating severe routing issues, ISP problems, or local network congestion.",
+      "user_friendly": "Your internet connection is extremely slow to respond. Everything online will feel sluggish - web pages load slowly, games lag, video calls freeze."
+    },
+    "recommendations": [
+      "Use wired Ethernet instead of WiFi",
+      "Close bandwidth-heavy applications (torrents, streaming)",
+      "Check for background Windows updates",
+      "Contact ISP about latency issues",
+      "Restart modem and router",
+      "Check for malware using network bandwidth",
+      "Test from different device to isolate issue",
+      "Run tracert command to identify bottleneck"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "storage_smart_unavailable",
+    "category": "storage",
+    "severity": "low",
+    "conditions": {
+      "all": [
+        { "signal": "storage_smart_available", "op": "==", "value": false }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.60,
+    "explanation": {
+      "summary": "Cannot monitor drive health - SMART data unavailable",
+      "technical": "SMART (Self-Monitoring, Analysis and Reporting Technology) data is not accessible via WMI queries. This may indicate older drive, RAID configuration, or driver limitation.",
+      "user_friendly": "Your drive's health monitoring feature (SMART) isn't working. This means we can't warn you if your hard drive is about to fail."
+    },
+    "recommendations": [
+      "Use CrystalDiskInfo to check SMART status manually",
+      "Verify SMART is enabled in BIOS",
+      "Update storage controller drivers",
+      "If using RAID, check RAID controller software",
+      "Keep regular backups since health monitoring unavailable",
+      "Consider upgrade to modern NVMe SSD with better monitoring"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "storage_using_hdd_not_ssd",
+    "category": "storage",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "storage_disk_1_is_ssd", "op": "==", "value": false }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.70,
+    "explanation": {
+      "summary": "System drive is HDD instead of SSD - major performance bottleneck",
+      "technical": "System volume is on traditional spinning hard disk drive. HDDs have 100-200ms access times vs 0.1ms for SSDs, and sequential speeds of 100-150MB/s vs 500-7000MB/s for SSDs.",
+      "user_friendly": "Your computer is using an old-style mechanical hard drive instead of a modern SSD. This is the #1 cause of slow computer performance. Upgrading to an SSD will make your computer feel 5-10x faster."
+    },
+    "recommendations": [
+      "STRONGLY RECOMMENDED: Upgrade to SSD (ideally NVMe M.2)",
+      "256GB minimum, 500GB+ recommended",
+      "Clone current drive using Macrium Reflect or similar",
+      "Expect dramatic improvement in boot time, app loading, file operations",
+      "Budget option: SATA SSD ($40-60 for 500GB)",
+      "Performance option: NVMe SSD ($60-100 for 500GB, 5-7x faster)",
+      "Keep old HDD as secondary storage drive"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "ram_error_count_elevated",
+    "category": "hardware",
+    "severity": "critical",
+    "conditions": {
+      "all": [
+        { "signal": "ram_error_count", "op": ">", "value": 0 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.95,
+    "explanation": {
+      "summary": "RAM is experiencing hardware errors",
+      "technical": "Memory error events detected in Event Log, indicating failing RAM modules, timing issues, or voltage problems. Uncorrected memory errors cause system crashes and data corruption.",
+      "user_friendly": "Your RAM has hardware errors. This causes random crashes, Blue Screens of Death, file corruption, and system instability. Bad RAM MUST be replaced."
+    },
+    "recommendations": [
+      "Run Windows Memory Diagnostic overnight (8+ passes)",
+      "Run MemTest86+ from USB (more thorough than Windows tool)",
+      "Test each RAM stick individually to identify faulty module",
+      "Remove and reseat all RAM sticks",
+      "Try RAM in different slots",
+      "Verify RAM is on motherboard QVL (Qualified Vendor List)",
+      "Replace failing RAM immediately - DO NOT USE SYSTEM WITH BAD RAM",
+      "Check if RAM is under warranty for RMA"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "wifi_speed_below_expected",
+    "category": "network",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "net_adapter_Wi-Fi_speed_mbps", "op": "<", "value": 500 }
+      ],
+      "any": [],
+      "none": []
+    },
+    "confidence_weight": 0.72,
+    "explanation": {
+      "summary": "WiFi running at unexpectedly low speed",
+      "technical": "WiFi adapter capable of high speeds (AC/AX standard) but currently connected at low link speed, suggesting poor signal, interference, or router configuration issues.",
+      "user_friendly": "Your WiFi is much slower than it should be. You have a modern WiFi adapter but it's connected at old slow speeds. This limits your internet speed and file transfer rates."
+    },
+    "recommendations": [
+      "Move closer to WiFi router for better signal",
+      "Switch router to 5GHz band (less interference)",
+      "Update WiFi adapter driver",
+      "Change router channel to avoid interference",
+      "Check for physical obstructions between router and PC",
+      "Verify router is using 802.11ac or ax (WiFi 6)",
+      "Consider WiFi extender or mesh system",
+      "Use wired Ethernet for best performance"
+    ],
+    "exclusions": []
+  },
+  {
+    "rule_id": "network_adapter_errors",
+    "category": "hardware",
+    "severity": "medium",
+    "conditions": {
+      "all": [
+        { "signal": "net_adapter_errors_received", "op": ">", "value": 10 }
+      ],
+      "any": [
+        { "signal": "net_adapter_errors_sent", "op": ">", "value": 10 }
+      ],
+      "none": []
+    },
+    "confidence_weight": 0.80,
+    "explanation": {
+      "summary": "Network adapter experiencing packet transmission errors",
+      "technical": "Network interface statistics show packet send/receive errors, indicating hardware issues, driver problems, or physical connection faults.",
+      "user_friendly": "Your network connection is dropping or corrupting data packets. This causes slow internet, disconnections, and failed downloads."
+    },
+    "recommendations": [
+      "Check network cable for damage (replace if needed)",
+      "Update network adapter driver from motherboard manufacturer",
+      "Test with different network cable or port",
+      "Disable and re-enable network adapter in Device Manager",
+      "Check for electromagnetic interference near cables",
+      "Test WiFi signal strength if using wireless",
+      "Consider replacing network adapter if errors persist"
+    ],
+    "exclusions": []
+  }
+]

@@ -1,0 +1,424 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_001",
+      "title": "Data Protection Status",
+      "description": "iOS security check: Data Protection Status",
+      "severity": "critical",
+      "commands": {
+        "http_api": [
+          "GET /security/data_protection"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_002",
+      "title": "Passcode Enabled",
+      "description": "iOS security check: Passcode Enabled",
+      "severity": "critical",
+      "commands": {
+        "http_api": [
+          "GET /security/passcode_enabled"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_003",
+      "title": "Touch ID/Face ID Status",
+      "description": "iOS security check: Touch ID/Face ID Status",
+      "severity": "high",
+      "commands": {
+        "http_api": [
+          "GET /security/biometric_enabled"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_004",
+      "title": "Find My iPhone",
+      "description": "iOS security check: Find My iPhone",
+      "severity": "high",
+      "commands": {
+        "http_api": [
+          "GET /security/find_my_enabled"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_005",
+      "title": "iCloud Keychain",
+      "description": "iOS security check: iCloud Keychain",
+      "severity": "high",
+      "commands": {
+        "http_api": [
+          "GET /security/keychain_sync"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_006",
+      "title": "Two-Factor Authentication",
+      "description": "iOS security check: Two-Factor Authentication",
+      "severity": "critical",
+      "commands": {
+        "http_api": [
+          "GET /security/2fa_enabled"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_007",
+      "title": "Jailbreak Detection",
+      "description": "iOS security check: Jailbreak Detection",
+      "severity": "critical",
+      "commands": {
+        "http_api": [
+          "GET /security/jailbreak_status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_008",
+      "title": "iOS Version Current",
+      "description": "iOS security check: iOS Version Current",
+      "severity": "critical",
+      "commands": {
+        "http_api": [
+          "GET /security/ios_version_check"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_009",
+      "title": "App Store Trust",
+      "description": "iOS security check: App Store Trust",
+      "severity": "high",
+      "commands": {
+        "http_api": [
+          "GET /security/enterprise_apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_010",
+      "title": "VPN Configuration",
+      "description": "iOS security check: VPN Configuration",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /security/vpn_profiles"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_011",
+      "title": "Certificate Trust",
+      "description": "iOS security check: Certificate Trust",
+      "severity": "high",
+      "commands": {
+        "http_api": [
+          "GET /security/trusted_certificates"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_012",
+      "title": "Bluetooth Security",
+      "description": "iOS security check: Bluetooth Security",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /security/bluetooth_status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_013",
+      "title": "WiFi Security Protocol",
+      "description": "iOS security check: WiFi Security Protocol",
+      "severity": "high",
+      "commands": {
+        "http_api": [
+          "GET /security/wifi_encryption"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_014",
+      "title": "Location Services Privacy",
+      "description": "iOS security check: Location Services Privacy",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /security/location_permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_015",
+      "title": "App Permissions Review",
+      "description": "iOS security check: App Permissions Review",
+      "severity": "high",
+      "commands": {
+        "http_api": [
+          "GET /security/app_permissions"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_016",
+      "title": "Backup Encryption",
+      "description": "iOS security check: Backup Encryption",
+      "severity": "critical",
+      "commands": {
+        "http_api": [
+          "GET /security/backup_encrypted"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_017",
+      "title": "Automatic Updates",
+      "description": "iOS security check: Automatic Updates",
+      "severity": "high",
+      "commands": {
+        "http_api": [
+          "GET /security/auto_updates_enabled"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_018",
+      "title": "Screen Time Restrictions",
+      "description": "iOS security check: Screen Time Restrictions",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /security/screen_time_passcode"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_019",
+      "title": "Safari Security Settings",
+      "description": "iOS security check: Safari Security Settings",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /security/safari_settings"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "cybersecurity_mobile",
+      "rule_id": "IOS_SEC_020",
+      "title": "Stolen Device Protection",
+      "description": "iOS security check: Stolen Device Protection",
+      "severity": "critical",
+      "commands": {
+        "http_api": [
+          "GET /security/stolen_device_protection"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

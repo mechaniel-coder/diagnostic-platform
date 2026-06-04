@@ -1,0 +1,299 @@
+ษอออออออออออออออออออออออออออออออออออออออออออออออออออออออออออป
+บ        DIAGNOSTIC PLATFORM - PAID EDITION                 บ
+บ                 Full System Analysis                      บ
+ศอออออออออออออออออออออออออออออออออออออออออออออออออออออออออออผ
+
+License Status: Valid Offline license
+
+๛ Licensed to hardware ID: 718afa074043e7c0...
+๛ Authorized rule packs: core_instability, thermal_advanced, performance_bottleneck, hardware_health
+
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ PHASE 1: COMPREHENSIVE DATA COLLECTION
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+
+[CPU] Collecting data... ๛ 8 signals (1130ms)
+[RAM] Collecting data... ๛ 11 signals (174ms)
+[Storage] Collecting data... ๛ 11 signals (26ms)
+[BIOS] Collecting data... ๛ 11 signals (5035ms)
+[Windows Version] Collecting data... Windows version collector error: String '20260129142956.500000-480' was not recognized as a valid DateTime.
+๛ 13 signals (159ms)
+[GPU] Collecting data... ๛ 18 signals (28ms)
+[Filesystem] Collecting data... ๛ 15 signals (126ms)
+[Performance] Collecting data... ๛ 30 signals (1358ms)
+[Network] Collecting data... ๛ 37 signals (384ms)
+[EventLog] Collecting data... ๛ 15 signals (5569ms)
+
+Total signals collected: 169
+
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ PHASE 2: RULE EVALUATION
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+
+Loading rule pack: core_instability... ๛
+Loading rule pack: thermal_advanced... ๛
+Loading rule pack: performance_bottleneck... ๛
+Loading rule pack: hardware_health... ๛
+
+Analyzing system against rules... 15 issue(s) detected
+
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ DIAGNOSTIC RESULTS
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+
+[CRITICAL] Excessive system errors detected in Event Log
+  Confidence: 95% | Category: stability
+
+  What's happening:
+  Your computer is experiencing serious errors. This means something is repeatedly going wrong - could be failing hardware, bad drivers, or corrupted Windows files.
+
+  Recommendations:
+     Review Event Viewer for specific error patterns and codes
+     Update all device drivers, especially for top error source
+     Run Windows Memory Diagnostic to check for RAM issues
+     Run DISM and SFC to repair Windows system files
+     Check for firmware updates (BIOS, chipset)
+     Consider performing clean Windows installation if errors persist
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[CRITICAL] Graphics card reporting hardware error or failure
+  Confidence: 95% | Category: hardware
+
+  What's happening:
+  Your graphics card is not working properly. This can cause display issues, crashes, poor performance, or complete system instability.
+
+  Recommendations:
+     Check Device Manager for GPU errors (yellow exclamation mark)
+     Reinstall graphics drivers using DDU clean installation
+     Verify GPU is properly seated in PCIe slot
+     Check GPU power connectors are firmly attached
+     Test with known-good GPU if available
+     Monitor GPU temperatures for overheating
+     RMA graphics card if still under warranty
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[HIGH] System drive running out of space
+  Confidence: 95% | Category: storage
+
+  What's happening:
+  Your main hard drive is getting very full. This can slow down your computer and prevent important updates from installing.
+
+  Recommendations:
+     Run Disk Cleanup to remove temporary files
+     Uninstall unused applications
+     Move large files to another drive or external storage
+     Empty Recycle Bin
+     Clear Windows.old folder if present
+     Consider upgrading to a larger drive
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[HIGH] Single component generating excessive errors
+  Confidence: 92% | Category: stability
+
+  What's happening:
+  One specific thing on your computer keeps failing over and over. This needs immediate attention to prevent further issues.
+
+  Recommendations:
+     Check Event Viewer to identify the problematic source
+     Update or reinstall driver/software for the error source
+     If hardware-related, test component isolation
+     Search Microsoft/manufacturer knowledge bases for error codes
+     Consider disabling component if not critical
+     Check for firmware updates for the affected device
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[HIGH] High number of System log errors
+  Confidence: 90% | Category: stability
+
+  What's happening:
+  Windows core system components are generating many errors. This usually means driver problems or hardware not working properly with Windows.
+
+  Recommendations:
+     Identify error source from Event Viewer System log
+     Update drivers for devices showing errors
+     Check for Windows Update pending installs
+     Disable problematic hardware temporarily to isolate issue
+     Review manufacturer support forums for known issues
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[MEDIUM] System is running low on available RAM
+  Confidence: 90% | Category: performance
+
+  What's happening:
+  Your computer is running low on memory. You might notice slowdowns soon if you don't close some programs.
+
+  Recommendations:
+     Close unnecessary applications and browser tabs
+     Check Task Manager for memory usage by process
+     Consider upgrading RAM capacity if this is frequent
+     Disable resource-heavy startup programs
+     Monitor for memory leaks in specific applications
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[MEDIUM] High application crash/error rate
+  Confidence: 85% | Category: stability
+
+  What's happening:
+  Many programs are crashing or experiencing errors. This could be due to corrupted software installations, compatibility issues, or system instability.
+
+  Recommendations:
+     Identify which applications are crashing from Event Viewer
+     Reinstall problematic applications
+     Check for application updates
+     Run System File Checker (sfc /scannow)
+     Verify .NET Framework and Visual C++ redistributables are installed
+     Check if antivirus is causing conflicts
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[MEDIUM] System booting in Legacy BIOS mode instead of UEFI
+  Confidence: 85% | Category: security
+
+  What's happening:
+  Your computer is using old boot technology. Modern systems should use UEFI for better security and features.
+
+  Recommendations:
+     Check if motherboard supports UEFI mode
+     May require Windows reinstallation to convert from MBR to GPT
+     Backup data before attempting conversion
+     Use MBR2GPT tool if on Windows 10/11
+     Enable UEFI in BIOS/UEFI settings
+     Enable Secure Boot after converting to UEFI
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[MEDIUM] Excessive number of running processes
+  Confidence: 80% | Category: performance
+
+  What's happening:
+  Your computer is running too many programs at once. This causes slowdowns as Windows struggles to manage everything.
+
+  Recommendations:
+     Review Task Manager and close unnecessary applications
+     Disable startup programs using Task Manager -> Startup tab
+     Check for malware that may be spawning processes
+     Uninstall bloatware and unnecessary software
+     Use MSConfig or Task Manager to identify startup items
+     Consider clean Windows installation if issue persists
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[MEDIUM] Excessive CPU context switching reducing performance
+  Confidence: 72% | Category: performance
+
+  What's happening:
+  Your CPU is spending too much time switching between programs instead of doing actual work. This happens when too many programs are running at once.
+
+  Recommendations:
+     Reduce number of running applications
+     Disable unnecessary startup programs
+     Check for background processes consuming CPU
+     Identify and close resource-heavy applications
+     Use Process Explorer to see thread count per process
+     Consider upgrading to CPU with more cores if workload requires it
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[MEDIUM] System drive is HDD instead of SSD - major performance bottleneck
+  Confidence: 70% | Category: storage
+
+  What's happening:
+  Your computer is using an old-style mechanical hard drive instead of a modern SSD. This is the #1 cause of slow computer performance. Upgrading to an SSD will make your computer feel 5-10x faster.
+
+  Recommendations:
+     STRONGLY RECOMMENDED: Upgrade to SSD (ideally NVMe M.2)
+     256GB minimum, 500GB+ recommended
+     Clone current drive using Macrium Reflect or similar
+     Expect dramatic improvement in boot time, app loading, file operations
+     Budget option: SATA SSD ($40-60 for 500GB)
+     Performance option: NVMe SSD ($60-100 for 500GB, 5-7x faster)
+     Keep old HDD as secondary storage drive
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[MEDIUM] Too many programs competing for CPU time
+  Confidence: 65% | Category: performance
+
+  What's happening:
+  Your CPU is spending too much time switching between different programs instead of doing actual work. This overhead reduces overall system performance.
+
+  Recommendations:
+     Close unnecessary background applications
+     Disable unnecessary startup programs
+     Check for malware or cryptominers
+     Identify and limit high-priority background tasks
+     Consider process affinity for critical applications
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[LOW] System has multiple GPUs - ensure proper configuration
+  Confidence: 65% | Category: hardware
+
+  What's happening:
+  You have multiple graphics cards. Make sure your applications are using the right one (usually the dedicated GPU for games, integrated for battery life).
+
+  Recommendations:
+     Configure graphics settings in Windows Graphics Settings
+     Set high-performance apps to use discrete GPU
+     Use NVIDIA Control Panel or AMD Settings for per-app GPU assignment
+     For laptops, verify Optimus/Switchable Graphics is working
+     For desktop multi-GPU, verify SLI/CrossFire bridge connection
+     Update both integrated and discrete GPU drivers
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[LOW] WiFi in use for performance-sensitive workload
+  Confidence: 55% | Category: performance
+
+  What's happening:
+  You're using WiFi which adds latency and can be unreliable. For gaming, streaming, or large file transfers, a wired Ethernet connection is much better.
+
+  Recommendations:
+     Use wired Ethernet cable for desktop PCs
+     Especially important for: gaming, video calls, streaming, file transfers
+     Ethernet provides: lower latency, higher bandwidth, more stable connection
+     Consider powerline adapter if router is far away
+     Use Cat6 or Cat6a cable for best performance
+     Position PC near ethernet jack or run cable
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[LOW] Cannot monitor drive health - SMART data unavailable
+  Confidence: 30% | Category: storage
+
+  What's happening:
+  Your drive's health monitoring feature (SMART) isn't working. This means we can't warn you if your hard drive is about to fail.
+
+  Recommendations:
+     Use CrystalDiskInfo to check SMART status manually
+     Verify SMART is enabled in BIOS
+     Update storage controller drivers
+     If using RAID, check RAID controller software
+     Keep regular backups since health monitoring unavailable
+     Consider upgrade to modern NVMe SSD with better monitoring
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ SAVING REPORTS
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+
+Reports saved to:
+  JSON: C:\Users\Jenni\OneDrive\Documents\DiagnosticReports\diagnostic_report_20260204_220507.json
+  TEXT: C:\Users\Jenni\OneDrive\Documents\DiagnosticReports\diagnostic_report_20260204_220507.txt
+
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ DIAGNOSTIC COMPLETE
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+
+Overall Status: ? CRITICAL
+Total Findings: 15
+Signals Analyzed: 169
+
+Press any key to exit...

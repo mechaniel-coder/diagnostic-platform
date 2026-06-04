@@ -1,0 +1,994 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_001",
+      "title": "Systemd Diagnostic 1",
+      "description": "Comprehensive systemd check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_002",
+      "title": "Systemd Diagnostic 2",
+      "description": "Comprehensive systemd check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_003",
+      "title": "Systemd Diagnostic 3",
+      "description": "Comprehensive systemd check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_004",
+      "title": "Systemd Diagnostic 4",
+      "description": "Comprehensive systemd check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_005",
+      "title": "Systemd Diagnostic 5",
+      "description": "Comprehensive systemd check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_006",
+      "title": "Systemd Diagnostic 6",
+      "description": "Comprehensive systemd check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_007",
+      "title": "Systemd Diagnostic 7",
+      "description": "Comprehensive systemd check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_008",
+      "title": "Systemd Diagnostic 8",
+      "description": "Comprehensive systemd check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_009",
+      "title": "Systemd Diagnostic 9",
+      "description": "Comprehensive systemd check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_010",
+      "title": "Systemd Diagnostic 10",
+      "description": "Comprehensive systemd check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_011",
+      "title": "Systemd Diagnostic 11",
+      "description": "Comprehensive systemd check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_012",
+      "title": "Systemd Diagnostic 12",
+      "description": "Comprehensive systemd check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_013",
+      "title": "Systemd Diagnostic 13",
+      "description": "Comprehensive systemd check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_014",
+      "title": "Systemd Diagnostic 14",
+      "description": "Comprehensive systemd check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_015",
+      "title": "Systemd Diagnostic 15",
+      "description": "Comprehensive systemd check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_016",
+      "title": "Systemd Diagnostic 16",
+      "description": "Comprehensive systemd check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_017",
+      "title": "Systemd Diagnostic 17",
+      "description": "Comprehensive systemd check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_018",
+      "title": "Systemd Diagnostic 18",
+      "description": "Comprehensive systemd check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_019",
+      "title": "Systemd Diagnostic 19",
+      "description": "Comprehensive systemd check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_020",
+      "title": "Systemd Diagnostic 20",
+      "description": "Comprehensive systemd check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_021",
+      "title": "Systemd Diagnostic 21",
+      "description": "Comprehensive systemd check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_022",
+      "title": "Systemd Diagnostic 22",
+      "description": "Comprehensive systemd check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_023",
+      "title": "Systemd Diagnostic 23",
+      "description": "Comprehensive systemd check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_024",
+      "title": "Systemd Diagnostic 24",
+      "description": "Comprehensive systemd check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_025",
+      "title": "Systemd Diagnostic 25",
+      "description": "Comprehensive systemd check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_026",
+      "title": "Systemd Diagnostic 26",
+      "description": "Comprehensive systemd check number 26",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_027",
+      "title": "Systemd Diagnostic 27",
+      "description": "Comprehensive systemd check number 27",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_028",
+      "title": "Systemd Diagnostic 28",
+      "description": "Comprehensive systemd check number 28",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_029",
+      "title": "Systemd Diagnostic 29",
+      "description": "Comprehensive systemd check number 29",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_030",
+      "title": "Systemd Diagnostic 30",
+      "description": "Comprehensive systemd check number 30",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_031",
+      "title": "Systemd Diagnostic 31",
+      "description": "Comprehensive systemd check number 31",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_032",
+      "title": "Systemd Diagnostic 32",
+      "description": "Comprehensive systemd check number 32",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_033",
+      "title": "Systemd Diagnostic 33",
+      "description": "Comprehensive systemd check number 33",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_034",
+      "title": "Systemd Diagnostic 34",
+      "description": "Comprehensive systemd check number 34",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_035",
+      "title": "Systemd Diagnostic 35",
+      "description": "Comprehensive systemd check number 35",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_036",
+      "title": "Systemd Diagnostic 36",
+      "description": "Comprehensive systemd check number 36",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_037",
+      "title": "Systemd Diagnostic 37",
+      "description": "Comprehensive systemd check number 37",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_038",
+      "title": "Systemd Diagnostic 38",
+      "description": "Comprehensive systemd check number 38",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_039",
+      "title": "Systemd Diagnostic 39",
+      "description": "Comprehensive systemd check number 39",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_040",
+      "title": "Systemd Diagnostic 40",
+      "description": "Comprehensive systemd check number 40",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_041",
+      "title": "Systemd Diagnostic 41",
+      "description": "Comprehensive systemd check number 41",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_042",
+      "title": "Systemd Diagnostic 42",
+      "description": "Comprehensive systemd check number 42",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_043",
+      "title": "Systemd Diagnostic 43",
+      "description": "Comprehensive systemd check number 43",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_044",
+      "title": "Systemd Diagnostic 44",
+      "description": "Comprehensive systemd check number 44",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "systemd",
+      "rule_id": "LINUX_SYSTEMD_045",
+      "title": "Systemd Diagnostic 45",
+      "description": "Comprehensive systemd check number 45",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status systemd"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "systemd",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

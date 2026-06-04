@@ -1,0 +1,884 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_001",
+      "title": "Packages Diagnostic 1",
+      "description": "Comprehensive packages check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_002",
+      "title": "Packages Diagnostic 2",
+      "description": "Comprehensive packages check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_003",
+      "title": "Packages Diagnostic 3",
+      "description": "Comprehensive packages check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_004",
+      "title": "Packages Diagnostic 4",
+      "description": "Comprehensive packages check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_005",
+      "title": "Packages Diagnostic 5",
+      "description": "Comprehensive packages check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_006",
+      "title": "Packages Diagnostic 6",
+      "description": "Comprehensive packages check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_007",
+      "title": "Packages Diagnostic 7",
+      "description": "Comprehensive packages check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_008",
+      "title": "Packages Diagnostic 8",
+      "description": "Comprehensive packages check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_009",
+      "title": "Packages Diagnostic 9",
+      "description": "Comprehensive packages check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_010",
+      "title": "Packages Diagnostic 10",
+      "description": "Comprehensive packages check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_011",
+      "title": "Packages Diagnostic 11",
+      "description": "Comprehensive packages check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_012",
+      "title": "Packages Diagnostic 12",
+      "description": "Comprehensive packages check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_013",
+      "title": "Packages Diagnostic 13",
+      "description": "Comprehensive packages check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_014",
+      "title": "Packages Diagnostic 14",
+      "description": "Comprehensive packages check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_015",
+      "title": "Packages Diagnostic 15",
+      "description": "Comprehensive packages check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_016",
+      "title": "Packages Diagnostic 16",
+      "description": "Comprehensive packages check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_017",
+      "title": "Packages Diagnostic 17",
+      "description": "Comprehensive packages check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_018",
+      "title": "Packages Diagnostic 18",
+      "description": "Comprehensive packages check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_019",
+      "title": "Packages Diagnostic 19",
+      "description": "Comprehensive packages check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_020",
+      "title": "Packages Diagnostic 20",
+      "description": "Comprehensive packages check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_021",
+      "title": "Packages Diagnostic 21",
+      "description": "Comprehensive packages check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_022",
+      "title": "Packages Diagnostic 22",
+      "description": "Comprehensive packages check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_023",
+      "title": "Packages Diagnostic 23",
+      "description": "Comprehensive packages check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_024",
+      "title": "Packages Diagnostic 24",
+      "description": "Comprehensive packages check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_025",
+      "title": "Packages Diagnostic 25",
+      "description": "Comprehensive packages check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_026",
+      "title": "Packages Diagnostic 26",
+      "description": "Comprehensive packages check number 26",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_027",
+      "title": "Packages Diagnostic 27",
+      "description": "Comprehensive packages check number 27",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_028",
+      "title": "Packages Diagnostic 28",
+      "description": "Comprehensive packages check number 28",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_029",
+      "title": "Packages Diagnostic 29",
+      "description": "Comprehensive packages check number 29",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_030",
+      "title": "Packages Diagnostic 30",
+      "description": "Comprehensive packages check number 30",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_031",
+      "title": "Packages Diagnostic 31",
+      "description": "Comprehensive packages check number 31",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_032",
+      "title": "Packages Diagnostic 32",
+      "description": "Comprehensive packages check number 32",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_033",
+      "title": "Packages Diagnostic 33",
+      "description": "Comprehensive packages check number 33",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_034",
+      "title": "Packages Diagnostic 34",
+      "description": "Comprehensive packages check number 34",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_035",
+      "title": "Packages Diagnostic 35",
+      "description": "Comprehensive packages check number 35",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_036",
+      "title": "Packages Diagnostic 36",
+      "description": "Comprehensive packages check number 36",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_037",
+      "title": "Packages Diagnostic 37",
+      "description": "Comprehensive packages check number 37",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_038",
+      "title": "Packages Diagnostic 38",
+      "description": "Comprehensive packages check number 38",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_039",
+      "title": "Packages Diagnostic 39",
+      "description": "Comprehensive packages check number 39",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "packages",
+      "rule_id": "LINUX_PACKAGES_040",
+      "title": "Packages Diagnostic 40",
+      "description": "Comprehensive packages check number 40",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status packages"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "packages",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

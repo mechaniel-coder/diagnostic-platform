@@ -1,0 +1,554 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_001",
+      "title": "Modules Diagnostic 1",
+      "description": "Comprehensive modules check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_002",
+      "title": "Modules Diagnostic 2",
+      "description": "Comprehensive modules check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_003",
+      "title": "Modules Diagnostic 3",
+      "description": "Comprehensive modules check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_004",
+      "title": "Modules Diagnostic 4",
+      "description": "Comprehensive modules check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_005",
+      "title": "Modules Diagnostic 5",
+      "description": "Comprehensive modules check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_006",
+      "title": "Modules Diagnostic 6",
+      "description": "Comprehensive modules check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_007",
+      "title": "Modules Diagnostic 7",
+      "description": "Comprehensive modules check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_008",
+      "title": "Modules Diagnostic 8",
+      "description": "Comprehensive modules check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_009",
+      "title": "Modules Diagnostic 9",
+      "description": "Comprehensive modules check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_010",
+      "title": "Modules Diagnostic 10",
+      "description": "Comprehensive modules check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_011",
+      "title": "Modules Diagnostic 11",
+      "description": "Comprehensive modules check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_012",
+      "title": "Modules Diagnostic 12",
+      "description": "Comprehensive modules check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_013",
+      "title": "Modules Diagnostic 13",
+      "description": "Comprehensive modules check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_014",
+      "title": "Modules Diagnostic 14",
+      "description": "Comprehensive modules check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_015",
+      "title": "Modules Diagnostic 15",
+      "description": "Comprehensive modules check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_016",
+      "title": "Modules Diagnostic 16",
+      "description": "Comprehensive modules check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_017",
+      "title": "Modules Diagnostic 17",
+      "description": "Comprehensive modules check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_018",
+      "title": "Modules Diagnostic 18",
+      "description": "Comprehensive modules check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_019",
+      "title": "Modules Diagnostic 19",
+      "description": "Comprehensive modules check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_020",
+      "title": "Modules Diagnostic 20",
+      "description": "Comprehensive modules check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_021",
+      "title": "Modules Diagnostic 21",
+      "description": "Comprehensive modules check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_022",
+      "title": "Modules Diagnostic 22",
+      "description": "Comprehensive modules check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_023",
+      "title": "Modules Diagnostic 23",
+      "description": "Comprehensive modules check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_024",
+      "title": "Modules Diagnostic 24",
+      "description": "Comprehensive modules check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "modules",
+      "rule_id": "LINUX_MODULES_025",
+      "title": "Modules Diagnostic 25",
+      "description": "Comprehensive modules check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status modules"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "modules",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

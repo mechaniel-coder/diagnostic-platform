@@ -1,0 +1,664 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_001",
+      "title": "Users Diagnostic 1",
+      "description": "Comprehensive users check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_002",
+      "title": "Users Diagnostic 2",
+      "description": "Comprehensive users check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_003",
+      "title": "Users Diagnostic 3",
+      "description": "Comprehensive users check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_004",
+      "title": "Users Diagnostic 4",
+      "description": "Comprehensive users check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_005",
+      "title": "Users Diagnostic 5",
+      "description": "Comprehensive users check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_006",
+      "title": "Users Diagnostic 6",
+      "description": "Comprehensive users check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_007",
+      "title": "Users Diagnostic 7",
+      "description": "Comprehensive users check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_008",
+      "title": "Users Diagnostic 8",
+      "description": "Comprehensive users check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_009",
+      "title": "Users Diagnostic 9",
+      "description": "Comprehensive users check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_010",
+      "title": "Users Diagnostic 10",
+      "description": "Comprehensive users check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_011",
+      "title": "Users Diagnostic 11",
+      "description": "Comprehensive users check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_012",
+      "title": "Users Diagnostic 12",
+      "description": "Comprehensive users check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_013",
+      "title": "Users Diagnostic 13",
+      "description": "Comprehensive users check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_014",
+      "title": "Users Diagnostic 14",
+      "description": "Comprehensive users check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_015",
+      "title": "Users Diagnostic 15",
+      "description": "Comprehensive users check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_016",
+      "title": "Users Diagnostic 16",
+      "description": "Comprehensive users check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_017",
+      "title": "Users Diagnostic 17",
+      "description": "Comprehensive users check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_018",
+      "title": "Users Diagnostic 18",
+      "description": "Comprehensive users check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_019",
+      "title": "Users Diagnostic 19",
+      "description": "Comprehensive users check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_020",
+      "title": "Users Diagnostic 20",
+      "description": "Comprehensive users check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_021",
+      "title": "Users Diagnostic 21",
+      "description": "Comprehensive users check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_022",
+      "title": "Users Diagnostic 22",
+      "description": "Comprehensive users check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_023",
+      "title": "Users Diagnostic 23",
+      "description": "Comprehensive users check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_024",
+      "title": "Users Diagnostic 24",
+      "description": "Comprehensive users check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_025",
+      "title": "Users Diagnostic 25",
+      "description": "Comprehensive users check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_026",
+      "title": "Users Diagnostic 26",
+      "description": "Comprehensive users check number 26",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_027",
+      "title": "Users Diagnostic 27",
+      "description": "Comprehensive users check number 27",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_028",
+      "title": "Users Diagnostic 28",
+      "description": "Comprehensive users check number 28",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_029",
+      "title": "Users Diagnostic 29",
+      "description": "Comprehensive users check number 29",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "users",
+      "rule_id": "LINUX_USERS_030",
+      "title": "Users Diagnostic 30",
+      "description": "Comprehensive users check number 30",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status users"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "users",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

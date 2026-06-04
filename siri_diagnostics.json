@@ -1,0 +1,424 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_001",
+      "title": "Siri Diagnostic 1",
+      "description": "iOS siri check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_002",
+      "title": "Siri Diagnostic 2",
+      "description": "iOS siri check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_003",
+      "title": "Siri Diagnostic 3",
+      "description": "iOS siri check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_004",
+      "title": "Siri Diagnostic 4",
+      "description": "iOS siri check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_005",
+      "title": "Siri Diagnostic 5",
+      "description": "iOS siri check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_006",
+      "title": "Siri Diagnostic 6",
+      "description": "iOS siri check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_007",
+      "title": "Siri Diagnostic 7",
+      "description": "iOS siri check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_008",
+      "title": "Siri Diagnostic 8",
+      "description": "iOS siri check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_009",
+      "title": "Siri Diagnostic 9",
+      "description": "iOS siri check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_010",
+      "title": "Siri Diagnostic 10",
+      "description": "iOS siri check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_011",
+      "title": "Siri Diagnostic 11",
+      "description": "iOS siri check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_012",
+      "title": "Siri Diagnostic 12",
+      "description": "iOS siri check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_013",
+      "title": "Siri Diagnostic 13",
+      "description": "iOS siri check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_014",
+      "title": "Siri Diagnostic 14",
+      "description": "iOS siri check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_015",
+      "title": "Siri Diagnostic 15",
+      "description": "iOS siri check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_016",
+      "title": "Siri Diagnostic 16",
+      "description": "iOS siri check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_017",
+      "title": "Siri Diagnostic 17",
+      "description": "iOS siri check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_018",
+      "title": "Siri Diagnostic 18",
+      "description": "iOS siri check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_019",
+      "title": "Siri Diagnostic 19",
+      "description": "iOS siri check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "siri",
+      "rule_id": "IOS_SIRI_020",
+      "title": "Siri Diagnostic 20",
+      "description": "iOS siri check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /siri/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

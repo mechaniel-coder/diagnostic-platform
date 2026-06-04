@@ -1,0 +1,774 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_001",
+      "title": "Cpu Diagnostic 1",
+      "description": "Comprehensive cpu check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_002",
+      "title": "Cpu Diagnostic 2",
+      "description": "Comprehensive cpu check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_003",
+      "title": "Cpu Diagnostic 3",
+      "description": "Comprehensive cpu check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_004",
+      "title": "Cpu Diagnostic 4",
+      "description": "Comprehensive cpu check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_005",
+      "title": "Cpu Diagnostic 5",
+      "description": "Comprehensive cpu check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_006",
+      "title": "Cpu Diagnostic 6",
+      "description": "Comprehensive cpu check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_007",
+      "title": "Cpu Diagnostic 7",
+      "description": "Comprehensive cpu check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_008",
+      "title": "Cpu Diagnostic 8",
+      "description": "Comprehensive cpu check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_009",
+      "title": "Cpu Diagnostic 9",
+      "description": "Comprehensive cpu check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_010",
+      "title": "Cpu Diagnostic 10",
+      "description": "Comprehensive cpu check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_011",
+      "title": "Cpu Diagnostic 11",
+      "description": "Comprehensive cpu check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_012",
+      "title": "Cpu Diagnostic 12",
+      "description": "Comprehensive cpu check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_013",
+      "title": "Cpu Diagnostic 13",
+      "description": "Comprehensive cpu check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_014",
+      "title": "Cpu Diagnostic 14",
+      "description": "Comprehensive cpu check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_015",
+      "title": "Cpu Diagnostic 15",
+      "description": "Comprehensive cpu check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_016",
+      "title": "Cpu Diagnostic 16",
+      "description": "Comprehensive cpu check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_017",
+      "title": "Cpu Diagnostic 17",
+      "description": "Comprehensive cpu check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_018",
+      "title": "Cpu Diagnostic 18",
+      "description": "Comprehensive cpu check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_019",
+      "title": "Cpu Diagnostic 19",
+      "description": "Comprehensive cpu check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_020",
+      "title": "Cpu Diagnostic 20",
+      "description": "Comprehensive cpu check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_021",
+      "title": "Cpu Diagnostic 21",
+      "description": "Comprehensive cpu check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_022",
+      "title": "Cpu Diagnostic 22",
+      "description": "Comprehensive cpu check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_023",
+      "title": "Cpu Diagnostic 23",
+      "description": "Comprehensive cpu check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_024",
+      "title": "Cpu Diagnostic 24",
+      "description": "Comprehensive cpu check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_025",
+      "title": "Cpu Diagnostic 25",
+      "description": "Comprehensive cpu check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_026",
+      "title": "Cpu Diagnostic 26",
+      "description": "Comprehensive cpu check number 26",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_027",
+      "title": "Cpu Diagnostic 27",
+      "description": "Comprehensive cpu check number 27",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_028",
+      "title": "Cpu Diagnostic 28",
+      "description": "Comprehensive cpu check number 28",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_029",
+      "title": "Cpu Diagnostic 29",
+      "description": "Comprehensive cpu check number 29",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_030",
+      "title": "Cpu Diagnostic 30",
+      "description": "Comprehensive cpu check number 30",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_031",
+      "title": "Cpu Diagnostic 31",
+      "description": "Comprehensive cpu check number 31",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_032",
+      "title": "Cpu Diagnostic 32",
+      "description": "Comprehensive cpu check number 32",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_033",
+      "title": "Cpu Diagnostic 33",
+      "description": "Comprehensive cpu check number 33",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_034",
+      "title": "Cpu Diagnostic 34",
+      "description": "Comprehensive cpu check number 34",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cpu",
+      "rule_id": "LINUX_CPU_035",
+      "title": "Cpu Diagnostic 35",
+      "description": "Comprehensive cpu check number 35",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cpu"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cpu",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

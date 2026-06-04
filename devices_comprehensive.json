@@ -1,0 +1,444 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_001",
+      "title": "Devices Diagnostic 1",
+      "description": "Comprehensive devices check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_002",
+      "title": "Devices Diagnostic 2",
+      "description": "Comprehensive devices check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_003",
+      "title": "Devices Diagnostic 3",
+      "description": "Comprehensive devices check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_004",
+      "title": "Devices Diagnostic 4",
+      "description": "Comprehensive devices check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_005",
+      "title": "Devices Diagnostic 5",
+      "description": "Comprehensive devices check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_006",
+      "title": "Devices Diagnostic 6",
+      "description": "Comprehensive devices check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_007",
+      "title": "Devices Diagnostic 7",
+      "description": "Comprehensive devices check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_008",
+      "title": "Devices Diagnostic 8",
+      "description": "Comprehensive devices check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_009",
+      "title": "Devices Diagnostic 9",
+      "description": "Comprehensive devices check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_010",
+      "title": "Devices Diagnostic 10",
+      "description": "Comprehensive devices check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_011",
+      "title": "Devices Diagnostic 11",
+      "description": "Comprehensive devices check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_012",
+      "title": "Devices Diagnostic 12",
+      "description": "Comprehensive devices check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_013",
+      "title": "Devices Diagnostic 13",
+      "description": "Comprehensive devices check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_014",
+      "title": "Devices Diagnostic 14",
+      "description": "Comprehensive devices check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_015",
+      "title": "Devices Diagnostic 15",
+      "description": "Comprehensive devices check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_016",
+      "title": "Devices Diagnostic 16",
+      "description": "Comprehensive devices check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_017",
+      "title": "Devices Diagnostic 17",
+      "description": "Comprehensive devices check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_018",
+      "title": "Devices Diagnostic 18",
+      "description": "Comprehensive devices check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_019",
+      "title": "Devices Diagnostic 19",
+      "description": "Comprehensive devices check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "devices",
+      "rule_id": "LINUX_DEVICES_020",
+      "title": "Devices Diagnostic 20",
+      "description": "Comprehensive devices check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status devices"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "devices",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

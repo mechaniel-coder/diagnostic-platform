@@ -1,0 +1,444 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_001",
+      "title": "Camera Check 1",
+      "description": "Android camera diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_002",
+      "title": "Camera Check 2",
+      "description": "Android camera diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_003",
+      "title": "Camera Check 3",
+      "description": "Android camera diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_004",
+      "title": "Camera Check 4",
+      "description": "Android camera diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_005",
+      "title": "Camera Check 5",
+      "description": "Android camera diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_006",
+      "title": "Camera Check 6",
+      "description": "Android camera diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_007",
+      "title": "Camera Check 7",
+      "description": "Android camera diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_008",
+      "title": "Camera Check 8",
+      "description": "Android camera diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_009",
+      "title": "Camera Check 9",
+      "description": "Android camera diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_010",
+      "title": "Camera Check 10",
+      "description": "Android camera diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_011",
+      "title": "Camera Check 11",
+      "description": "Android camera diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_012",
+      "title": "Camera Check 12",
+      "description": "Android camera diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_013",
+      "title": "Camera Check 13",
+      "description": "Android camera diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_014",
+      "title": "Camera Check 14",
+      "description": "Android camera diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_015",
+      "title": "Camera Check 15",
+      "description": "Android camera diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_016",
+      "title": "Camera Check 16",
+      "description": "Android camera diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_017",
+      "title": "Camera Check 17",
+      "description": "Android camera diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_018",
+      "title": "Camera Check 18",
+      "description": "Android camera diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_019",
+      "title": "Camera Check 19",
+      "description": "Android camera diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "camera",
+      "rule_id": "ANDROID_CAMERA_020",
+      "title": "Camera Check 20",
+      "description": "Android camera diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys camera"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "camera",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

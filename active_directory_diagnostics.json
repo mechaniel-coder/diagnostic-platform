@@ -1,0 +1,884 @@
+{
+  "rules": [
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_001",
+      "title": "Active Directory Check 1",
+      "description": "Windows Server active directory diagnostic 1",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_002",
+      "title": "Active Directory Check 2",
+      "description": "Windows Server active directory diagnostic 2",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_003",
+      "title": "Active Directory Check 3",
+      "description": "Windows Server active directory diagnostic 3",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_004",
+      "title": "Active Directory Check 4",
+      "description": "Windows Server active directory diagnostic 4",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_005",
+      "title": "Active Directory Check 5",
+      "description": "Windows Server active directory diagnostic 5",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_006",
+      "title": "Active Directory Check 6",
+      "description": "Windows Server active directory diagnostic 6",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_007",
+      "title": "Active Directory Check 7",
+      "description": "Windows Server active directory diagnostic 7",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_008",
+      "title": "Active Directory Check 8",
+      "description": "Windows Server active directory diagnostic 8",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_009",
+      "title": "Active Directory Check 9",
+      "description": "Windows Server active directory diagnostic 9",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_010",
+      "title": "Active Directory Check 10",
+      "description": "Windows Server active directory diagnostic 10",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_011",
+      "title": "Active Directory Check 11",
+      "description": "Windows Server active directory diagnostic 11",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_012",
+      "title": "Active Directory Check 12",
+      "description": "Windows Server active directory diagnostic 12",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_013",
+      "title": "Active Directory Check 13",
+      "description": "Windows Server active directory diagnostic 13",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_014",
+      "title": "Active Directory Check 14",
+      "description": "Windows Server active directory diagnostic 14",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_015",
+      "title": "Active Directory Check 15",
+      "description": "Windows Server active directory diagnostic 15",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_016",
+      "title": "Active Directory Check 16",
+      "description": "Windows Server active directory diagnostic 16",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_017",
+      "title": "Active Directory Check 17",
+      "description": "Windows Server active directory diagnostic 17",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_018",
+      "title": "Active Directory Check 18",
+      "description": "Windows Server active directory diagnostic 18",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_019",
+      "title": "Active Directory Check 19",
+      "description": "Windows Server active directory diagnostic 19",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_020",
+      "title": "Active Directory Check 20",
+      "description": "Windows Server active directory diagnostic 20",
+      "severity": "high",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_021",
+      "title": "Active Directory Check 21",
+      "description": "Windows Server active directory diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_022",
+      "title": "Active Directory Check 22",
+      "description": "Windows Server active directory diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_023",
+      "title": "Active Directory Check 23",
+      "description": "Windows Server active directory diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_024",
+      "title": "Active Directory Check 24",
+      "description": "Windows Server active directory diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_025",
+      "title": "Active Directory Check 25",
+      "description": "Windows Server active directory diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_026",
+      "title": "Active Directory Check 26",
+      "description": "Windows Server active directory diagnostic 26",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_027",
+      "title": "Active Directory Check 27",
+      "description": "Windows Server active directory diagnostic 27",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_028",
+      "title": "Active Directory Check 28",
+      "description": "Windows Server active directory diagnostic 28",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_029",
+      "title": "Active Directory Check 29",
+      "description": "Windows Server active directory diagnostic 29",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_030",
+      "title": "Active Directory Check 30",
+      "description": "Windows Server active directory diagnostic 30",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_031",
+      "title": "Active Directory Check 31",
+      "description": "Windows Server active directory diagnostic 31",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_032",
+      "title": "Active Directory Check 32",
+      "description": "Windows Server active directory diagnostic 32",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_033",
+      "title": "Active Directory Check 33",
+      "description": "Windows Server active directory diagnostic 33",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_034",
+      "title": "Active Directory Check 34",
+      "description": "Windows Server active directory diagnostic 34",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_035",
+      "title": "Active Directory Check 35",
+      "description": "Windows Server active directory diagnostic 35",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_036",
+      "title": "Active Directory Check 36",
+      "description": "Windows Server active directory diagnostic 36",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_037",
+      "title": "Active Directory Check 37",
+      "description": "Windows Server active directory diagnostic 37",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_038",
+      "title": "Active Directory Check 38",
+      "description": "Windows Server active directory diagnostic 38",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_039",
+      "title": "Active Directory Check 39",
+      "description": "Windows Server active directory diagnostic 39",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "windows_server",
+      "os_version_min": "2019",
+      "category": "active_directory",
+      "rule_id": "WINSRV_ACTIVE_DIRECTORY_040",
+      "title": "Active Directory Check 40",
+      "description": "Windows Server active directory diagnostic 40",
+      "severity": "medium",
+      "commands": {
+        "powershell": [
+          "Get-Service | Where-Object {$_.Name -like \"*active_directory*\"}"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

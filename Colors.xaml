@@ -1,0 +1,16 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    
+    <!-- Severity Colors -->
+    <SolidColorBrush x:Key="CriticalBrush" Color="#E74856"/>
+    <SolidColorBrush x:Key="WarningBrush" Color="#FFA500"/>
+    <SolidColorBrush x:Key="HealthyBrush" Color="#4EC9B0"/>
+    
+    <!-- UI Colors -->
+    <SolidColorBrush x:Key="BackgroundDark" Color="#1E1E1E"/>
+    <SolidColorBrush x:Key="BackgroundMedium" Color="#252526"/>
+    <SolidColorBrush x:Key="BackgroundLight" Color="#2D2D30"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="#3E3E42"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#007ACC"/>
+    
+</ResourceDictionary>

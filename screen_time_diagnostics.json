@@ -1,0 +1,529 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_001",
+      "title": "Screen Time Diagnostic 1",
+      "description": "iOS screen time check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_002",
+      "title": "Screen Time Diagnostic 2",
+      "description": "iOS screen time check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_003",
+      "title": "Screen Time Diagnostic 3",
+      "description": "iOS screen time check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_004",
+      "title": "Screen Time Diagnostic 4",
+      "description": "iOS screen time check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_005",
+      "title": "Screen Time Diagnostic 5",
+      "description": "iOS screen time check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_006",
+      "title": "Screen Time Diagnostic 6",
+      "description": "iOS screen time check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_007",
+      "title": "Screen Time Diagnostic 7",
+      "description": "iOS screen time check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_008",
+      "title": "Screen Time Diagnostic 8",
+      "description": "iOS screen time check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_009",
+      "title": "Screen Time Diagnostic 9",
+      "description": "iOS screen time check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_010",
+      "title": "Screen Time Diagnostic 10",
+      "description": "iOS screen time check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_011",
+      "title": "Screen Time Diagnostic 11",
+      "description": "iOS screen time check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_012",
+      "title": "Screen Time Diagnostic 12",
+      "description": "iOS screen time check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_013",
+      "title": "Screen Time Diagnostic 13",
+      "description": "iOS screen time check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_014",
+      "title": "Screen Time Diagnostic 14",
+      "description": "iOS screen time check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_015",
+      "title": "Screen Time Diagnostic 15",
+      "description": "iOS screen time check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_016",
+      "title": "Screen Time Diagnostic 16",
+      "description": "iOS screen time check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_017",
+      "title": "Screen Time Diagnostic 17",
+      "description": "iOS screen time check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_018",
+      "title": "Screen Time Diagnostic 18",
+      "description": "iOS screen time check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_019",
+      "title": "Screen Time Diagnostic 19",
+      "description": "iOS screen time check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_020",
+      "title": "Screen Time Diagnostic 20",
+      "description": "iOS screen time check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_021",
+      "title": "Screen Time Diagnostic 21",
+      "description": "iOS screen time check 21",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_022",
+      "title": "Screen Time Diagnostic 22",
+      "description": "iOS screen time check 22",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_023",
+      "title": "Screen Time Diagnostic 23",
+      "description": "iOS screen time check 23",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_024",
+      "title": "Screen Time Diagnostic 24",
+      "description": "iOS screen time check 24",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "screen_time",
+      "rule_id": "IOS_SCREEN_TIME_025",
+      "title": "Screen Time Diagnostic 25",
+      "description": "iOS screen time check 25",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /screen_time/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

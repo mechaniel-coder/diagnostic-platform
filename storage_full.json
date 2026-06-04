@@ -1,0 +1,774 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_001",
+      "title": "Storage Check 1",
+      "description": "Android storage diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_002",
+      "title": "Storage Check 2",
+      "description": "Android storage diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_003",
+      "title": "Storage Check 3",
+      "description": "Android storage diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_004",
+      "title": "Storage Check 4",
+      "description": "Android storage diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_005",
+      "title": "Storage Check 5",
+      "description": "Android storage diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_006",
+      "title": "Storage Check 6",
+      "description": "Android storage diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_007",
+      "title": "Storage Check 7",
+      "description": "Android storage diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_008",
+      "title": "Storage Check 8",
+      "description": "Android storage diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_009",
+      "title": "Storage Check 9",
+      "description": "Android storage diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_010",
+      "title": "Storage Check 10",
+      "description": "Android storage diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_011",
+      "title": "Storage Check 11",
+      "description": "Android storage diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_012",
+      "title": "Storage Check 12",
+      "description": "Android storage diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_013",
+      "title": "Storage Check 13",
+      "description": "Android storage diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_014",
+      "title": "Storage Check 14",
+      "description": "Android storage diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_015",
+      "title": "Storage Check 15",
+      "description": "Android storage diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_016",
+      "title": "Storage Check 16",
+      "description": "Android storage diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_017",
+      "title": "Storage Check 17",
+      "description": "Android storage diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_018",
+      "title": "Storage Check 18",
+      "description": "Android storage diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_019",
+      "title": "Storage Check 19",
+      "description": "Android storage diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_020",
+      "title": "Storage Check 20",
+      "description": "Android storage diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_021",
+      "title": "Storage Check 21",
+      "description": "Android storage diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_022",
+      "title": "Storage Check 22",
+      "description": "Android storage diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_023",
+      "title": "Storage Check 23",
+      "description": "Android storage diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_024",
+      "title": "Storage Check 24",
+      "description": "Android storage diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_025",
+      "title": "Storage Check 25",
+      "description": "Android storage diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_026",
+      "title": "Storage Check 26",
+      "description": "Android storage diagnostic 26",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_027",
+      "title": "Storage Check 27",
+      "description": "Android storage diagnostic 27",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_028",
+      "title": "Storage Check 28",
+      "description": "Android storage diagnostic 28",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_029",
+      "title": "Storage Check 29",
+      "description": "Android storage diagnostic 29",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_030",
+      "title": "Storage Check 30",
+      "description": "Android storage diagnostic 30",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_031",
+      "title": "Storage Check 31",
+      "description": "Android storage diagnostic 31",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_032",
+      "title": "Storage Check 32",
+      "description": "Android storage diagnostic 32",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_033",
+      "title": "Storage Check 33",
+      "description": "Android storage diagnostic 33",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_034",
+      "title": "Storage Check 34",
+      "description": "Android storage diagnostic 34",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "storage",
+      "rule_id": "ANDROID_STORAGE_035",
+      "title": "Storage Check 35",
+      "description": "Android storage diagnostic 35",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys storage"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "storage",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

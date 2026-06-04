@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-02-07T20:10:58.651554",
+  "total_rules": 129,
+  "total_files": 23,
+  "quality_score": 100,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "coverage": {
+    "severity": {
+      "CRITICAL": 41,
+      "HIGH": 43,
+      "MEDIUM": 37,
+      "LOW": 8
+    },
+    "categories": {
+      "advanced_malware": 5,
+      "audio": 4,
+      "backup": 4,
+      "bios_uefi": 5,
+      "boot_recovery": 5,
+      "stability": 5,
+      "thermal": 6,
+      "performance": 15,
+      "storage": 9,
+      "security": 8,
+      "critical_corruption": 5,
+      "critical_drivers": 5,
+      "disk_structure": 5,
+      "display": 4,
+      "hardware_failure": 6,
+      "hardware": 5,
+      "network": 9,
+      "power": 4,
+      "recovery_scenarios": 4,
+      "services": 3,
+      "software": 5,
+      "startup_failure": 5,
+      "system": 3
+    },
+    "user_levels": {
+      "EXPERT": 41,
+      "ADVANCED": 43,
+      "INTERMEDIATE": 45
+    },
+    "data_loss_risk": {
+      "high": 0,
+      "low": 129
+    }
+  }
+}

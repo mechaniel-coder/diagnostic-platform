@@ -1,0 +1,634 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_001",
+      "title": "Health Diagnostic 1",
+      "description": "iOS health check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_002",
+      "title": "Health Diagnostic 2",
+      "description": "iOS health check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_003",
+      "title": "Health Diagnostic 3",
+      "description": "iOS health check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_004",
+      "title": "Health Diagnostic 4",
+      "description": "iOS health check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_005",
+      "title": "Health Diagnostic 5",
+      "description": "iOS health check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_006",
+      "title": "Health Diagnostic 6",
+      "description": "iOS health check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_007",
+      "title": "Health Diagnostic 7",
+      "description": "iOS health check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_008",
+      "title": "Health Diagnostic 8",
+      "description": "iOS health check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_009",
+      "title": "Health Diagnostic 9",
+      "description": "iOS health check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_010",
+      "title": "Health Diagnostic 10",
+      "description": "iOS health check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_011",
+      "title": "Health Diagnostic 11",
+      "description": "iOS health check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_012",
+      "title": "Health Diagnostic 12",
+      "description": "iOS health check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_013",
+      "title": "Health Diagnostic 13",
+      "description": "iOS health check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_014",
+      "title": "Health Diagnostic 14",
+      "description": "iOS health check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_015",
+      "title": "Health Diagnostic 15",
+      "description": "iOS health check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_016",
+      "title": "Health Diagnostic 16",
+      "description": "iOS health check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_017",
+      "title": "Health Diagnostic 17",
+      "description": "iOS health check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_018",
+      "title": "Health Diagnostic 18",
+      "description": "iOS health check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_019",
+      "title": "Health Diagnostic 19",
+      "description": "iOS health check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_020",
+      "title": "Health Diagnostic 20",
+      "description": "iOS health check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_021",
+      "title": "Health Diagnostic 21",
+      "description": "iOS health check 21",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_022",
+      "title": "Health Diagnostic 22",
+      "description": "iOS health check 22",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_023",
+      "title": "Health Diagnostic 23",
+      "description": "iOS health check 23",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_024",
+      "title": "Health Diagnostic 24",
+      "description": "iOS health check 24",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_025",
+      "title": "Health Diagnostic 25",
+      "description": "iOS health check 25",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_026",
+      "title": "Health Diagnostic 26",
+      "description": "iOS health check 26",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_027",
+      "title": "Health Diagnostic 27",
+      "description": "iOS health check 27",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_028",
+      "title": "Health Diagnostic 28",
+      "description": "iOS health check 28",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_029",
+      "title": "Health Diagnostic 29",
+      "description": "iOS health check 29",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "health",
+      "rule_id": "IOS_HEALTH_030",
+      "title": "Health Diagnostic 30",
+      "description": "iOS health check 30",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /health/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

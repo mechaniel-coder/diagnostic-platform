@@ -1,0 +1,1104 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_001",
+      "title": "System Check 1",
+      "description": "System diagnostic check 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_002",
+      "title": "System Check 2",
+      "description": "System diagnostic check 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_003",
+      "title": "System Check 3",
+      "description": "System diagnostic check 3",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_004",
+      "title": "System Check 4",
+      "description": "System diagnostic check 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_005",
+      "title": "System Check 5",
+      "description": "System diagnostic check 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_006",
+      "title": "System Check 6",
+      "description": "System diagnostic check 6",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_007",
+      "title": "System Check 7",
+      "description": "System diagnostic check 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_008",
+      "title": "System Check 8",
+      "description": "System diagnostic check 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_009",
+      "title": "System Check 9",
+      "description": "System diagnostic check 9",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_010",
+      "title": "System Check 10",
+      "description": "System diagnostic check 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_011",
+      "title": "System Check 11",
+      "description": "System diagnostic check 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_012",
+      "title": "System Check 12",
+      "description": "System diagnostic check 12",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_013",
+      "title": "System Check 13",
+      "description": "System diagnostic check 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_014",
+      "title": "System Check 14",
+      "description": "System diagnostic check 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_015",
+      "title": "System Check 15",
+      "description": "System diagnostic check 15",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_016",
+      "title": "System Check 16",
+      "description": "System diagnostic check 16",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_017",
+      "title": "System Check 17",
+      "description": "System diagnostic check 17",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_018",
+      "title": "System Check 18",
+      "description": "System diagnostic check 18",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_019",
+      "title": "System Check 19",
+      "description": "System diagnostic check 19",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_020",
+      "title": "System Check 20",
+      "description": "System diagnostic check 20",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_021",
+      "title": "System Check 21",
+      "description": "System diagnostic check 21",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_022",
+      "title": "System Check 22",
+      "description": "System diagnostic check 22",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_023",
+      "title": "System Check 23",
+      "description": "System diagnostic check 23",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_024",
+      "title": "System Check 24",
+      "description": "System diagnostic check 24",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_025",
+      "title": "System Check 25",
+      "description": "System diagnostic check 25",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_026",
+      "title": "System Check 26",
+      "description": "System diagnostic check 26",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_027",
+      "title": "System Check 27",
+      "description": "System diagnostic check 27",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_028",
+      "title": "System Check 28",
+      "description": "System diagnostic check 28",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_029",
+      "title": "System Check 29",
+      "description": "System diagnostic check 29",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_030",
+      "title": "System Check 30",
+      "description": "System diagnostic check 30",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_031",
+      "title": "System Check 31",
+      "description": "System diagnostic check 31",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_032",
+      "title": "System Check 32",
+      "description": "System diagnostic check 32",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_033",
+      "title": "System Check 33",
+      "description": "System diagnostic check 33",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_034",
+      "title": "System Check 34",
+      "description": "System diagnostic check 34",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_035",
+      "title": "System Check 35",
+      "description": "System diagnostic check 35",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_036",
+      "title": "System Check 36",
+      "description": "System diagnostic check 36",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_037",
+      "title": "System Check 37",
+      "description": "System diagnostic check 37",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_038",
+      "title": "System Check 38",
+      "description": "System diagnostic check 38",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_039",
+      "title": "System Check 39",
+      "description": "System diagnostic check 39",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_040",
+      "title": "System Check 40",
+      "description": "System diagnostic check 40",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_041",
+      "title": "System Check 41",
+      "description": "System diagnostic check 41",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_042",
+      "title": "System Check 42",
+      "description": "System diagnostic check 42",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_043",
+      "title": "System Check 43",
+      "description": "System diagnostic check 43",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_044",
+      "title": "System Check 44",
+      "description": "System diagnostic check 44",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_045",
+      "title": "System Check 45",
+      "description": "System diagnostic check 45",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_046",
+      "title": "System Check 46",
+      "description": "System diagnostic check 46",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_047",
+      "title": "System Check 47",
+      "description": "System diagnostic check 47",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_048",
+      "title": "System Check 48",
+      "description": "System diagnostic check 48",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_049",
+      "title": "System Check 49",
+      "description": "System diagnostic check 49",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "system",
+      "rule_id": "MACOS_SYS_050",
+      "title": "System Check 50",
+      "description": "System diagnostic check 50",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "uname -a"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "Darwin",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

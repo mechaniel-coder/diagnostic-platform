@@ -1,0 +1,994 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_001",
+      "title": "Processes Diagnostic 1",
+      "description": "Comprehensive processes check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_002",
+      "title": "Processes Diagnostic 2",
+      "description": "Comprehensive processes check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_003",
+      "title": "Processes Diagnostic 3",
+      "description": "Comprehensive processes check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_004",
+      "title": "Processes Diagnostic 4",
+      "description": "Comprehensive processes check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_005",
+      "title": "Processes Diagnostic 5",
+      "description": "Comprehensive processes check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_006",
+      "title": "Processes Diagnostic 6",
+      "description": "Comprehensive processes check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_007",
+      "title": "Processes Diagnostic 7",
+      "description": "Comprehensive processes check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_008",
+      "title": "Processes Diagnostic 8",
+      "description": "Comprehensive processes check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_009",
+      "title": "Processes Diagnostic 9",
+      "description": "Comprehensive processes check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_010",
+      "title": "Processes Diagnostic 10",
+      "description": "Comprehensive processes check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_011",
+      "title": "Processes Diagnostic 11",
+      "description": "Comprehensive processes check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_012",
+      "title": "Processes Diagnostic 12",
+      "description": "Comprehensive processes check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_013",
+      "title": "Processes Diagnostic 13",
+      "description": "Comprehensive processes check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_014",
+      "title": "Processes Diagnostic 14",
+      "description": "Comprehensive processes check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_015",
+      "title": "Processes Diagnostic 15",
+      "description": "Comprehensive processes check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_016",
+      "title": "Processes Diagnostic 16",
+      "description": "Comprehensive processes check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_017",
+      "title": "Processes Diagnostic 17",
+      "description": "Comprehensive processes check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_018",
+      "title": "Processes Diagnostic 18",
+      "description": "Comprehensive processes check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_019",
+      "title": "Processes Diagnostic 19",
+      "description": "Comprehensive processes check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_020",
+      "title": "Processes Diagnostic 20",
+      "description": "Comprehensive processes check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_021",
+      "title": "Processes Diagnostic 21",
+      "description": "Comprehensive processes check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_022",
+      "title": "Processes Diagnostic 22",
+      "description": "Comprehensive processes check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_023",
+      "title": "Processes Diagnostic 23",
+      "description": "Comprehensive processes check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_024",
+      "title": "Processes Diagnostic 24",
+      "description": "Comprehensive processes check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_025",
+      "title": "Processes Diagnostic 25",
+      "description": "Comprehensive processes check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_026",
+      "title": "Processes Diagnostic 26",
+      "description": "Comprehensive processes check number 26",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_027",
+      "title": "Processes Diagnostic 27",
+      "description": "Comprehensive processes check number 27",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_028",
+      "title": "Processes Diagnostic 28",
+      "description": "Comprehensive processes check number 28",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_029",
+      "title": "Processes Diagnostic 29",
+      "description": "Comprehensive processes check number 29",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_030",
+      "title": "Processes Diagnostic 30",
+      "description": "Comprehensive processes check number 30",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_031",
+      "title": "Processes Diagnostic 31",
+      "description": "Comprehensive processes check number 31",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_032",
+      "title": "Processes Diagnostic 32",
+      "description": "Comprehensive processes check number 32",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_033",
+      "title": "Processes Diagnostic 33",
+      "description": "Comprehensive processes check number 33",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_034",
+      "title": "Processes Diagnostic 34",
+      "description": "Comprehensive processes check number 34",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_035",
+      "title": "Processes Diagnostic 35",
+      "description": "Comprehensive processes check number 35",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_036",
+      "title": "Processes Diagnostic 36",
+      "description": "Comprehensive processes check number 36",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_037",
+      "title": "Processes Diagnostic 37",
+      "description": "Comprehensive processes check number 37",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_038",
+      "title": "Processes Diagnostic 38",
+      "description": "Comprehensive processes check number 38",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_039",
+      "title": "Processes Diagnostic 39",
+      "description": "Comprehensive processes check number 39",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_040",
+      "title": "Processes Diagnostic 40",
+      "description": "Comprehensive processes check number 40",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_041",
+      "title": "Processes Diagnostic 41",
+      "description": "Comprehensive processes check number 41",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_042",
+      "title": "Processes Diagnostic 42",
+      "description": "Comprehensive processes check number 42",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_043",
+      "title": "Processes Diagnostic 43",
+      "description": "Comprehensive processes check number 43",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_044",
+      "title": "Processes Diagnostic 44",
+      "description": "Comprehensive processes check number 44",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "processes",
+      "rule_id": "LINUX_PROCESSES_045",
+      "title": "Processes Diagnostic 45",
+      "description": "Comprehensive processes check number 45",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status processes"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "processes",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

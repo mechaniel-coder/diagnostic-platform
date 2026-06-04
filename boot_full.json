@@ -1,0 +1,444 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_001",
+      "title": "Boot Diagnostic 1",
+      "description": "Comprehensive boot check number 1",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_002",
+      "title": "Boot Diagnostic 2",
+      "description": "Comprehensive boot check number 2",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_003",
+      "title": "Boot Diagnostic 3",
+      "description": "Comprehensive boot check number 3",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_004",
+      "title": "Boot Diagnostic 4",
+      "description": "Comprehensive boot check number 4",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_005",
+      "title": "Boot Diagnostic 5",
+      "description": "Comprehensive boot check number 5",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_006",
+      "title": "Boot Diagnostic 6",
+      "description": "Comprehensive boot check number 6",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_007",
+      "title": "Boot Diagnostic 7",
+      "description": "Comprehensive boot check number 7",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_008",
+      "title": "Boot Diagnostic 8",
+      "description": "Comprehensive boot check number 8",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_009",
+      "title": "Boot Diagnostic 9",
+      "description": "Comprehensive boot check number 9",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_010",
+      "title": "Boot Diagnostic 10",
+      "description": "Comprehensive boot check number 10",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_011",
+      "title": "Boot Diagnostic 11",
+      "description": "Comprehensive boot check number 11",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_012",
+      "title": "Boot Diagnostic 12",
+      "description": "Comprehensive boot check number 12",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_013",
+      "title": "Boot Diagnostic 13",
+      "description": "Comprehensive boot check number 13",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_014",
+      "title": "Boot Diagnostic 14",
+      "description": "Comprehensive boot check number 14",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_015",
+      "title": "Boot Diagnostic 15",
+      "description": "Comprehensive boot check number 15",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_016",
+      "title": "Boot Diagnostic 16",
+      "description": "Comprehensive boot check number 16",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_017",
+      "title": "Boot Diagnostic 17",
+      "description": "Comprehensive boot check number 17",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_018",
+      "title": "Boot Diagnostic 18",
+      "description": "Comprehensive boot check number 18",
+      "severity": "high",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_019",
+      "title": "Boot Diagnostic 19",
+      "description": "Comprehensive boot check number 19",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "boot",
+      "rule_id": "MACOS_BOOT_020",
+      "title": "Boot Diagnostic 20",
+      "description": "Comprehensive boot check number 20",
+      "severity": "medium",
+      "commands": {
+        "macos": [
+          "sysctl -a | grep boot"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "boot",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

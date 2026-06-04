@@ -1,0 +1,634 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_001",
+      "title": "Notifications Diagnostic 1",
+      "description": "iOS notifications check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_002",
+      "title": "Notifications Diagnostic 2",
+      "description": "iOS notifications check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_003",
+      "title": "Notifications Diagnostic 3",
+      "description": "iOS notifications check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_004",
+      "title": "Notifications Diagnostic 4",
+      "description": "iOS notifications check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_005",
+      "title": "Notifications Diagnostic 5",
+      "description": "iOS notifications check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_006",
+      "title": "Notifications Diagnostic 6",
+      "description": "iOS notifications check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_007",
+      "title": "Notifications Diagnostic 7",
+      "description": "iOS notifications check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_008",
+      "title": "Notifications Diagnostic 8",
+      "description": "iOS notifications check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_009",
+      "title": "Notifications Diagnostic 9",
+      "description": "iOS notifications check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_010",
+      "title": "Notifications Diagnostic 10",
+      "description": "iOS notifications check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_011",
+      "title": "Notifications Diagnostic 11",
+      "description": "iOS notifications check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_012",
+      "title": "Notifications Diagnostic 12",
+      "description": "iOS notifications check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_013",
+      "title": "Notifications Diagnostic 13",
+      "description": "iOS notifications check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_014",
+      "title": "Notifications Diagnostic 14",
+      "description": "iOS notifications check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_015",
+      "title": "Notifications Diagnostic 15",
+      "description": "iOS notifications check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_016",
+      "title": "Notifications Diagnostic 16",
+      "description": "iOS notifications check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_017",
+      "title": "Notifications Diagnostic 17",
+      "description": "iOS notifications check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_018",
+      "title": "Notifications Diagnostic 18",
+      "description": "iOS notifications check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_019",
+      "title": "Notifications Diagnostic 19",
+      "description": "iOS notifications check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_020",
+      "title": "Notifications Diagnostic 20",
+      "description": "iOS notifications check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_021",
+      "title": "Notifications Diagnostic 21",
+      "description": "iOS notifications check 21",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_022",
+      "title": "Notifications Diagnostic 22",
+      "description": "iOS notifications check 22",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_023",
+      "title": "Notifications Diagnostic 23",
+      "description": "iOS notifications check 23",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_024",
+      "title": "Notifications Diagnostic 24",
+      "description": "iOS notifications check 24",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_025",
+      "title": "Notifications Diagnostic 25",
+      "description": "iOS notifications check 25",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_026",
+      "title": "Notifications Diagnostic 26",
+      "description": "iOS notifications check 26",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_027",
+      "title": "Notifications Diagnostic 27",
+      "description": "iOS notifications check 27",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_028",
+      "title": "Notifications Diagnostic 28",
+      "description": "iOS notifications check 28",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_029",
+      "title": "Notifications Diagnostic 29",
+      "description": "iOS notifications check 29",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "notifications",
+      "rule_id": "IOS_NOTIFICATIONS_030",
+      "title": "Notifications Diagnostic 30",
+      "description": "iOS notifications check 30",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /notifications/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

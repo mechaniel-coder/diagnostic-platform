@@ -1,0 +1,457 @@
+{
+  "commands": [
+    {
+      "id": "system_file_check",
+      "title": "System File Check",
+      "description": "Scan and verify system files for corruption.",
+      "category": "system_repair",
+      "severity": "medium",
+      "roles": ["technician", "admin"],
+      "requires_approval": false,
+      "requires_elevation": true,
+      "parameters": {
+        "mode": {
+          "type": "string",
+          "enum": ["quick", "full"],
+          "default": "full"
+        }
+      },
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "sfc /scannow"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "sudo fsck -A -n"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "diskutil verifyVolume /"
+          ]
+        }
+      }
+    },
+    {
+      "id": "repair_component_store",
+      "title": "Repair Component Store",
+      "description": "Repair Windows component store (DISM).",
+      "category": "system_repair",
+      "severity": "high",
+      "roles": ["technician", "admin"],
+      "requires_approval": true,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "DISM /Online /Cleanup-Image /RestoreHealth"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check_disk",
+      "title": "Check Disk (Read-Only)",
+      "description": "Check disk health without making changes.",
+      "category": "system_repair",
+      "severity": "medium",
+      "roles": ["technician", "admin"],
+      "requires_approval": false,
+      "requires_elevation": true,
+      "parameters": {
+        "target": {
+          "type": "string",
+          "default": "system"
+        }
+      },
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "chkdsk /scan"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "sudo fsck -A -n"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "diskutil verifyVolume /"
+          ]
+        }
+      }
+    },
+    {
+      "id": "repair_disk",
+      "title": "Repair Disk",
+      "description": "Repair disk errors (may require reboot).",
+      "category": "system_repair",
+      "severity": "critical",
+      "roles": ["technician", "admin"],
+      "requires_approval": true,
+      "requires_elevation": true,
+      "parameters": {
+        "target": {
+          "type": "string",
+          "default": "system"
+        }
+      },
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "chkdsk /f"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "sudo fsck -A -y"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "diskutil repairVolume /"
+          ]
+        }
+      }
+    },
+    {
+      "id": "reset_windows_update",
+      "title": "Reset Windows Update Components",
+      "description": "Reset Windows Update services and cache.",
+      "category": "system_repair",
+      "severity": "high",
+      "roles": ["technician", "admin"],
+      "requires_approval": true,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "min_version": "10.0",
+          "shell": "powershell",
+          "steps": [
+            "net stop wuauserv",
+            "net stop bits",
+            "net stop cryptsvc",
+            "net stop msiserver",
+            "ren C:\\Windows\\SoftwareDistribution SoftwareDistribution.old",
+            "ren C:\\Windows\\System32\\catroot2 catroot2.old",
+            "net start wuauserv",
+            "net start bits",
+            "net start cryptsvc",
+            "net start msiserver"
+          ]
+        }
+      }
+    },
+    {
+      "id": "reset_network_stack",
+      "title": "Reset Network Stack",
+      "description": "Reset Winsock and TCP/IP stack.",
+      "category": "network",
+      "severity": "medium",
+      "roles": ["technician", "admin"],
+      "requires_approval": true,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "netsh winsock reset",
+            "netsh int ip reset",
+            "ipconfig /flushdns"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "sudo systemctl restart NetworkManager"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "sudo dscacheutil -flushcache",
+            "sudo killall -HUP mDNSResponder"
+          ]
+        }
+      }
+    },
+    {
+      "id": "clear_temp_files",
+      "title": "Clear Temp Files",
+      "description": "Remove temporary files to recover space.",
+      "category": "performance",
+      "severity": "low",
+      "roles": ["technician", "admin", "user"],
+      "requires_approval": false,
+      "requires_elevation": false,
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "Remove-Item -Path $env:TEMP\\* -Recurse -Force -ErrorAction SilentlyContinue"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "rm -rf /tmp/*"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "rm -rf ~/Library/Caches/*"
+          ]
+        }
+      }
+    },
+    {
+      "id": "enable_firewall",
+      "title": "Enable Firewall",
+      "description": "Enable system firewall.",
+      "category": "security",
+      "severity": "high",
+      "roles": ["technician", "admin"],
+      "requires_approval": false,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "Set-NetFirewallProfile -Profile Domain,Public,Private -Enabled True"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "sudo ufw enable",
+            "sudo ufw status verbose"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setglobalstate on"
+          ]
+        }
+      }
+    },
+    {
+      "id": "reset_firewall",
+      "title": "Reset Firewall Rules",
+      "description": "Reset firewall rules to defaults.",
+      "category": "security",
+      "severity": "high",
+      "roles": ["technician", "admin"],
+      "requires_approval": true,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "netsh advfirewall reset"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "sudo ufw reset"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setglobalstate on"
+          ]
+        }
+      }
+    },
+    {
+      "id": "update_antivirus",
+      "title": "Update Antivirus Definitions",
+      "description": "Update antivirus signatures/definitions.",
+      "category": "security",
+      "severity": "medium",
+      "roles": ["technician", "admin"],
+      "requires_approval": false,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "& \"$env:ProgramFiles\\Windows Defender\\MpCmdRun.exe\" -SignatureUpdate"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "sudo freshclam"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "sudo freshclam"
+          ]
+        }
+      }
+    },
+    {
+      "id": "quick_malware_scan",
+      "title": "Quick Malware Scan",
+      "description": "Run a quick malware scan.",
+      "category": "security",
+      "severity": "medium",
+      "roles": ["technician", "admin"],
+      "requires_approval": false,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "& \"$env:ProgramFiles\\Windows Defender\\MpCmdRun.exe\" -Scan -ScanType 1"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "clamscan -r /home --infected --bell"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "clamscan -r /Users --infected --bell"
+          ]
+        }
+      }
+    },
+    {
+      "id": "full_malware_scan",
+      "title": "Full Malware Scan",
+      "description": "Run a full malware scan of the system.",
+      "category": "security",
+      "severity": "high",
+      "roles": ["technician", "admin"],
+      "requires_approval": true,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "& \"$env:ProgramFiles\\Windows Defender\\MpCmdRun.exe\" -Scan -ScanType 2"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "clamscan -r / --infected --bell"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "clamscan -r / --infected --bell"
+          ]
+        }
+      }
+    },
+    {
+      "id": "reset_hosts_file",
+      "title": "Reset Hosts File",
+      "description": "Reset hosts file to default minimal entries.",
+      "category": "security",
+      "severity": "high",
+      "roles": ["technician", "admin"],
+      "requires_approval": true,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "$hostsPath = \"$env:SystemRoot\\System32\\drivers\\etc\\hosts\"",
+            "Copy-Item -Path $hostsPath -Destination \"$hostsPath.bak\" -Force",
+            "@'\n127.0.0.1 localhost\n::1 localhost\n'@ | Set-Content -Path $hostsPath -Encoding ASCII"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "sudo cp /etc/hosts /etc/hosts.bak",
+            "printf '127.0.0.1 localhost\n::1 localhost\n' | sudo tee /etc/hosts"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "sudo cp /etc/hosts /etc/hosts.bak",
+            "printf '127.0.0.1 localhost\n::1 localhost\n' | sudo tee /etc/hosts"
+          ]
+        }
+      }
+    },
+    {
+      "id": "flush_dns",
+      "title": "Flush DNS Cache",
+      "description": "Clear DNS resolver cache.",
+      "category": "network",
+      "severity": "low",
+      "roles": ["technician", "admin", "user"],
+      "requires_approval": false,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "shell": "powershell",
+          "steps": [
+            "ipconfig /flushdns"
+          ]
+        },
+        "linux": {
+          "shell": "bash",
+          "steps": [
+            "sudo resolvectl flush-caches"
+          ]
+        },
+        "macos": {
+          "shell": "bash",
+          "steps": [
+            "sudo dscacheutil -flushcache",
+            "sudo killall -HUP mDNSResponder"
+          ]
+        }
+      }
+    },
+    {
+      "id": "disable_smbv1",
+      "title": "Disable SMBv1",
+      "description": "Disable legacy SMBv1 protocol.",
+      "category": "security",
+      "severity": "high",
+      "roles": ["technician", "admin"],
+      "requires_approval": true,
+      "requires_elevation": true,
+      "os": {
+        "windows": {
+          "min_version": "6.1",
+          "shell": "powershell",
+          "steps": [
+            "Disable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol -NoRestart"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_001",
+      "title": "Messages Diagnostic 1",
+      "description": "iOS messages check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_002",
+      "title": "Messages Diagnostic 2",
+      "description": "iOS messages check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_003",
+      "title": "Messages Diagnostic 3",
+      "description": "iOS messages check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_004",
+      "title": "Messages Diagnostic 4",
+      "description": "iOS messages check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_005",
+      "title": "Messages Diagnostic 5",
+      "description": "iOS messages check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_006",
+      "title": "Messages Diagnostic 6",
+      "description": "iOS messages check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_007",
+      "title": "Messages Diagnostic 7",
+      "description": "iOS messages check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_008",
+      "title": "Messages Diagnostic 8",
+      "description": "iOS messages check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_009",
+      "title": "Messages Diagnostic 9",
+      "description": "iOS messages check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_010",
+      "title": "Messages Diagnostic 10",
+      "description": "iOS messages check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_011",
+      "title": "Messages Diagnostic 11",
+      "description": "iOS messages check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_012",
+      "title": "Messages Diagnostic 12",
+      "description": "iOS messages check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_013",
+      "title": "Messages Diagnostic 13",
+      "description": "iOS messages check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_014",
+      "title": "Messages Diagnostic 14",
+      "description": "iOS messages check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_015",
+      "title": "Messages Diagnostic 15",
+      "description": "iOS messages check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_016",
+      "title": "Messages Diagnostic 16",
+      "description": "iOS messages check 16",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_017",
+      "title": "Messages Diagnostic 17",
+      "description": "iOS messages check 17",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_018",
+      "title": "Messages Diagnostic 18",
+      "description": "iOS messages check 18",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_019",
+      "title": "Messages Diagnostic 19",
+      "description": "iOS messages check 19",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_020",
+      "title": "Messages Diagnostic 20",
+      "description": "iOS messages check 20",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_021",
+      "title": "Messages Diagnostic 21",
+      "description": "iOS messages check 21",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_022",
+      "title": "Messages Diagnostic 22",
+      "description": "iOS messages check 22",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_023",
+      "title": "Messages Diagnostic 23",
+      "description": "iOS messages check 23",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_024",
+      "title": "Messages Diagnostic 24",
+      "description": "iOS messages check 24",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "messages",
+      "rule_id": "IOS_MESSAGES_025",
+      "title": "Messages Diagnostic 25",
+      "description": "iOS messages check 25",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /messages/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

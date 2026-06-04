@@ -1,0 +1,114 @@
+{
+  "rules": [
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "hardware",
+      "rule_id": "MACOS_HW_011",
+      "title": "Bluetooth Hardware Status",
+      "description": "Check Bluetooth chipset and connectivity",
+      "severity": "medium",
+      "commands": {"macos": ["system_profiler SPBluetoothDataType"]},
+      "checks": [{"type": "output_contains", "command": 0, "pattern": "Bluetooth", "expected": true}]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "hardware",
+      "rule_id": "MACOS_HW_012",
+      "title": "USB Controller Status",
+      "description": "Check USB controllers and devices",
+      "severity": "medium",
+      "commands": {"macos": ["system_profiler SPUSBDataType"]},
+      "checks": [{"type": "output_contains", "command": 0, "pattern": "USB", "expected": true}]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "hardware",
+      "rule_id": "MACOS_HW_013",
+      "title": "Thunderbolt Devices",
+      "description": "Check Thunderbolt ports and connected devices",
+      "severity": "low",
+      "commands": {"macos": ["system_profiler SPThunderboltDataType"]},
+      "checks": [{"type": "output_contains", "command": 0, "pattern": "Thunderbolt", "expected": true}]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "hardware",
+      "rule_id": "MACOS_HW_014",
+      "title": "Graphics Card Information",
+      "description": "Check GPU model and VRAM",
+      "severity": "high",
+      "commands": {"macos": ["system_profiler SPDisplaysDataType"]},
+      "checks": [{"type": "output_contains", "command": 0, "pattern": "Chipset Model", "expected": true}]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "hardware",
+      "rule_id": "MACOS_HW_015",
+      "title": "Display Resolution and Refresh Rate",
+      "description": "Check connected displays and their specifications",
+      "severity": "medium",
+      "commands": {"macos": ["system_profiler SPDisplaysDataType | grep -E 'Resolution|Refresh'"]},
+      "checks": [{"type": "output_contains", "command": 0, "pattern": "Resolution", "expected": true}]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "hardware",
+      "rule_id": "MACOS_HW_016",
+      "title": "Camera Hardware Status",
+      "description": "Check built-in camera availability",
+      "severity": "low",
+      "commands": {"macos": ["system_profiler SPCameraDataType"]},
+      "checks": [{"type": "output_contains", "command": 0, "pattern": "Camera", "expected": true}]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "hardware",
+      "rule_id": "MACOS_HW_017",
+      "title": "Audio Hardware Configuration",
+      "description": "Check audio devices and codecs",
+      "severity": "medium",
+      "commands": {"macos": ["system_profiler SPAudioDataType"]},
+      "checks": [{"type": "output_contains", "command": 0, "pattern": "Audio", "expected": true}]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "hardware",
+      "rule_id": "MACOS_HW_018",
+      "title": "Ethernet Controller Status",
+      "description": "Check Ethernet hardware and MAC address",
+      "severity": "medium",
+      "commands": {"macos": ["system_profiler SPEthernetDataType"]},
+      "checks": [{"type": "output_contains", "command": 0, "pattern": "Ethernet", "expected": true}]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "hardware",
+      "rule_id": "MACOS_HW_019",
+      "title": "WiFi Hardware Information",
+      "description": "Check WiFi card model and capabilities",
+      "severity": "high",
+      "commands": {"macos": ["system_profiler SPAirPortDataType"]},
+      "checks": [{"type": "output_contains", "command": 0, "pattern": "WiFi", "expected": true}]
+    },
+    {
+      "os": "macos",
+      "os_version_min": "12.0",
+      "category": "hardware",
+      "rule_id": "MACOS_HW_020",
+      "title": "Battery Cycle Count",
+      "description": "Check battery health and cycle count",
+      "severity": "high",
+      "commands": {"macos": ["system_profiler SPPowerDataType | grep -E 'Cycle Count|Condition'"]},
+      "checks": [{"type": "output_contains", "command": 0, "pattern": "Cycle Count", "expected": true}]
+    }
+  ]
+}

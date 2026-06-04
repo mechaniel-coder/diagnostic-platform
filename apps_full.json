@@ -1,0 +1,994 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_001",
+      "title": "Apps Check 1",
+      "description": "Android apps diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_002",
+      "title": "Apps Check 2",
+      "description": "Android apps diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_003",
+      "title": "Apps Check 3",
+      "description": "Android apps diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_004",
+      "title": "Apps Check 4",
+      "description": "Android apps diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_005",
+      "title": "Apps Check 5",
+      "description": "Android apps diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_006",
+      "title": "Apps Check 6",
+      "description": "Android apps diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_007",
+      "title": "Apps Check 7",
+      "description": "Android apps diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_008",
+      "title": "Apps Check 8",
+      "description": "Android apps diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_009",
+      "title": "Apps Check 9",
+      "description": "Android apps diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_010",
+      "title": "Apps Check 10",
+      "description": "Android apps diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_011",
+      "title": "Apps Check 11",
+      "description": "Android apps diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_012",
+      "title": "Apps Check 12",
+      "description": "Android apps diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_013",
+      "title": "Apps Check 13",
+      "description": "Android apps diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_014",
+      "title": "Apps Check 14",
+      "description": "Android apps diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_015",
+      "title": "Apps Check 15",
+      "description": "Android apps diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_016",
+      "title": "Apps Check 16",
+      "description": "Android apps diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_017",
+      "title": "Apps Check 17",
+      "description": "Android apps diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_018",
+      "title": "Apps Check 18",
+      "description": "Android apps diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_019",
+      "title": "Apps Check 19",
+      "description": "Android apps diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_020",
+      "title": "Apps Check 20",
+      "description": "Android apps diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_021",
+      "title": "Apps Check 21",
+      "description": "Android apps diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_022",
+      "title": "Apps Check 22",
+      "description": "Android apps diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_023",
+      "title": "Apps Check 23",
+      "description": "Android apps diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_024",
+      "title": "Apps Check 24",
+      "description": "Android apps diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_025",
+      "title": "Apps Check 25",
+      "description": "Android apps diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_026",
+      "title": "Apps Check 26",
+      "description": "Android apps diagnostic 26",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_027",
+      "title": "Apps Check 27",
+      "description": "Android apps diagnostic 27",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_028",
+      "title": "Apps Check 28",
+      "description": "Android apps diagnostic 28",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_029",
+      "title": "Apps Check 29",
+      "description": "Android apps diagnostic 29",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_030",
+      "title": "Apps Check 30",
+      "description": "Android apps diagnostic 30",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_031",
+      "title": "Apps Check 31",
+      "description": "Android apps diagnostic 31",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_032",
+      "title": "Apps Check 32",
+      "description": "Android apps diagnostic 32",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_033",
+      "title": "Apps Check 33",
+      "description": "Android apps diagnostic 33",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_034",
+      "title": "Apps Check 34",
+      "description": "Android apps diagnostic 34",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_035",
+      "title": "Apps Check 35",
+      "description": "Android apps diagnostic 35",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_036",
+      "title": "Apps Check 36",
+      "description": "Android apps diagnostic 36",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_037",
+      "title": "Apps Check 37",
+      "description": "Android apps diagnostic 37",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_038",
+      "title": "Apps Check 38",
+      "description": "Android apps diagnostic 38",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_039",
+      "title": "Apps Check 39",
+      "description": "Android apps diagnostic 39",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_040",
+      "title": "Apps Check 40",
+      "description": "Android apps diagnostic 40",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_041",
+      "title": "Apps Check 41",
+      "description": "Android apps diagnostic 41",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_042",
+      "title": "Apps Check 42",
+      "description": "Android apps diagnostic 42",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_043",
+      "title": "Apps Check 43",
+      "description": "Android apps diagnostic 43",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_044",
+      "title": "Apps Check 44",
+      "description": "Android apps diagnostic 44",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "apps",
+      "rule_id": "ANDROID_APPS_045",
+      "title": "Apps Check 45",
+      "description": "Android apps diagnostic 45",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys apps"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "apps",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

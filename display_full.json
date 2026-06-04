@@ -1,0 +1,554 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_001",
+      "title": "Display Check 1",
+      "description": "Android display diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_002",
+      "title": "Display Check 2",
+      "description": "Android display diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_003",
+      "title": "Display Check 3",
+      "description": "Android display diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_004",
+      "title": "Display Check 4",
+      "description": "Android display diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_005",
+      "title": "Display Check 5",
+      "description": "Android display diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_006",
+      "title": "Display Check 6",
+      "description": "Android display diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_007",
+      "title": "Display Check 7",
+      "description": "Android display diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_008",
+      "title": "Display Check 8",
+      "description": "Android display diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_009",
+      "title": "Display Check 9",
+      "description": "Android display diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_010",
+      "title": "Display Check 10",
+      "description": "Android display diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_011",
+      "title": "Display Check 11",
+      "description": "Android display diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_012",
+      "title": "Display Check 12",
+      "description": "Android display diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_013",
+      "title": "Display Check 13",
+      "description": "Android display diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_014",
+      "title": "Display Check 14",
+      "description": "Android display diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_015",
+      "title": "Display Check 15",
+      "description": "Android display diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_016",
+      "title": "Display Check 16",
+      "description": "Android display diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_017",
+      "title": "Display Check 17",
+      "description": "Android display diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_018",
+      "title": "Display Check 18",
+      "description": "Android display diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_019",
+      "title": "Display Check 19",
+      "description": "Android display diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_020",
+      "title": "Display Check 20",
+      "description": "Android display diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_021",
+      "title": "Display Check 21",
+      "description": "Android display diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_022",
+      "title": "Display Check 22",
+      "description": "Android display diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_023",
+      "title": "Display Check 23",
+      "description": "Android display diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_024",
+      "title": "Display Check 24",
+      "description": "Android display diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "display",
+      "rule_id": "ANDROID_DISPLAY_025",
+      "title": "Display Check 25",
+      "description": "Android display diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys display"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "display",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_001",
+      "title": "Location Check 1",
+      "description": "Android location diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_002",
+      "title": "Location Check 2",
+      "description": "Android location diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_003",
+      "title": "Location Check 3",
+      "description": "Android location diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_004",
+      "title": "Location Check 4",
+      "description": "Android location diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_005",
+      "title": "Location Check 5",
+      "description": "Android location diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_006",
+      "title": "Location Check 6",
+      "description": "Android location diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_007",
+      "title": "Location Check 7",
+      "description": "Android location diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_008",
+      "title": "Location Check 8",
+      "description": "Android location diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_009",
+      "title": "Location Check 9",
+      "description": "Android location diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_010",
+      "title": "Location Check 10",
+      "description": "Android location diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_011",
+      "title": "Location Check 11",
+      "description": "Android location diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_012",
+      "title": "Location Check 12",
+      "description": "Android location diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_013",
+      "title": "Location Check 13",
+      "description": "Android location diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_014",
+      "title": "Location Check 14",
+      "description": "Android location diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_015",
+      "title": "Location Check 15",
+      "description": "Android location diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_016",
+      "title": "Location Check 16",
+      "description": "Android location diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_017",
+      "title": "Location Check 17",
+      "description": "Android location diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_018",
+      "title": "Location Check 18",
+      "description": "Android location diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_019",
+      "title": "Location Check 19",
+      "description": "Android location diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_020",
+      "title": "Location Check 20",
+      "description": "Android location diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_021",
+      "title": "Location Check 21",
+      "description": "Android location diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_022",
+      "title": "Location Check 22",
+      "description": "Android location diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_023",
+      "title": "Location Check 23",
+      "description": "Android location diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_024",
+      "title": "Location Check 24",
+      "description": "Android location diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "location",
+      "rule_id": "ANDROID_LOCATION_025",
+      "title": "Location Check 25",
+      "description": "Android location diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys location"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "location",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

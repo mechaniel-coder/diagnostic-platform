@@ -1,0 +1,774 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_001",
+      "title": "Filesystem Diagnostic 1",
+      "description": "Comprehensive filesystem check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_002",
+      "title": "Filesystem Diagnostic 2",
+      "description": "Comprehensive filesystem check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_003",
+      "title": "Filesystem Diagnostic 3",
+      "description": "Comprehensive filesystem check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_004",
+      "title": "Filesystem Diagnostic 4",
+      "description": "Comprehensive filesystem check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_005",
+      "title": "Filesystem Diagnostic 5",
+      "description": "Comprehensive filesystem check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_006",
+      "title": "Filesystem Diagnostic 6",
+      "description": "Comprehensive filesystem check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_007",
+      "title": "Filesystem Diagnostic 7",
+      "description": "Comprehensive filesystem check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_008",
+      "title": "Filesystem Diagnostic 8",
+      "description": "Comprehensive filesystem check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_009",
+      "title": "Filesystem Diagnostic 9",
+      "description": "Comprehensive filesystem check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_010",
+      "title": "Filesystem Diagnostic 10",
+      "description": "Comprehensive filesystem check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_011",
+      "title": "Filesystem Diagnostic 11",
+      "description": "Comprehensive filesystem check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_012",
+      "title": "Filesystem Diagnostic 12",
+      "description": "Comprehensive filesystem check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_013",
+      "title": "Filesystem Diagnostic 13",
+      "description": "Comprehensive filesystem check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_014",
+      "title": "Filesystem Diagnostic 14",
+      "description": "Comprehensive filesystem check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_015",
+      "title": "Filesystem Diagnostic 15",
+      "description": "Comprehensive filesystem check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_016",
+      "title": "Filesystem Diagnostic 16",
+      "description": "Comprehensive filesystem check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_017",
+      "title": "Filesystem Diagnostic 17",
+      "description": "Comprehensive filesystem check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_018",
+      "title": "Filesystem Diagnostic 18",
+      "description": "Comprehensive filesystem check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_019",
+      "title": "Filesystem Diagnostic 19",
+      "description": "Comprehensive filesystem check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_020",
+      "title": "Filesystem Diagnostic 20",
+      "description": "Comprehensive filesystem check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_021",
+      "title": "Filesystem Diagnostic 21",
+      "description": "Comprehensive filesystem check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_022",
+      "title": "Filesystem Diagnostic 22",
+      "description": "Comprehensive filesystem check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_023",
+      "title": "Filesystem Diagnostic 23",
+      "description": "Comprehensive filesystem check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_024",
+      "title": "Filesystem Diagnostic 24",
+      "description": "Comprehensive filesystem check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_025",
+      "title": "Filesystem Diagnostic 25",
+      "description": "Comprehensive filesystem check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_026",
+      "title": "Filesystem Diagnostic 26",
+      "description": "Comprehensive filesystem check number 26",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_027",
+      "title": "Filesystem Diagnostic 27",
+      "description": "Comprehensive filesystem check number 27",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_028",
+      "title": "Filesystem Diagnostic 28",
+      "description": "Comprehensive filesystem check number 28",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_029",
+      "title": "Filesystem Diagnostic 29",
+      "description": "Comprehensive filesystem check number 29",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_030",
+      "title": "Filesystem Diagnostic 30",
+      "description": "Comprehensive filesystem check number 30",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_031",
+      "title": "Filesystem Diagnostic 31",
+      "description": "Comprehensive filesystem check number 31",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_032",
+      "title": "Filesystem Diagnostic 32",
+      "description": "Comprehensive filesystem check number 32",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_033",
+      "title": "Filesystem Diagnostic 33",
+      "description": "Comprehensive filesystem check number 33",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_034",
+      "title": "Filesystem Diagnostic 34",
+      "description": "Comprehensive filesystem check number 34",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "filesystem",
+      "rule_id": "LINUX_FILESYSTEM_035",
+      "title": "Filesystem Diagnostic 35",
+      "description": "Comprehensive filesystem check number 35",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status filesystem"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "filesystem",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

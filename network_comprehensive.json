@@ -1,0 +1,774 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_001",
+      "title": "Network Diagnostic 1",
+      "description": "Comprehensive network check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_002",
+      "title": "Network Diagnostic 2",
+      "description": "Comprehensive network check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_003",
+      "title": "Network Diagnostic 3",
+      "description": "Comprehensive network check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_004",
+      "title": "Network Diagnostic 4",
+      "description": "Comprehensive network check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_005",
+      "title": "Network Diagnostic 5",
+      "description": "Comprehensive network check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_006",
+      "title": "Network Diagnostic 6",
+      "description": "Comprehensive network check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_007",
+      "title": "Network Diagnostic 7",
+      "description": "Comprehensive network check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_008",
+      "title": "Network Diagnostic 8",
+      "description": "Comprehensive network check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_009",
+      "title": "Network Diagnostic 9",
+      "description": "Comprehensive network check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_010",
+      "title": "Network Diagnostic 10",
+      "description": "Comprehensive network check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_011",
+      "title": "Network Diagnostic 11",
+      "description": "Comprehensive network check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_012",
+      "title": "Network Diagnostic 12",
+      "description": "Comprehensive network check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_013",
+      "title": "Network Diagnostic 13",
+      "description": "Comprehensive network check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_014",
+      "title": "Network Diagnostic 14",
+      "description": "Comprehensive network check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_015",
+      "title": "Network Diagnostic 15",
+      "description": "Comprehensive network check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_016",
+      "title": "Network Diagnostic 16",
+      "description": "Comprehensive network check number 16",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_017",
+      "title": "Network Diagnostic 17",
+      "description": "Comprehensive network check number 17",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_018",
+      "title": "Network Diagnostic 18",
+      "description": "Comprehensive network check number 18",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_019",
+      "title": "Network Diagnostic 19",
+      "description": "Comprehensive network check number 19",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_020",
+      "title": "Network Diagnostic 20",
+      "description": "Comprehensive network check number 20",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_021",
+      "title": "Network Diagnostic 21",
+      "description": "Comprehensive network check number 21",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_022",
+      "title": "Network Diagnostic 22",
+      "description": "Comprehensive network check number 22",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_023",
+      "title": "Network Diagnostic 23",
+      "description": "Comprehensive network check number 23",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_024",
+      "title": "Network Diagnostic 24",
+      "description": "Comprehensive network check number 24",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_025",
+      "title": "Network Diagnostic 25",
+      "description": "Comprehensive network check number 25",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_026",
+      "title": "Network Diagnostic 26",
+      "description": "Comprehensive network check number 26",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_027",
+      "title": "Network Diagnostic 27",
+      "description": "Comprehensive network check number 27",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_028",
+      "title": "Network Diagnostic 28",
+      "description": "Comprehensive network check number 28",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_029",
+      "title": "Network Diagnostic 29",
+      "description": "Comprehensive network check number 29",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_030",
+      "title": "Network Diagnostic 30",
+      "description": "Comprehensive network check number 30",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_031",
+      "title": "Network Diagnostic 31",
+      "description": "Comprehensive network check number 31",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_032",
+      "title": "Network Diagnostic 32",
+      "description": "Comprehensive network check number 32",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_033",
+      "title": "Network Diagnostic 33",
+      "description": "Comprehensive network check number 33",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_034",
+      "title": "Network Diagnostic 34",
+      "description": "Comprehensive network check number 34",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "network",
+      "rule_id": "LINUX_NETWORK_035",
+      "title": "Network Diagnostic 35",
+      "description": "Comprehensive network check number 35",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status network"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "network",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

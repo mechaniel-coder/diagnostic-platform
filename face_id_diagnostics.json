@@ -1,0 +1,319 @@
+{
+  "rules": [
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_001",
+      "title": "Face Id Diagnostic 1",
+      "description": "iOS face id check 1",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_002",
+      "title": "Face Id Diagnostic 2",
+      "description": "iOS face id check 2",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_003",
+      "title": "Face Id Diagnostic 3",
+      "description": "iOS face id check 3",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_004",
+      "title": "Face Id Diagnostic 4",
+      "description": "iOS face id check 4",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_005",
+      "title": "Face Id Diagnostic 5",
+      "description": "iOS face id check 5",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_006",
+      "title": "Face Id Diagnostic 6",
+      "description": "iOS face id check 6",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_007",
+      "title": "Face Id Diagnostic 7",
+      "description": "iOS face id check 7",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_008",
+      "title": "Face Id Diagnostic 8",
+      "description": "iOS face id check 8",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_009",
+      "title": "Face Id Diagnostic 9",
+      "description": "iOS face id check 9",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_010",
+      "title": "Face Id Diagnostic 10",
+      "description": "iOS face id check 10",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_011",
+      "title": "Face Id Diagnostic 11",
+      "description": "iOS face id check 11",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_012",
+      "title": "Face Id Diagnostic 12",
+      "description": "iOS face id check 12",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_013",
+      "title": "Face Id Diagnostic 13",
+      "description": "iOS face id check 13",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_014",
+      "title": "Face Id Diagnostic 14",
+      "description": "iOS face id check 14",
+      "severity": "medium",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "ios",
+      "os_version_min": "14",
+      "category": "face_id",
+      "rule_id": "IOS_FACE_ID_015",
+      "title": "Face Id Diagnostic 15",
+      "description": "iOS face id check 15",
+      "severity": "low",
+      "commands": {
+        "http_api": [
+          "GET /face_id/status"
+        ]
+      },
+      "checks": [
+        {
+          "type": "json_key_exists",
+          "response_key": "status",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

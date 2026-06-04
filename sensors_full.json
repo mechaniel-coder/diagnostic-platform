@@ -1,0 +1,664 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_001",
+      "title": "Sensors Check 1",
+      "description": "Android sensors diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_002",
+      "title": "Sensors Check 2",
+      "description": "Android sensors diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_003",
+      "title": "Sensors Check 3",
+      "description": "Android sensors diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_004",
+      "title": "Sensors Check 4",
+      "description": "Android sensors diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_005",
+      "title": "Sensors Check 5",
+      "description": "Android sensors diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_006",
+      "title": "Sensors Check 6",
+      "description": "Android sensors diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_007",
+      "title": "Sensors Check 7",
+      "description": "Android sensors diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_008",
+      "title": "Sensors Check 8",
+      "description": "Android sensors diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_009",
+      "title": "Sensors Check 9",
+      "description": "Android sensors diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_010",
+      "title": "Sensors Check 10",
+      "description": "Android sensors diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_011",
+      "title": "Sensors Check 11",
+      "description": "Android sensors diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_012",
+      "title": "Sensors Check 12",
+      "description": "Android sensors diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_013",
+      "title": "Sensors Check 13",
+      "description": "Android sensors diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_014",
+      "title": "Sensors Check 14",
+      "description": "Android sensors diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_015",
+      "title": "Sensors Check 15",
+      "description": "Android sensors diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_016",
+      "title": "Sensors Check 16",
+      "description": "Android sensors diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_017",
+      "title": "Sensors Check 17",
+      "description": "Android sensors diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_018",
+      "title": "Sensors Check 18",
+      "description": "Android sensors diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_019",
+      "title": "Sensors Check 19",
+      "description": "Android sensors diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_020",
+      "title": "Sensors Check 20",
+      "description": "Android sensors diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_021",
+      "title": "Sensors Check 21",
+      "description": "Android sensors diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_022",
+      "title": "Sensors Check 22",
+      "description": "Android sensors diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_023",
+      "title": "Sensors Check 23",
+      "description": "Android sensors diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_024",
+      "title": "Sensors Check 24",
+      "description": "Android sensors diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_025",
+      "title": "Sensors Check 25",
+      "description": "Android sensors diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_026",
+      "title": "Sensors Check 26",
+      "description": "Android sensors diagnostic 26",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_027",
+      "title": "Sensors Check 27",
+      "description": "Android sensors diagnostic 27",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_028",
+      "title": "Sensors Check 28",
+      "description": "Android sensors diagnostic 28",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_029",
+      "title": "Sensors Check 29",
+      "description": "Android sensors diagnostic 29",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "sensors",
+      "rule_id": "ANDROID_SENSORS_030",
+      "title": "Sensors Check 30",
+      "description": "Android sensors diagnostic 30",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys sensors"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "sensors",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,664 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_001",
+      "title": "Wifi Advanced Check 1",
+      "description": "Android wifi advanced diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_002",
+      "title": "Wifi Advanced Check 2",
+      "description": "Android wifi advanced diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_003",
+      "title": "Wifi Advanced Check 3",
+      "description": "Android wifi advanced diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_004",
+      "title": "Wifi Advanced Check 4",
+      "description": "Android wifi advanced diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_005",
+      "title": "Wifi Advanced Check 5",
+      "description": "Android wifi advanced diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_006",
+      "title": "Wifi Advanced Check 6",
+      "description": "Android wifi advanced diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_007",
+      "title": "Wifi Advanced Check 7",
+      "description": "Android wifi advanced diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_008",
+      "title": "Wifi Advanced Check 8",
+      "description": "Android wifi advanced diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_009",
+      "title": "Wifi Advanced Check 9",
+      "description": "Android wifi advanced diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_010",
+      "title": "Wifi Advanced Check 10",
+      "description": "Android wifi advanced diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_011",
+      "title": "Wifi Advanced Check 11",
+      "description": "Android wifi advanced diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_012",
+      "title": "Wifi Advanced Check 12",
+      "description": "Android wifi advanced diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_013",
+      "title": "Wifi Advanced Check 13",
+      "description": "Android wifi advanced diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_014",
+      "title": "Wifi Advanced Check 14",
+      "description": "Android wifi advanced diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_015",
+      "title": "Wifi Advanced Check 15",
+      "description": "Android wifi advanced diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_016",
+      "title": "Wifi Advanced Check 16",
+      "description": "Android wifi advanced diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_017",
+      "title": "Wifi Advanced Check 17",
+      "description": "Android wifi advanced diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_018",
+      "title": "Wifi Advanced Check 18",
+      "description": "Android wifi advanced diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_019",
+      "title": "Wifi Advanced Check 19",
+      "description": "Android wifi advanced diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_020",
+      "title": "Wifi Advanced Check 20",
+      "description": "Android wifi advanced diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_021",
+      "title": "Wifi Advanced Check 21",
+      "description": "Android wifi advanced diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_022",
+      "title": "Wifi Advanced Check 22",
+      "description": "Android wifi advanced diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_023",
+      "title": "Wifi Advanced Check 23",
+      "description": "Android wifi advanced diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_024",
+      "title": "Wifi Advanced Check 24",
+      "description": "Android wifi advanced diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_025",
+      "title": "Wifi Advanced Check 25",
+      "description": "Android wifi advanced diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_026",
+      "title": "Wifi Advanced Check 26",
+      "description": "Android wifi advanced diagnostic 26",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_027",
+      "title": "Wifi Advanced Check 27",
+      "description": "Android wifi advanced diagnostic 27",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_028",
+      "title": "Wifi Advanced Check 28",
+      "description": "Android wifi advanced diagnostic 28",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_029",
+      "title": "Wifi Advanced Check 29",
+      "description": "Android wifi advanced diagnostic 29",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "wifi_advanced",
+      "rule_id": "ANDROID_WIFI_ADVANCED_030",
+      "title": "Wifi Advanced Check 30",
+      "description": "Android wifi advanced diagnostic 30",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys wifi_advanced"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "wifi",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

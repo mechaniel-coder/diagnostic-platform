@@ -1,0 +1,176 @@
+ษอออออออออออออออออออออออออออออออออออออออออออออออออออออออออออป
+บ        DIAGNOSTIC PLATFORM - PAID EDITION                 บ
+บ                 Full System Analysis                      บ
+ศอออออออออออออออออออออออออออออออออออออออออออออออออออออออออออผ
+
+License Status: Valid Offline license
+
+๛ Licensed to hardware ID: 718afa074043e7c0...
+๛ Authorized rule packs: core_instability, thermal_advanced, performance_bottleneck, hardware_health
+
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ PHASE 1: COMPREHENSIVE DATA COLLECTION
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+
+[CPU] Collecting data... ๛ 8 signals (1176ms)
+[RAM] Collecting data... ๛ 11 signals (445ms)
+[Storage] Collecting data... ๛ 11 signals (47ms)
+[BIOS] Collecting data... ๛ 11 signals (5063ms)
+[Windows Version] Collecting data... Windows version collector error: String '20260129142956.500000-480' was not recognized as a valid DateTime.
+๛ 13 signals (428ms)
+[GPU] Collecting data... ๛ 18 signals (1708ms)
+[Filesystem] Collecting data... ๛ 15 signals (212ms)
+[Performance] Collecting data... ๛ 30 signals (1911ms)
+[Network] Collecting data... ๛ 37 signals (554ms)
+[EventLog] Collecting data... ๛ 15 signals (13461ms)
+
+Total signals collected: 169
+
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ PHASE 2: RULE EVALUATION
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+
+Loading rule pack: core_instability... ๛
+Loading rule pack: thermal_advanced... ๛
+Loading rule pack: performance_bottleneck... ๛
+Loading rule pack: hardware_health... ๛
+
+Analyzing system against rules... 7 issue(s) detected
+
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ DIAGNOSTIC RESULTS
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+
+[CRITICAL] Critical system events detected - potential crashes or BSOD
+  Confidence: 98% | Category: stability
+
+  What's happening:
+  Your system has experienced critical failures - likely Blue Screen of Death (BSOD) crashes. This is the most serious type of Windows error.
+
+  Recommendations:
+     Check Event Viewer for bugcheck codes (BSOD error codes)
+     Use BlueScreenView to analyze crash dumps in C:\Windows\Minidump
+     Update all drivers, especially graphics and chipset
+     Run memory test overnight (8+ passes)
+     Check storage drive health with CrystalDiskInfo
+     If recent, rollback recent driver or software changes
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[CRITICAL] Graphics card reporting hardware error or failure
+  Confidence: 95% | Category: hardware
+
+  What's happening:
+  Your graphics card is not working properly. This can cause display issues, crashes, poor performance, or complete system instability.
+
+  Recommendations:
+     Check Device Manager for GPU errors (yellow exclamation mark)
+     Reinstall graphics drivers using DDU clean installation
+     Verify GPU is properly seated in PCIe slot
+     Check GPU power connectors are firmly attached
+     Test with known-good GPU if available
+     Monitor GPU temperatures for overheating
+     RMA graphics card if still under warranty
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[CRITICAL] RAM is experiencing hardware errors
+  Confidence: 47% | Category: hardware
+
+  What's happening:
+  Your RAM has hardware errors. This causes random crashes, Blue Screens of Death, file corruption, and system instability. Bad RAM MUST be replaced.
+
+  Recommendations:
+     Run Windows Memory Diagnostic overnight (8+ passes)
+     Run MemTest86+ from USB (more thorough than Windows tool)
+     Test each RAM stick individually to identify faulty module
+     Remove and reseat all RAM sticks
+     Try RAM in different slots
+     Verify RAM is on motherboard QVL (Qualified Vendor List)
+     Replace failing RAM immediately - DO NOT USE SYSTEM WITH BAD RAM
+     Check if RAM is under warranty for RMA
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[MEDIUM] System booting in Legacy BIOS mode instead of UEFI
+  Confidence: 85% | Category: security
+
+  What's happening:
+  Your computer is using old boot technology. Modern systems should use UEFI for better security and features.
+
+  Recommendations:
+     Check if motherboard supports UEFI mode
+     May require Windows reinstallation to convert from MBR to GPT
+     Backup data before attempting conversion
+     Use MBR2GPT tool if on Windows 10/11
+     Enable UEFI in BIOS/UEFI settings
+     Enable Secure Boot after converting to UEFI
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[MEDIUM] System drive is HDD instead of SSD - major performance bottleneck
+  Confidence: 70% | Category: storage
+
+  What's happening:
+  Your computer is using an old-style mechanical hard drive instead of a modern SSD. This is the #1 cause of slow computer performance. Upgrading to an SSD will make your computer feel 5-10x faster.
+
+  Recommendations:
+     STRONGLY RECOMMENDED: Upgrade to SSD (ideally NVMe M.2)
+     256GB minimum, 500GB+ recommended
+     Clone current drive using Macrium Reflect or similar
+     Expect dramatic improvement in boot time, app loading, file operations
+     Budget option: SATA SSD ($40-60 for 500GB)
+     Performance option: NVMe SSD ($60-100 for 500GB, 5-7x faster)
+     Keep old HDD as secondary storage drive
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[LOW] WiFi in use for performance-sensitive workload
+  Confidence: 55% | Category: performance
+
+  What's happening:
+  You're using WiFi which adds latency and can be unreliable. For gaming, streaming, or large file transfers, a wired Ethernet connection is much better.
+
+  Recommendations:
+     Use wired Ethernet cable for desktop PCs
+     Especially important for: gaming, video calls, streaming, file transfers
+     Ethernet provides: lower latency, higher bandwidth, more stable connection
+     Consider powerline adapter if router is far away
+     Use Cat6 or Cat6a cable for best performance
+     Position PC near ethernet jack or run cable
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+[LOW] Cannot monitor drive health - SMART data unavailable
+  Confidence: 30% | Category: storage
+
+  What's happening:
+  Your drive's health monitoring feature (SMART) isn't working. This means we can't warn you if your hard drive is about to fail.
+
+  Recommendations:
+     Use CrystalDiskInfo to check SMART status manually
+     Verify SMART is enabled in BIOS
+     Update storage controller drivers
+     If using RAID, check RAID controller software
+     Keep regular backups since health monitoring unavailable
+     Consider upgrade to modern NVMe SSD with better monitoring
+
+  ฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤฤ
+
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ SAVING REPORTS
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+
+Reports saved to:
+  JSON: C:\Users\Jenni\OneDrive\Documents\DiagnosticReports\diagnostic_report_20260204_194726.json
+  TEXT: C:\Users\Jenni\OneDrive\Documents\DiagnosticReports\diagnostic_report_20260204_194726.txt
+
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+ DIAGNOSTIC COMPLETE
+อออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+
+Overall Status: ? CRITICAL
+Total Findings: 7
+Signals Analyzed: 169
+
+Press any key to exit...

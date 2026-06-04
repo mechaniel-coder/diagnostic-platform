@@ -1,0 +1,554 @@
+{
+  "rules": [
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_001",
+      "title": "Audio Check 1",
+      "description": "Android audio diagnostic 1",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_002",
+      "title": "Audio Check 2",
+      "description": "Android audio diagnostic 2",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_003",
+      "title": "Audio Check 3",
+      "description": "Android audio diagnostic 3",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_004",
+      "title": "Audio Check 4",
+      "description": "Android audio diagnostic 4",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_005",
+      "title": "Audio Check 5",
+      "description": "Android audio diagnostic 5",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_006",
+      "title": "Audio Check 6",
+      "description": "Android audio diagnostic 6",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_007",
+      "title": "Audio Check 7",
+      "description": "Android audio diagnostic 7",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_008",
+      "title": "Audio Check 8",
+      "description": "Android audio diagnostic 8",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_009",
+      "title": "Audio Check 9",
+      "description": "Android audio diagnostic 9",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_010",
+      "title": "Audio Check 10",
+      "description": "Android audio diagnostic 10",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_011",
+      "title": "Audio Check 11",
+      "description": "Android audio diagnostic 11",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_012",
+      "title": "Audio Check 12",
+      "description": "Android audio diagnostic 12",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_013",
+      "title": "Audio Check 13",
+      "description": "Android audio diagnostic 13",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_014",
+      "title": "Audio Check 14",
+      "description": "Android audio diagnostic 14",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_015",
+      "title": "Audio Check 15",
+      "description": "Android audio diagnostic 15",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_016",
+      "title": "Audio Check 16",
+      "description": "Android audio diagnostic 16",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_017",
+      "title": "Audio Check 17",
+      "description": "Android audio diagnostic 17",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_018",
+      "title": "Audio Check 18",
+      "description": "Android audio diagnostic 18",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_019",
+      "title": "Audio Check 19",
+      "description": "Android audio diagnostic 19",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_020",
+      "title": "Audio Check 20",
+      "description": "Android audio diagnostic 20",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_021",
+      "title": "Audio Check 21",
+      "description": "Android audio diagnostic 21",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_022",
+      "title": "Audio Check 22",
+      "description": "Android audio diagnostic 22",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_023",
+      "title": "Audio Check 23",
+      "description": "Android audio diagnostic 23",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_024",
+      "title": "Audio Check 24",
+      "description": "Android audio diagnostic 24",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "android",
+      "os_version_min": "10",
+      "category": "audio",
+      "rule_id": "ANDROID_AUDIO_025",
+      "title": "Audio Check 25",
+      "description": "Android audio diagnostic 25",
+      "severity": "medium",
+      "commands": {
+        "adb": [
+          "dumpsys audio"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "audio",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}

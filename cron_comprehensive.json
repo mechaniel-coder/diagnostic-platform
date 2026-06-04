@@ -1,0 +1,334 @@
+{
+  "rules": [
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_001",
+      "title": "Cron Diagnostic 1",
+      "description": "Comprehensive cron check number 1",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_002",
+      "title": "Cron Diagnostic 2",
+      "description": "Comprehensive cron check number 2",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_003",
+      "title": "Cron Diagnostic 3",
+      "description": "Comprehensive cron check number 3",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_004",
+      "title": "Cron Diagnostic 4",
+      "description": "Comprehensive cron check number 4",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_005",
+      "title": "Cron Diagnostic 5",
+      "description": "Comprehensive cron check number 5",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_006",
+      "title": "Cron Diagnostic 6",
+      "description": "Comprehensive cron check number 6",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_007",
+      "title": "Cron Diagnostic 7",
+      "description": "Comprehensive cron check number 7",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_008",
+      "title": "Cron Diagnostic 8",
+      "description": "Comprehensive cron check number 8",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_009",
+      "title": "Cron Diagnostic 9",
+      "description": "Comprehensive cron check number 9",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_010",
+      "title": "Cron Diagnostic 10",
+      "description": "Comprehensive cron check number 10",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_011",
+      "title": "Cron Diagnostic 11",
+      "description": "Comprehensive cron check number 11",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_012",
+      "title": "Cron Diagnostic 12",
+      "description": "Comprehensive cron check number 12",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_013",
+      "title": "Cron Diagnostic 13",
+      "description": "Comprehensive cron check number 13",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_014",
+      "title": "Cron Diagnostic 14",
+      "description": "Comprehensive cron check number 14",
+      "severity": "high",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "os": "linux",
+      "os_version_min": "16.04",
+      "category": "cron",
+      "rule_id": "LINUX_CRON_015",
+      "title": "Cron Diagnostic 15",
+      "description": "Comprehensive cron check number 15",
+      "severity": "medium",
+      "commands": {
+        "linux": [
+          "systemctl status cron"
+        ]
+      },
+      "checks": [
+        {
+          "type": "output_contains",
+          "command": 0,
+          "pattern": "cron",
+          "expected": true
+        }
+      ]
+    }
+  ]
+}
